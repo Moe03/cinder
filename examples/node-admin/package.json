@@ -1,0 +1,12 @@
+{
+  "name": "cinder-example-node-admin",
+  "private": true,
+  "type": "module",
+  "description": "Server-side cinder example: the admin API on PostgreSQL, with a live listener.",
+  "scripts": {
+    "start": "bun index.ts"
+  },
+  "dependencies": {
+    "@cinderdb/admin": "workspace:*"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "suite": "functions-browser",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start`, with the repo's own config/functions",
+  "total": 67,
+  "passed": 67,
+  "failed": 0,
+  "skipped": 0,
+  "seconds": 2,
+  "failures": [],
+  "skips": {}
+}

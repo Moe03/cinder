@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "firebase-admin": [
+        "../../../index.ts"
+      ],
+      "firebase-admin/app": [
+        "../../../app.ts"
+      ],
+      "firebase-admin/firestore": [
+        "../../../firestore.ts"
+      ],
+      "firebase-admin/auth": [
+        "../../../auth.ts"
+      ],
+      "firebase-admin-real": [
+        "../../../../node_modules/firebase-admin/lib/index",
+        "../../../../../../node_modules/firebase-admin/lib/index"
+      ],
+      "firebase-admin-real/app": [
+        "../../../../node_modules/firebase-admin/lib/app/index",
+        "../../../../../../node_modules/firebase-admin/lib/app/index"
+      ],
+      "firebase-admin-real/firestore": [
+        "../../../../node_modules/firebase-admin/lib/firestore/index",
+        "../../../../../../node_modules/firebase-admin/lib/firestore/index"
+      ],
+      "firebase-admin-real/auth": [
+        "../../../../node_modules/firebase-admin/lib/auth/index",
+        "../../../../../../node_modules/firebase-admin/lib/auth/index"
+      ]
+    }
+  }
+}

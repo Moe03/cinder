@@ -1,0 +1,34 @@
+{
+  "name": "@cinderdb/parity-tests",
+  "version": "0.1.0",
+  "description": "Runs the same firebase-admin/firestore scenarios on Google's Firestore emulator and on cinder, and diffs the results.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "bun": ">=1.4"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/Moe03/cinder.git" },
+  "keywords": ["cinder", "firestore", "compatible", "parity", "emulator", "testing"],
+  "bin": { "cinder-parity": "./run-parity.ts" },
+  "files": ["run-parity.ts", "test.ts", "emulator.sh", "lib", "scenarios", "README.md", "LICENSE", "NOTICE"],
+  "scripts": {
+    "prepack": "bun ../../scripts/copy-legal.ts",
+    "emulator:setup": "./emulator.sh setup",
+    "emulator:start": "./emulator.sh start",
+    "emulator:stop": "./emulator.sh stop",
+    "emulator:status": "./emulator.sh status",
+    "parity": "./emulator.sh start && bun run-parity.ts; s=$?; ./emulator.sh stop; exit $s",
+    "parity:saved": "bun run-parity.ts --only docstore",
+    "test": "bun test.ts"
+  },
+  "dependencies": {
+    "@cinderdb/admin": "workspace:*",
+    "firebase-admin": "^13.6.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.9.0"
+  }
+}

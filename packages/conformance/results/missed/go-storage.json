@@ -1,0 +1,19 @@
+{
+  "suite": "go-storage",
+  "repo": "googleapis/google-cloud-go",
+  "tag": "storage/v1.72.0",
+  "mode": "STORAGE_EMULATOR_HOST, on `cinder emulators:start`",
+  "total": 1,
+  "passed": 0,
+  "failed": 1,
+  "skipped": 0,
+  "seconds": 121,
+  "failures": [
+    {
+      "name": "(run)",
+      "error": "no test started before the package ended",
+      "reason": "needs Google: before any test, TestMain makes a zonal bucket of storage class RAPID over Storage's gRPC API"
+    }
+  ],
+  "skips": {}
+}

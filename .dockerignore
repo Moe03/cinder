@@ -1,0 +1,11 @@
+# Build context of deploy/Dockerfile (the repository root): sources only.
+.git
+**/node_modules
+**/dist
+**/ui-dist
+reports
+_reference
+blog
+.env*
+**/.env*
+docs/images

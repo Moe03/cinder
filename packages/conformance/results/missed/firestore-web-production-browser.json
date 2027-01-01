@@ -1,0 +1,78 @@
+{
+  "suite": "firestore-web-production-browser",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "FIRESTORE_TARGET_BACKEND=prod; google-front.mjs answers for firestore.googleapis.com and forwards to `cinder emulators:start`",
+  "total": 2086,
+  "passed": 1188,
+  "failed": 12,
+  "skipped": 886,
+  "seconds": 88,
+  "failures": [
+    {
+      "name": "test/integration/api_internal/query.test.ts > (Persistence=memory_lru_gc) Queries resuming a query should use bloom filter to avoid full requery",
+      "error": "AssertionError: existenceFilterMismatches: expected [] to have a length of 1 but got +0\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1389:20)\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1156:15)",
+      "reason": "gap: no bloom filter in existence filters, so a resumed query that lost documents is read again in full (same result, more reads)"
+    },
+    {
+      "name": "test/integration/api_internal/query.test.ts > (Persistence=memory_lru_gc) Queries bloom filter should avert a full re-query when documents were added, deleted, removed, updated, and unchanged since the resume token",
+      "error": "AssertionError: existenceFilterMismatches: expected [] to have a length of 1 but got +0\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1389:20)\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1156:15)",
+      "reason": "gap: no bloom filter in existence filters, so a resumed query that lost documents is read again in full (same result, more reads)"
+    },
+    {
+      "name": "test/integration/api_internal/query.test.ts > (Persistence=memory_lru_gc) Queries bloom filter should correctly encode complex Unicode characters",
+      "error": "AssertionError: existenceFilterMismatches: expected [] to have a length of 1 but got +0\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1389:20)\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1156:15)",
+      "reason": "gap: no bloom filter in existence filters, so a resumed query that lost documents is read again in full (same result, more reads)"
+    },
+    {
+      "name": "test/integration/api_internal/query.test.ts > (Persistence=indexeddb) Queries resuming a query should use bloom filter to avoid full requery",
+      "error": "AssertionError: existenceFilterMismatches: expected [] to have a length of 1 but got +0\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1389:20)\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1156:15)",
+      "reason": "gap: no bloom filter in existence filters, so a resumed query that lost documents is read again in full (same result, more reads)"
+    },
+    {
+      "name": "test/integration/api_internal/query.test.ts > (Persistence=indexeddb) Queries bloom filter should avert a full re-query when documents were added, deleted, removed, updated, and unchanged since the resume token",
+      "error": "AssertionError: existenceFilterMismatches: expected [] to have a length of 1 but got +0\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1389:20)\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1156:15)",
+      "reason": "gap: no bloom filter in existence filters, so a resumed query that lost documents is read again in full (same result, more reads)"
+    },
+    {
+      "name": "test/integration/api_internal/query.test.ts > (Persistence=indexeddb) Queries bloom filter should correctly encode complex Unicode characters",
+      "error": "AssertionError: existenceFilterMismatches: expected [] to have a length of 1 but got +0\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1389:20)\n    at Proxy.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1156:15)",
+      "reason": "gap: no bloom filter in existence filters, so a resumed query that lost documents is read again in full (same result, more reads)"
+    },
+    {
+      "name": "test/integration/api/aggregation.test.ts > (Persistence=memory_lru_gc) Count queries getCountFromServer error message contains console link if missing index",
+      "error": "Error: promise resolved \"AggregateQuerySnapshot{ …(4) }\" instead of rejecting\n    at Assertion.__VITEST_REJECTS__ (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1747:17)\n    at Assertion.propertyGetter (http://localhost:63315/node_modules/.vite/vitest/ef98362b8a6b0c8cd804b0d227aa1ffeaba89786/deps/<email>?v=adb41fc5:1245:24)",
+      "reason": "deliberate: Cinder answers a query without a composite index, so there is no missing-index error"
+    },
+    {
+      "name": "test/integration/api/aggregation.test.ts > (Persistence=indexeddb) Count queries getCountFromServer error message contains console link if missing index",
+      "error": "Error: promise resolved \"AggregateQuerySnapshot{ …(4) }\" instead of rejecting\n    at Assertion.__VITEST_REJECTS__ (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1747:17)\n    at Assertion.propertyGetter (http://localhost:63315/node_modules/.vite/vitest/ef98362b8a6b0c8cd804b0d227aa1ffeaba89786/deps/<email>?v=adb41fc5:1245:24)",
+      "reason": "deliberate: Cinder answers a query without a composite index, so there is no missing-index error"
+    },
+    {
+      "name": "test/integration/api/aggregation.test.ts > (Persistence=memory_lru_gc) Aggregation queries getAggregateFromServer error message contains console link good if missing index",
+      "error": "Error: promise resolved \"AggregateQuerySnapshot{ …(4) }\" instead of rejecting\n    at Assertion.__VITEST_REJECTS__ (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1747:17)\n    at Assertion.propertyGetter (http://localhost:63315/node_modules/.vite/vitest/ef98362b8a6b0c8cd804b0d227aa1ffeaba89786/deps/<email>?v=adb41fc5:1245:24)",
+      "reason": "deliberate: Cinder answers a query without a composite index, so there is no missing-index error"
+    },
+    {
+      "name": "test/integration/api/aggregation.test.ts > (Persistence=indexeddb) Aggregation queries getAggregateFromServer error message contains console link good if missing index",
+      "error": "Error: promise resolved \"AggregateQuerySnapshot{ …(4) }\" instead of rejecting\n    at Assertion.__VITEST_REJECTS__ (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/expect/dist/index.js?v=0673e0eb:1747:17)\n    at Assertion.propertyGetter (http://localhost:63315/node_modules/.vite/vitest/ef98362b8a6b0c8cd804b0d227aa1ffeaba89786/deps/<email>?v=adb41fc5:1245:24)",
+      "reason": "deliberate: Cinder answers a query without a composite index, so there is no missing-index error"
+    },
+    {
+      "name": "test/integration/api/query.test.ts > (Persistence=memory_lru_gc) Queries can catch error message for missing index with error handler",
+      "error": "undefined",
+      "reason": "deliberate: Cinder answers a query without a composite index, so there is no missing-index error"
+    },
+    {
+      "name": "test/integration/api/query.test.ts > (Persistence=indexeddb) Queries can catch error message for missing index with error handler",
+      "error": "undefined",
+      "reason": "deliberate: Cinder answers a query without a composite index, so there is no missing-index error"
+    }
+  ],
+  "skips": {
+    "needs IndexedDB persistence (this project of the suite has none)": 14,
+    "Enterprise edition only: pipelines, BSON types, 16 MB documents": 860,
+    "skipped in the suite's source (it.skip)": 12
+  }
+}

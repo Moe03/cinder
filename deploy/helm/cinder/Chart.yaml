@@ -1,0 +1,7 @@
+apiVersion: v2
+name: cinder
+description: Cinder, a self-hosted Firebase drop-in over PostgreSQL (gateway, REST, auth, storage, functions, TTL, console).
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+keywords: [firebase, firestore, postgres, realtime]

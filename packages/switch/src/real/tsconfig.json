@@ -1,0 +1,37 @@
+// Bun resolves the real/*.ts imports through this file (nearest tsconfig wins). Candidates in order:
+//   1. this package's own node_modules (a nested copy of firebase-admin)
+//   2. installed as a dependency: <app>/node_modules/@cinderdb/switch/src/real -> <app>/node_modules/firebase-admin
+//   3. this monorepo: packages/switch/src/real -> <repo>/node_modules/firebase-admin
+// The root maps to lib/default-namespace, not lib/index.js, because resolve/bun-preload.ts replaces lib/index.js.
+// If none of them exists, set CINDER_SWITCH_ADMIN_DIR or use one of the resolvers in ../resolve.
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "firebase-admin-real": [
+        "../../node_modules/firebase-admin/lib/default-namespace",
+        "../../../../firebase-admin/lib/default-namespace",
+        "../../../../node_modules/firebase-admin/lib/default-namespace"
+      ],
+      "firebase-admin-real/app": [
+        "../../node_modules/firebase-admin/lib/app/index",
+        "../../../../firebase-admin/lib/app/index",
+        "../../../../node_modules/firebase-admin/lib/app/index"
+      ],
+      "firebase-admin-real/auth": [
+        "../../node_modules/firebase-admin/lib/auth/index",
+        "../../../../firebase-admin/lib/auth/index",
+        "../../../../node_modules/firebase-admin/lib/auth/index"
+      ],
+      "firebase-admin-real/firestore": [
+        "../../node_modules/firebase-admin/lib/firestore/index",
+        "../../../../firebase-admin/lib/firestore/index",
+        "../../../../node_modules/firebase-admin/lib/firestore/index"
+      ]
+    }
+  }
+}

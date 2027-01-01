@@ -1,0 +1,29 @@
+{{- $root := . -}}
+{{- range $group, $g := .Values.roleGroups }}
+{{- if $g.enabled }}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "cinder.fullname" $root }}-{{ $group }}
+  labels:
+    {{- include "cinder.labels" $root | nindent 4 }}
+    app.kubernetes.io/component: {{ $group }}
+spec:
+  type: {{ $root.Values.service.type }}
+  selector:
+    {{- include "cinder.selector" (dict "root" $root "group" $group) | nindent 4 }}
+  ports:
+    - name: http
+      port: {{ $root.Values.service.port }}
+      targetPort: http
+    {{- if and $root.Values.wire.enabled (eq $group $root.Values.wire.group) }}
+    - name: wire
+      port: {{ $root.Values.wire.service.port }}
+      targetPort: wire
+      {{- with $root.Values.wire.service.appProtocol }}
+      appProtocol: {{ . }}
+      {{- end }}
+    {{- end }}
+{{- end }}
+{{- end }}

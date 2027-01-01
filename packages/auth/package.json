@@ -1,0 +1,115 @@
+{
+  "name": "@cinderdb/auth",
+  "version": "0.1.0",
+  "description": "Self-hosted auth server and clients that work with code written for Firebase Auth, built on Better Auth and PostgreSQL.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moe03/cinder.git",
+    "directory": "packages/auth"
+  },
+  "keywords": [
+    "cinder",
+    "auth",
+    "firebase-auth",
+    "compatible",
+    "better-auth",
+    "postgres",
+    "self-hosted",
+    "migration"
+  ],
+  "engines": {
+    "node": ">=20.19",
+    "bun": ">=1.4"
+  },
+  "bin": {
+    "cinder-auth": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "MIGRATING.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/server.d.ts",
+      "bun": "./src/server.ts",
+      "default": "./dist/server.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "bun": "./src/server.ts",
+      "default": "./dist/server.js"
+    },
+    "./http": {
+      "types": "./dist/http.d.ts",
+      "bun": "./src/http.ts",
+      "default": "./dist/http.js"
+    },
+    "./admin": {
+      "types": "./dist/admin.d.ts",
+      "bun": "./src/admin.ts",
+      "default": "./dist/admin.js"
+    },
+    "./admin-rpc": {
+      "types": "./dist/admin-rpc.d.ts",
+      "bun": "./src/admin-rpc.ts",
+      "default": "./dist/admin-rpc.js"
+    },
+    "./jwks": {
+      "types": "./dist/jwks-verify.d.ts",
+      "bun": "./src/jwks-verify.ts",
+      "default": "./dist/jwks-verify.js"
+    },
+    "./web": {
+      "types": "./dist/web.d.ts",
+      "bun": "./src/web.ts",
+      "default": "./dist/web.js"
+    },
+    "./firebase-bridge-web": {
+      "types": "./dist/firebase-bridge-web.d.ts",
+      "bun": "./src/firebase-bridge-web.ts",
+      "default": "./dist/firebase-bridge-web.js"
+    },
+    "./import": {
+      "types": "./dist/import-firebase-users.d.ts",
+      "bun": "./src/import-firebase-users.ts",
+      "default": "./dist/import-firebase-users.js"
+    },
+    "./scrypt": {
+      "types": "./dist/firebase-scrypt.d.ts",
+      "bun": "./src/firebase-scrypt.ts",
+      "default": "./dist/firebase-scrypt.js"
+    },
+    "./email-webhook": {
+      "types": "./dist/email-webhook.d.ts",
+      "bun": "./src/email-webhook.ts",
+      "default": "./dist/email-webhook.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "prepack": "bun ../../scripts/copy-legal.ts",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@cinderdb/triggers": "workspace:*",
+    "better-auth": "^1.7.30",
+    "jose": "^6.3.0",
+    "pg": "^8.23.1",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "@types/node": "^22",
+    "@types/pg": "^8.23.1",
+    "typescript": "^5.9.0"
+  }
+}

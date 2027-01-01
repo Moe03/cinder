@@ -1,0 +1,44 @@
+{
+  "$comment": "Intended values the leak scanner may see. Every entry needs a reason. Fields: rule, path (glob), match (exact), regex. Prefer the narrowest entry.",
+  "allow": [
+    {
+      "rule": "brand-reference",
+      "path": "{SECURITY.md,CODE_OF_CONDUCT.md,README.md,docs/**,blog/**}",
+      "reason": "Public maintainer attribution and disclosure contacts."
+    },
+    {
+      "rule": "email",
+      "match": "moe@convocore.app",
+      "reason": "Public security and conduct contact (SECURITY.md, CODE_OF_CONDUCT.md)."
+    },
+    {
+      "rule": "email",
+      "match": "conduct@convocore.ai",
+      "reason": "Public code of conduct contact."
+    },
+    {
+      "rule": "high-entropy",
+      "path": "packages/parity-tests/emulator.sh",
+      "regex": "^[0-9a-f]{64}$",
+      "reason": "Published SHA-256 of the public Firestore emulator jar, used to verify the download."
+    },
+    {
+      "rule": "ip-address",
+      "path": "packages/auth/test/rate-limit.test.ts",
+      "match": "9.9.9.9",
+      "reason": "Quad9's public resolver address, used as a spoofed X-Forwarded-For / client-ip value in the rate-limit tests; not one of our hosts."
+    },
+    {
+      "rule": "url-credentials",
+      "path": "packages/auth/test/email-webhook.test.ts",
+      "regex": "^https://u:p@mail\\.example\\.com/$",
+      "reason": "Placeholder credentials on a reserved example.com host: the test checks that webhook URLs with credentials are refused."
+    },
+    {
+      "rule": "denylist",
+      "path": "{SECURITY.md,CODE_OF_CONDUCT.md,scripts/leak-scan.allow.json}",
+      "regex": "^(moe|convocore\\.app)$",
+      "reason": "The public security and conduct contact address, moe@convocore.app, chosen by the maintainer."
+    }
+  ]
+}

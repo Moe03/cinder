@@ -1,0 +1,2346 @@
+{
+  "suite": "python-firestore",
+  "repo": "https://github.com/googleapis/python-firestore",
+  "tag": "v2.23.0",
+  "total": 847,
+  "passed": 264,
+  "failed": 32,
+  "skipped": 551,
+  "seconds": 28,
+  "failures": [
+    {
+      "name": "tests.system.test_system::test_collections_w_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_document_collections_w_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_list_collections_with_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[count-5-None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[sum-100-None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[avg-4.0-None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_query_in_transaction_with_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collections_w_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_document_collections_w_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_list_collections_with_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[count-5-None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[sum-100-None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[avg-4.0-None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_with_read_time[None]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_collections_w_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_document_collections_w_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_list_collections_with_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[count-5-system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[sum-100-system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[avg-4.0-system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system::test_query_in_transaction_with_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collections_w_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_document_collections_w_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_list_collections_with_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[count-5-system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[sum-100-system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[avg-4.0-system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_with_read_time[system-tests-named-db]",
+      "reason": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported"
+    }
+  ],
+  "skips": [
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[aggregates.yaml: testAggregates - count]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[aggregates.yaml: testAggregates - count_if]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[aggregates.yaml: testAggregates - count_distinct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[aggregates.yaml: testAggregates - avg, count, max]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[aggregates.yaml: testGroupBysAndAggregate]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[aggregates.yaml: testMinMax]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[math.yaml: testMathFunctionExpressionessions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[math.yaml: testRoundFunctionExpressionessions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[math.yaml: testArithmeticOperations]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: selectSpecificFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: addAndRemoveFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testPipelineWithOffsetAndLimit]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testSampleLimit]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testSamplePercentage]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testUnion]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testDocumentId]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testCollectionGroup]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testDistinct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testDocuments]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testDatabase]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testRawStage]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testUnnest]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: testUnnestWithOptions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[general.yaml: replaceWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: whereByMultipleConditions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: whereByOrCondition]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testComparisonOperators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testLogicalOperators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testIsNull]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testIsNan]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testIsAbsent]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testIfAbsent]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testIsError]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testIfError]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testLogicalMinMax]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[logical.yaml: testLogicalMinMaxWithMultipleInputs]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[date_and_time.yaml: testCurrentTimestamp]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayContainsAny]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayContainsAll]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayConcatMultiple]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayContainsAnyWithField]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayConcatLiterals]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayGet]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[array.yaml: testArrayGet_NegativeOffset]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: testStringConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: testStartsWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: testEndsWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: testCharLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: CharLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: ByteLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: testRegexContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: testRegexMatches]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: ToLower]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: ToUpper]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: Trim]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: StringReverse]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: Substring]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: Substring without length]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[string.yaml: Join]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[map.yaml: testMapGet]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[map.yaml: testMapGetWithField]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[map.yaml: testMapRemove]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[map.yaml: testMapMerge]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[map.yaml: testNestedFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[vector.yaml: testFindNearestEuclidean]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_parse_proto[vector.yaml: testFindNearestDotProduct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_expected_errors[aggregates.yaml: testGroupBysWithoutAccumulators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[aggregates.yaml: testAggregates - count]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[aggregates.yaml: testAggregates - count_if]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[aggregates.yaml: testAggregates - count_distinct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[aggregates.yaml: testAggregates - avg, count, max]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[aggregates.yaml: testGroupBysAndAggregate]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[aggregates.yaml: testMinMax]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[aggregates.yaml: testSum]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[math.yaml: testFieldToFieldArithmetic]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[math.yaml: testMathFunctionExpressionessions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[math.yaml: testRoundFunctionExpressionessions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[math.yaml: testArithmeticOperations]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: selectSpecificFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: addAndRemoveFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testPipelineWithOffsetAndLimit]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testSampleLimit]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testUnion]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testUnionFullCollection]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testDocumentId]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testCollectionId]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testCollectionGroup]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testDistinct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testDocuments]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testDatabase]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testRawStage]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testUnnest]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: testUnnestWithOptions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[general.yaml: replaceWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: whereByMultipleConditions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: whereByOrCondition]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testComparisonOperators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testLogicalOperators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testIsNull]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testIsNan]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testIsAbsent]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testIfAbsent]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testIsError]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testIfError]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testLogicalMinMax]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testLogicalMinMaxWithMultipleInputs]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testGreaterThanOrEqual]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testInAndNotIn]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testExists]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testXor]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testConditional]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testFieldToFieldComparison]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testExistsNegative]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[logical.yaml: testConditionalWithFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[date_and_time.yaml: testCurrentTimestamp]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[date_and_time.yaml: testTimestampFunctionExpressions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayContainsAny]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayContainsAll]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayReverse]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayConcatMultiple]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayContainsAnyWithField]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayConcatLiterals]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayGet]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[array.yaml: testArrayGet_NegativeOffset]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testStringConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testStartsWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testEndsWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testCharLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: CharLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: ByteLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testLike]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testRegexContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testRegexMatches]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: testStringContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: ToLower]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: ToUpper]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: Trim]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: StringReverse]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: Substring]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: Substring without length]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[string.yaml: Join]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[map.yaml: testMapGet]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[map.yaml: testMapGetWithField]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[map.yaml: testMapRemove]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[map.yaml: testMapMerge]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[map.yaml: testNestedFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[map.yaml: testMapMergeLiterals]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[vector.yaml: testVectorLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[vector.yaml: testFindNearestEuclidean]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[vector.yaml: testFindNearestDotProduct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[vector.yaml: testDotProductWithConstant]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[vector.yaml: testEuclideanDistanceWithConstant]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results[vector.yaml: testCosineDistanceWithConstant]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_expected_errors_async[aggregates.yaml: testGroupBysWithoutAccumulators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[aggregates.yaml: testAggregates - count]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[aggregates.yaml: testAggregates - count_if]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[aggregates.yaml: testAggregates - count_distinct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[aggregates.yaml: testAggregates - avg, count, max]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[aggregates.yaml: testGroupBysAndAggregate]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[aggregates.yaml: testMinMax]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[aggregates.yaml: testSum]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[math.yaml: testFieldToFieldArithmetic]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[math.yaml: testMathFunctionExpressionessions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[math.yaml: testRoundFunctionExpressionessions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[math.yaml: testArithmeticOperations]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: selectSpecificFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: addAndRemoveFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testPipelineWithOffsetAndLimit]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testSampleLimit]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testUnion]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testUnionFullCollection]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testDocumentId]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testCollectionId]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testCollectionGroup]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testDistinct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testDocuments]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testDatabase]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testRawStage]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testUnnest]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: testUnnestWithOptions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[general.yaml: replaceWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: whereByMultipleConditions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: whereByOrCondition]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testComparisonOperators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testLogicalOperators]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testIsNull]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testIsNan]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testIsAbsent]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testIfAbsent]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testIsError]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testIfError]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testLogicalMinMax]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testLogicalMinMaxWithMultipleInputs]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testGreaterThanOrEqual]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testInAndNotIn]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testExists]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testXor]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testConditional]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testFieldToFieldComparison]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testExistsNegative]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[logical.yaml: testConditionalWithFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[date_and_time.yaml: testCurrentTimestamp]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[date_and_time.yaml: testTimestampFunctionExpressions]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayContainsAny]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayContainsAll]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayReverse]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayConcatMultiple]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayContainsAnyWithField]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayConcatLiterals]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayGet]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[array.yaml: testArrayGet_NegativeOffset]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testStringConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testStartsWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testEndsWith]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testConcat]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testCharLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: CharLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: ByteLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testLike]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testRegexContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testRegexMatches]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: testStringContains]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: ToLower]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: ToUpper]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: Trim]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: StringReverse]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: Substring]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: Substring without length]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[string.yaml: Join]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[map.yaml: testMapGet]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[map.yaml: testMapGetWithField]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[map.yaml: testMapRemove]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[map.yaml: testMapMerge]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[map.yaml: testNestedFields]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[map.yaml: testMapMergeLiterals]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[vector.yaml: testVectorLength]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[vector.yaml: testFindNearestEuclidean]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[vector.yaml: testFindNearestDotProduct]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[vector.yaml: testDotProductWithConstant]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[vector.yaml: testEuclideanDistanceWithConstant]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_pipeline_acceptance::test_pipeline_results_async[vector.yaml: testCosineDistanceWithConstant]",
+      "reason": "Pipeline tests are currently not supported by emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_no_explain_options[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_no_explain_options[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.COSINE-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_euclid[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_cosine[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.COSINE-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[None-DistanceMeasure.EUCLIDEAN]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[None-DistanceMeasure.COSINE]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_euclid[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_cosine[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_no_explain_options[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_no_explain_options[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_update_document[None]",
+      "reason": "Internal Issue b/137867104"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_legacy_where[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_eq_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_array_contains_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_in_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_not_eq_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_not_in_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_array_contains_any_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_order_by[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_field_path[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_wo_results[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_multiple_filters[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_offset[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_no_explain_options[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_no_explain_options[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_explain_mode[enterprise-db-native-execute]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_explain_mode[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_analyze_mode[enterprise-db-native-execute]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_analyze_mode[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_using_additional_options[enterprise-db-native-execute]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_using_additional_options[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_w_read_time[enterprise-db-native]",
+      "reason": "Pipeline query not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_unary[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_group_queries[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_group_queries_filters[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_partition_query_no_partitions[None]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_partition_query[None]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_get_all[None]",
+      "reason": "Internal Issue b/137865992"
+    },
+    {
+      "name": "tests.system.test_system::test_repro_429[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_sum_query_with_start_at[None]",
+      "reason": "backend fix required"
+    },
+    {
+      "name": "tests.system.test_system::test_avg_query_with_start_at[None]",
+      "reason": "backend fix required"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_no_explain_options[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_no_explain_options[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_and_composite_filter[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_or_composite_filter[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_complex_composite_filter[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[None-count-aggregation_args0-3]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[None-sum-b-12]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[None-avg-b-4]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_or_query_in_transaction[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_in_transaction_with_explain_options[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.COSINE-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_euclid[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_cosine[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.COSINE-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.EUCLIDEAN-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.COSINE-None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_euclid[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_cosine[None]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_no_explain_options[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_no_explain_options[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_update_document[None]",
+      "reason": "Internal Issue b/137867104"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_legacy_where[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_eq_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_array_contains_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_in_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_array_contains_any_op[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_order_by[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_field_path[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_wo_results[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_multiple_filters[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_offset[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_no_explain_options[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_no_explain_options[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_explain_mode[enterprise-db-native-execute]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_explain_mode[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_analyze_mode[enterprise-db-native-execute]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_analyze_mode[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_using_additional_options[enterprise-db-native-execute]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_using_additional_options[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_w_read_time[enterprise-db-native]",
+      "reason": "Pipeline query not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_unary[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_group_queries[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_group_queries_filters[None]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_no_explain_options[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_no_explain_options[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_partition_query_no_partitions[None]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_partition_query[None]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_get_all[None]",
+      "reason": "Internal Issue b/137865992"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_true[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_false[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_true[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_false[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_no_explain_options[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_true[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_false[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_no_explain_options[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_true[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_false[None]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_no_explain_options[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_no_explain_options[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.COSINE-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_euclid[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_cosine[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.COSINE-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[system-tests-named-db-DistanceMeasure.EUCLIDEAN]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[system-tests-named-db-DistanceMeasure.COSINE]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_euclid[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_cosine[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_no_explain_options[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_no_explain_options[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_update_document[system-tests-named-db]",
+      "reason": "Internal Issue b/137867104"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_legacy_where[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_eq_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_array_contains_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_in_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_not_eq_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_not_in_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_array_contains_any_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_order_by[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_field_path[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_wo_results[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_multiple_filters[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_offset[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_no_explain_options[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_no_explain_options[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_unary[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_group_queries[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_group_queries_filters[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_partition_query_no_partitions[system-tests-named-db]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_partition_query[system-tests-named-db]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_get_all[system-tests-named-db]",
+      "reason": "Internal Issue b/137865992"
+    },
+    {
+      "name": "tests.system.test_system::test_repro_429[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_sum_query_with_start_at[system-tests-named-db]",
+      "reason": "backend fix required"
+    },
+    {
+      "name": "tests.system.test_system::test_avg_query_with_start_at[system-tests-named-db]",
+      "reason": "backend fix required"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_no_explain_options[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_no_explain_options[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_and_composite_filter[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_or_composite_filter[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_complex_composite_filter[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[system-tests-named-db-count-aggregation_args0-3]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[system-tests-named-db-sum-b-12]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[system-tests-named-db-avg-b-4]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_or_query_in_transaction[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_in_transaction_with_explain_options[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.COSINE-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_euclid[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_cosine[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.COSINE-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.COSINE-system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_euclid[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_cosine[system-tests-named-db]",
+      "reason": "Require index and seed data"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_no_explain_options[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_no_explain_options[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_update_document[system-tests-named-db]",
+      "reason": "Internal Issue b/137867104"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_legacy_where[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_eq_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_array_contains_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_in_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_array_contains_any_op[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_order_by[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_field_path[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_wo_results[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_multiple_filters[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_offset[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_no_explain_options[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_no_explain_options[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_unary[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_group_queries[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_group_queries_filters[system-tests-named-db]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_no_explain_options[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_no_explain_options[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_partition_query_no_partitions[system-tests-named-db]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_partition_query[system-tests-named-db]",
+      "reason": "PartitionQuery not implemented in emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_get_all[system-tests-named-db]",
+      "reason": "Internal Issue b/137865992"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_true[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_false[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_true[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_false[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_no_explain_options[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_true[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_false[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_no_explain_options[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_true[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_false[system-tests-named-db]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_legacy_where[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_eq_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_array_contains_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_in_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_not_eq_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_not_in_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_simple_field_array_contains_any_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_order_by[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_field_path[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_wo_results[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_multiple_filters[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_offset[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_no_explain_options[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_no_explain_options[enterprise-db-native-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system::test_collection_group_queries[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_group_queries_filters[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_repro_429[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_and_composite_filter[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_or_composite_filter[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_query_with_complex_composite_filter[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[enterprise-db-native-count-aggregation_args0-3]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[enterprise-db-native-sum-b-12]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_in_transaction[enterprise-db-native-avg-b-4]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system::test_or_query_in_transaction[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_legacy_where[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_eq_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_array_contains_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_in_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_simple_field_array_contains_any_op[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_order_by[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_field_path[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_wo_results[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_multiple_filters[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_offset[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_no_explain_options[enterprise-db-native-stream]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_no_explain_options[enterprise-db-native-get]",
+      "reason": "Query profile not supported in emulator."
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_group_queries[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_group_queries_filters[enterprise-db-native]",
+      "reason": "skip pipeline verification on emulator"
+    }
+  ]
+}

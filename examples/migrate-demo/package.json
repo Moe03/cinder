@@ -1,0 +1,24 @@
+{
+  "name": "cinder-example-migrate-demo",
+  "private": true,
+  "type": "module",
+  "description": "Zero-downtime migration demo: a firebase-admin app moves from the Firestore emulator to Postgres under load, every step of docs/migration-guide.md.",
+  "scripts": {
+    "demo": "bun run.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@cinderdb/admin": "workspace:*",
+    "@cinderdb/backfill": "workspace:*",
+    "@cinderdb/switch": "workspace:*",
+    "@cinderdb/sync": "workspace:*",
+    "firebase-admin": "^13.6.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.9.0"
+  }
+}

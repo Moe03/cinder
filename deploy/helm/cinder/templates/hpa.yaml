@@ -1,0 +1,35 @@
+{{- $root := . -}}
+{{- range $group, $g := .Values.roleGroups }}
+{{- if and $g.enabled $g.autoscaling.enabled }}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: {{ include "cinder.fullname" $root }}-{{ $group }}
+  labels:
+    {{- include "cinder.labels" $root | nindent 4 }}
+    app.kubernetes.io/component: {{ $group }}
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: {{ include "cinder.fullname" $root }}-{{ $group }}
+  minReplicas: {{ $g.autoscaling.minReplicas }}
+  maxReplicas: {{ $g.autoscaling.maxReplicas }}
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: {{ $g.autoscaling.targetCPUUtilizationPercentage }}
+  behavior:
+    # WebSocket sessions are long-lived: scale down slowly so clients are not bounced around.
+    scaleDown:
+      stabilizationWindowSeconds: 300
+      policies:
+        - type: Pods
+          value: 1
+          periodSeconds: 120
+{{- end }}
+{{- end }}

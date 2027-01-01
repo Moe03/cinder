@@ -1,0 +1,7 @@
+node_modules/
+_reference/
+.env*
+dist/
+# Private review output and leak-scan denylist: never published.
+reports/
+packages/wire/src/__tests__/.emulators/

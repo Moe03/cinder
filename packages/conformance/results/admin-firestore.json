@@ -1,0 +1,1025 @@
+{
+  "suite": "admin-firestore",
+  "generatedAt": "2026-12-27T18:45:24.506Z",
+  "filter": {
+    "grep": null,
+    "files": null
+  },
+  "total": 1555,
+  "passed": 691,
+  "failed": 244,
+  "skipped": 620,
+  "runs": [
+    {
+      "suite": "nodejs-firestore",
+      "transport": "grpc",
+      "tag": "v8.3.0",
+      "total": 774,
+      "passed": 342,
+      "failed": 122,
+      "skipped": 310,
+      "failures": [
+        {
+          "title": "Aggregation queries can run count within a transaction with readtime",
+          "error": "9 FAILED_PRECONDITION: cinder does not keep old document versions: readTime is not supported"
+        },
+        {
+          "title": "Transaction class supports read-only transactions with custom read-time",
+          "error": "9 FAILED_PRECONDITION: cinder does not keep old document versions: readTime is not supported"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        }
+      ],
+      "durationMs": 1768143
+    },
+    {
+      "suite": "nodejs-firestore",
+      "transport": "rest",
+      "tag": "v8.3.0",
+      "total": 774,
+      "passed": 342,
+      "failed": 122,
+      "skipped": 310,
+      "failures": [
+        {
+          "title": "Aggregation queries can run count within a transaction with readtime",
+          "error": "{\"error\":{\"code\":400,\"message\":\"cinder does not keep old document versions: readTime is not supported\",\"status\":\"FAILED_PRECONDITION\"}}"
+        },
+        {
+          "title": "Transaction class supports read-only transactions with custom read-time",
+          "error": "{\"error\":{\"code\":400,\"message\":\"cinder does not keep old document versions: readTime is not supported\",\"status\":\"FAILED_PRECONDITION\"}}"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL GRPC bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY NON-GLOBAL-OTEL REST bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL GRPC bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference create()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference delete()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference set()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference update()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST document reference list collections",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST aggregate query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST collection reference add()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST collection reference list documents",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST query get()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST firestore getAll()",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST transaction",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST batch",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST partition query",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests IN-MEMORY GLOBAL-OTEL REST bulk writer",
+          "error": "expected '127.0.0.1:22080' to equal 'firestore.googleapis.com:443'"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL GRPC bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E NON-GLOBAL-OTEL REST bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL GRPC bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference get()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference create()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference delete()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference set()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference update()",
+          "error": "Could not find expected number of spans (3): expected +0 to be at least 3"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST document reference list collections",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST aggregate query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST collection reference add()",
+          "error": "Could not find expected number of spans (4): expected +0 to be at least 4"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST collection reference list documents",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST query get()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST firestore getAll()",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST transaction",
+          "error": "Could not find expected number of spans (7): expected +0 to be at least 7"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST batch",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST partition query",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        },
+        {
+          "title": "Tracing Tests E2E GLOBAL-OTEL REST bulk writer",
+          "error": "Could not find expected number of spans (2): expected +0 to be at least 2"
+        }
+      ],
+      "durationMs": 1754159
+    },
+    {
+      "suite": "admin-node",
+      "tag": "v14.7.0",
+      "total": 7,
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "failures": [],
+      "durationMs": 1417
+    }
+  ],
+  "serverErrors": []
+}

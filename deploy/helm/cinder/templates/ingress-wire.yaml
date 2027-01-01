@@ -1,0 +1,33 @@
+{{- if and .Values.wire.enabled .Values.wire.ingress.enabled }}
+{{- $full := include "cinder.fullname" . -}}
+# gRPC (and HTTP/2) to the wire role of the {{ .Values.wire.group }} group.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: {{ $full }}-wire
+  labels:
+    {{- include "cinder.labels" . | nindent 4 }}
+    app.kubernetes.io/component: wire
+  annotations:
+    {{- with .Values.wire.ingress.annotations }}
+    {{- toYaml . | nindent 4 }}
+    {{- end }}
+spec:
+  {{- if .Values.wire.ingress.className }}
+  ingressClassName: {{ .Values.wire.ingress.className }}
+  {{- end }}
+  {{- with .Values.wire.ingress.tls }}
+  tls:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
+  rules:
+    - host: {{ .Values.wire.ingress.host | quote }}
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: {{ $full }}-{{ .Values.wire.group }}
+                port: { name: wire }
+{{- end }}

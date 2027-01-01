@@ -1,0 +1,189 @@
+{
+  "suite": "firebase-tools-storage",
+  "repo": "firebase/firebase-tools",
+  "tag": "v15.11.0",
+  "mode": "the tests start `firebase emulators:start` themselves; shims/bin/firebase runs `cinder emulators:start` (ports 9199, 9099, 4000 of their firebase.json)",
+  "total": 106,
+  "passed": 71,
+  "failed": 35,
+  "skipped": 0,
+  "seconds": 161,
+  "failures": [
+    {
+      "name": "Multiple Storage Deploy Targets should enforce different rules for different targets",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Import Emulator Data retrieves file from imported flattened emulator data",
+      "error": "failed to resolve startup before process.stdout closed",
+      "reason": "gap: `cinder emulators:start` has no --import"
+    },
+    {
+      "name": "Import Emulator Data \"after each\" hook for \"retrieves file from imported flattened emulator data\"",
+      "error": "Timeout of 5000ms exceeded. For async tests and hooks, ensure \"done()\" is called; if returning a Promise, ensure it resolves. (<suite>/firebase-tools/scripts/storage-emulator-integration/import/tests.ts)",
+      "reason": "gap: `cinder emulators:start` has no --import"
+    },
+    {
+      "name": "(6 tests never ran: a hook before them failed)",
+      "error": "6 not run",
+      "reason": "gap: `cinder emulators:start` has no --import"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload upload should accept subsequent resumable upload commands without an auth header",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload upload should handle resumable uploads with an empty buffer",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload upload should return 403 when resumable upload is unauthenticated",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload upload should return 403 when resumable upload is unauthenticated and finalize is called again",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload upload should return 200 when resumable upload succeeds and finalize is called again",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload upload should return 400 both times when finalize is called on cancelled upload",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload upload should handle resumable uploads with without upload protocol set",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload cancel should cancel upload successfully",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload cancel should return 200 when cancelling already cancelled upload",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload cancel should return 400 when cancelling finalized resumable upload",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests resumable upload cancel should return 404 when cancelling non-existent upload",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests gzip should serve gunzipped file by default",
+      "error": "expected '31' to be undefined",
+      "reason": "deliberate: gzip objects are served as they were stored"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests gzip should serve gzipped file if Accept-Encoding header allows",
+      "error": "expected undefined to deeply equal 'gzip'",
+      "reason": "deliberate: gzip objects are served as they were stored"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests upload status should update the status to active after an upload is started",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests upload status should update the status to cancelled after an upload is cancelled",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests upload status should update the status to final after an upload is finalized",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\"",
+      "reason": "deliberate: a resumable upload must declare its size (X-Goog-Upload-Header-Content-Length), which the rules and limits check first; every Firebase SDK sends it"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests tokens should generate new token on create_token",
+      "error": "expected 200 \"OK\", got 405 \"Method Not Allowed\"",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests tokens should return a 400 if create_token value is invalid",
+      "error": "expected 400 \"Bad Request\", got 405 \"Method Not Allowed\"",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests tokens should return a 403 for create_token if auth header is invalid",
+      "error": "expected 403 \"Forbidden\", got 405 \"Method Not Allowed\"",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests tokens should delete a download token",
+      "error": "expected 200 \"OK\", got 405 \"Method Not Allowed\"",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests tokens should regenerate a new token if the last remaining one is deleted",
+      "error": "expected 200 \"OK\", got 405 \"Method Not Allowed\"",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "Firebase Storage endpoint conformance tests tokens should return a 403 for delete_token if auth header is invalid",
+      "error": "expected 403 \"Forbidden\", got 405 \"Method Not Allowed\"",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "GCS endpoint conformance tests Headers should set default response headers on object download",
+      "error": "expected undefined to deeply equal 'attachment; filename*=testFile'",
+      "reason": "difference: default metadata fields and null custom values"
+    },
+    {
+      "name": "GCS endpoint conformance tests Gzip should serve gunzipped file by default",
+      "error": "expected 'gzip' to be undefined",
+      "reason": "deliberate: gzip objects are served as they were stored"
+    },
+    {
+      "name": "GCS Javascript SDK conformance tests .file() #copy() should set null custom metadata values to empty strings",
+      "error": "expected { Object (kind, id, ...) } to have deep property 'metadata' of { foo: 'bar', nullMetadata: '' }, but got { foo: 'bar' }",
+      "reason": "difference: default metadata fields and null custom values"
+    },
+    {
+      "name": "GCS Javascript SDK conformance tests .file() #copy() should preserve firebaseStorageDownloadTokens",
+      "error": "expected { Object (kind, id, ...) } to have deep property 'metadata' of { Object (firebaseStorageDownloadTokens) }, but got { Object (firebasestoragedownloadtokens) }",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "GCS Javascript SDK conformance tests .file() #makePublic() should no-op",
+      "error": "cinder storage: makePublic on bucket <bucket> (the backend is not publicly readable; use getSignedUrl) is not supported",
+      "reason": "deliberate: refused when the backend is not publicly readable, as in the dev stack"
+    },
+    {
+      "name": "GCS Javascript SDK conformance tests .file() #makePublic() should not interfere with downloading of bytes via public URL",
+      "error": "cinder storage: makePublic on bucket <bucket> (the backend is not publicly readable; use getSignedUrl) is not supported",
+      "reason": "deliberate: refused when the backend is not publicly readable, as in the dev stack"
+    },
+    {
+      "name": "GCS Javascript SDK conformance tests .file() #getMetadata() should return generated metadata for new upload",
+      "error": "expected [ Array(18) ] to have the same members as [ Array(17) ]",
+      "reason": "gap: download tokens are made from a secret, so they are not in the metadata and cannot be added or deleted one by one"
+    },
+    {
+      "name": "GCS Javascript SDK conformance tests .file() #setMetadata() should allow overriding of default metadata",
+      "error": "expected { Object (kind, id, ...) } to deeply equal { Object (bucket, contentType, ...) }",
+      "reason": "difference: default metadata fields and null custom values"
+    },
+    {
+      "name": "GCS Javascript SDK conformance tests .file() #setMetadata() should ignore any unknown fields",
+      "error": "The object field nada is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    }
+  ],
+  "skips": {}
+}

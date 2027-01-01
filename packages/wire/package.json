@@ -1,0 +1,73 @@
+{
+  "name": "@cinderdb/wire",
+  "description": "Google wire protocols for cinder: Firestore gRPC and REST v1, Identity Toolkit and Firebase Storage REST, so the official Firebase SDKs connect unmodified.",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19",
+    "bun": ">=1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moe03/cinder.git"
+  },
+  "files": [
+    "dist",
+    "src",
+    "protos",
+    "!src/**/__tests__",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "keywords": [
+    "cinder",
+    "firestore",
+    "grpc",
+    "firebase",
+    "emulator",
+    "identity-toolkit",
+    "compatible"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./*": {
+      "bun": "./src/*.ts",
+      "types": "./dist/*.d.ts",
+      "default": "./dist/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "prepack": "bun ../../scripts/copy-legal.ts",
+    "build": "bun ../../scripts/build-package.ts",
+    "test": "bun test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "parity": "bun src/__tests__/parity/run-admin-parity.ts"
+  },
+  "dependencies": {
+    "@cinderdb/auth": "workspace:*",
+    "@cinderdb/core": "workspace:*",
+    "@cinderdb/policy": "workspace:*",
+    "@cinderdb/realtime": "workspace:*",
+    "@cinderdb/storage": "workspace:*",
+    "pg": "^8.13.0",
+    "protobufjs": "^7.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "@types/pg": "^8.11.0",
+    "firebase": "^10.14.1",
+    "firebase-admin": "^13.6.0",
+    "playwright-core": "^1.57.0",
+    "typescript": "^5.9.0",
+    "@cinderdb/parity-tests": "workspace:*"
+  }
+}

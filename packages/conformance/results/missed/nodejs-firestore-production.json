@@ -1,0 +1,31 @@
+{
+  "suite": "nodejs-firestore-production",
+  "repo": "googleapis/nodejs-firestore",
+  "tag": "v8.3.0",
+  "mode": "the suite's own production mode; google-front.mjs answers for firestore.googleapis.com and forwards to a Cinder wire server",
+  "total": 715,
+  "passed": 394,
+  "failed": 3,
+  "skipped": 318,
+  "seconds": 83,
+  "failures": [
+    {
+      "name": "Aggregation queries can run count within a transaction with readtime",
+      "error": "9 FAILED_PRECONDITION: cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "Transaction class supports read-only transactions with custom read-time",
+      "error": "9 FAILED_PRECONDITION: cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "(426 tests never ran: a hook before them failed)",
+      "error": "426 not run",
+      "reason": "needs Google: the tests read their spans back from Cloud Trace"
+    }
+  ],
+  "skips": {
+    "skipped by the suite itself": 318
+  }
+}

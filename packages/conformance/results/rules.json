@@ -1,0 +1,24 @@
+{
+  "suite": "rules",
+  "target": "cinder",
+  "tag": "firebase@13.5.1",
+  "total": 84,
+  "passed": 84,
+  "failed": 0,
+  "skipped": 0,
+  "failures": [],
+  "groups": {
+    "rules-unit-testing": {
+      "total": 42,
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0
+    },
+    "scenarios": {
+      "total": 42,
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0
+    }
+  }
+}

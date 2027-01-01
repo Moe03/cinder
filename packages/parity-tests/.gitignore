@@ -1,0 +1,5 @@
+node_modules/
+.emulator/
+firebase-debug.log
+# Generated on your machine: emulator results and run reports are never committed.
+reports/

@@ -1,0 +1,742 @@
+{
+  "batchAndTx": [
+    [
+      "sequentialTx",
+      5
+    ],
+    [
+      "createInTx",
+      "created",
+      {
+        "by": "tx"
+      }
+    ],
+    [
+      "readAfterWrite",
+      "invalid-argument"
+    ],
+    [
+      "notWrittenAfterReadAfterWrite",
+      false
+    ],
+    [
+      "throwInTx",
+      "app/custom"
+    ],
+    [
+      "notWrittenAfterThrow",
+      false
+    ],
+    [
+      "updateMissingInTx",
+      "not-found"
+    ],
+    [
+      "batch",
+      [
+        [
+          "b0",
+          true
+        ],
+        [
+          "b1",
+          null
+        ],
+        [
+          "b2",
+          null
+        ],
+        [
+          "b3",
+          null
+        ],
+        [
+          "b4",
+          null
+        ],
+        [
+          "b5",
+          null
+        ],
+        [
+          "b6",
+          null
+        ],
+        [
+          "b7",
+          null
+        ],
+        [
+          "b8",
+          null
+        ],
+        [
+          "b9",
+          null
+        ]
+      ],
+      15,
+      false
+    ],
+    [
+      "commitTwice",
+      "failed-precondition"
+    ],
+    [
+      "useAfterCommit",
+      "failed-precondition"
+    ],
+    [
+      "atomicFailure",
+      "not-found",
+      false
+    ],
+    [
+      "emptyBatch",
+      "ok"
+    ]
+  ],
+  "converters": [
+    [
+      "typed",
+      true,
+      5,
+      "point",
+      10
+    ],
+    [
+      "query",
+      [
+        5,
+        10
+      ]
+    ],
+    [
+      "merge",
+      {
+        "kind": "point",
+        "x": 3,
+        "y": 40
+      }
+    ],
+    [
+      "raw",
+      "point"
+    ],
+    [
+      "refEquality",
+      true,
+      false,
+      true
+    ],
+    [
+      "docInheritsConverter",
+      true,
+      true
+    ],
+    [
+      "listener",
+      [
+        true,
+        true
+      ]
+    ],
+    [
+      "transaction",
+      40.44749683231337
+    ]
+  ],
+  "cursors": [
+    [
+      "startAtSnap",
+      "cdef"
+    ],
+    [
+      "startAfterSnap",
+      "def"
+    ],
+    [
+      "endAtSnap",
+      "abcd"
+    ],
+    [
+      "endBeforeSnap",
+      "abc"
+    ],
+    [
+      "values",
+      "cde"
+    ],
+    [
+      "desc",
+      "beca"
+    ],
+    [
+      "partialCursor",
+      "cdef"
+    ],
+    [
+      "limitToLastCursor",
+      "bcd"
+    ],
+    [
+      "whereAndCursor",
+      "ce"
+    ],
+    [
+      "snapshotImplicitId",
+      "e"
+    ],
+    [
+      "inequalityImplicitOrder",
+      "bdf"
+    ],
+    [
+      "pages",
+      "aceb",
+      "df"
+    ]
+  ],
+  "docChanges": [
+    [
+      "events",
+      [
+        [
+          3,
+          "bca",
+          [
+            [
+              "added",
+              "b",
+              -1,
+              0
+            ],
+            [
+              "added",
+              "c",
+              -1,
+              1
+            ],
+            [
+              "added",
+              "a",
+              -1,
+              2
+            ]
+          ]
+        ],
+        [
+          4,
+          "dbca",
+          [
+            [
+              "added",
+              "d",
+              -1,
+              0
+            ]
+          ]
+        ],
+        [
+          4,
+          "adbc",
+          [
+            [
+              "modified",
+              "a",
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          3,
+          "adc",
+          [
+            [
+              "removed",
+              "b",
+              2,
+              -1
+            ]
+          ]
+        ],
+        [
+          3,
+          "adc",
+          [
+            [
+              "modified",
+              "c",
+              2,
+              2
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "errors": [
+    [
+      "updateMissing",
+      "not-found"
+    ],
+    [
+      "nestedArray",
+      "invalid-argument"
+    ],
+    [
+      "deleteInSet",
+      "invalid-argument"
+    ],
+    [
+      "deleteInAdd",
+      "invalid-argument"
+    ],
+    [
+      "deleteInSetMerge",
+      "ok"
+    ],
+    [
+      "timestampInArray",
+      "invalid-argument"
+    ],
+    [
+      "functionValue",
+      "invalid-argument"
+    ],
+    [
+      "classValue",
+      "invalid-argument"
+    ],
+    [
+      "evenCollection",
+      "invalid-argument"
+    ],
+    [
+      "oddDoc",
+      "invalid-argument"
+    ],
+    [
+      "emptyCollection",
+      "invalid-argument"
+    ],
+    [
+      "emptyDocId",
+      "invalid-argument"
+    ],
+    [
+      "badOp",
+      "invalid-argument"
+    ],
+    [
+      "badDirection",
+      "ok"
+    ],
+    [
+      "tooManyCursorValues",
+      "invalid-argument"
+    ],
+    [
+      "emptyIn",
+      "invalid-argument"
+    ],
+    [
+      "emptyArrayContainsAny",
+      "invalid-argument"
+    ],
+    [
+      "limitToLastNoOrder",
+      "unimplemented"
+    ],
+    [
+      "badFieldPath",
+      "invalid-argument"
+    ],
+    [
+      "emptyFieldPath",
+      "invalid-argument"
+    ],
+    [
+      "badSource",
+      "ok"
+    ],
+    [
+      "setNotObject",
+      "invalid-argument"
+    ],
+    [
+      "undefinedValue",
+      "invalid-argument"
+    ],
+    [
+      "undefinedInArray",
+      "invalid-argument"
+    ],
+    [
+      "mergeAndMergeFields",
+      "invalid-argument"
+    ],
+    [
+      "mergeFieldMissing",
+      "invalid-argument"
+    ],
+    [
+      "unchanged",
+      {}
+    ]
+  ],
+  "listeners": [
+    [
+      "observer",
+      [
+        [
+          false,
+          null
+        ],
+        [
+          true,
+          1
+        ]
+      ]
+    ],
+    [
+      "options",
+      [
+        [
+          false,
+          null
+        ],
+        [
+          true,
+          1
+        ],
+        [
+          true,
+          2
+        ]
+      ]
+    ],
+    [
+      "twoQueryListeners",
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      "metadataShape",
+      true
+    ]
+  ],
+  "references": [
+    [
+      "data",
+      {
+        "author": {
+          "ref": "RUN-references-users/alice"
+        },
+        "meta": {
+          "editor": {
+            "ref": "RUN-references-users/bob"
+          }
+        },
+        "readers": [
+          {
+            "ref": "RUN-references-users/alice"
+          },
+          {
+            "ref": "RUN-references-users/bob"
+          }
+        ]
+      }
+    ],
+    [
+      "types",
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      "navigate",
+      true,
+      true,
+      null
+    ],
+    [
+      "eq",
+      [
+        "p1"
+      ]
+    ],
+    [
+      "in",
+      [
+        "p1",
+        "p2"
+      ]
+    ],
+    [
+      "arrayContains",
+      [
+        "p1"
+      ]
+    ],
+    [
+      "orderByRef",
+      [
+        "p2",
+        "p1"
+      ]
+    ],
+    [
+      "nested",
+      [
+        "p2"
+      ]
+    ],
+    [
+      "arrayUnionRef",
+      [
+        {
+          "ref": "RUN-references-users/alice"
+        }
+      ]
+    ]
+  ],
+  "transforms": [
+    [
+      "step1",
+      {
+        "at": null,
+        "dot.key": 1,
+        "f": 1.75,
+        "m": {
+          "deep": {
+            "w": 4,
+            "z": 3
+          },
+          "y": 2
+        },
+        "missing": 5,
+        "n": 3,
+        "tags": [
+          "a",
+          {
+            "k": 1
+          },
+          "b"
+        ]
+      }
+    ],
+    [
+      "step2",
+      {
+        "at": true,
+        "dot.key": 2,
+        "extra": [
+          1,
+          2
+        ],
+        "f": 0,
+        "m": {
+          "added": true,
+          "deep": {
+            "replaced": true
+          },
+          "y": 20
+        },
+        "missing": 5,
+        "n": 100,
+        "tags": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    [
+      "get",
+      null,
+      2,
+      true,
+      null
+    ],
+    [
+      "overwrite",
+      {
+        "only": "this"
+      }
+    ],
+    [
+      "transformsOnNewDoc",
+      {
+        "counter": 1,
+        "gone": [],
+        "list": [
+          1
+        ]
+      }
+    ],
+    [
+      "fieldValueEquality",
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "types": [
+    [
+      "roundTrip",
+      {
+        "big": 9007199254740991,
+        "blob": {
+          "blob": "AP8B"
+        },
+        "bool": false,
+        "date": {
+          "ts": [
+            1609556645,
+            678000000
+          ]
+        },
+        "empty": {
+          "list": [],
+          "map": {}
+        },
+        "float": 0.30000000000000004,
+        "geo": {
+          "geo": [
+            -33.8688,
+            151.2093
+          ]
+        },
+        "inf": "-Infinity",
+        "key with spaces": 1,
+        "nan": "NaN",
+        "neg": -42,
+        "nul": null,
+        "str": "héllo 😀 \u0000 nul",
+        "ts": {
+          "ts": [
+            1700000000,
+            123456000
+          ]
+        },
+        "ünïcödé": {
+          "nested.dot": [
+            {
+              "a": 1
+            }
+          ]
+        }
+      }
+    ],
+    [
+      "timestamp",
+      123456000,
+      1609556645678,
+      true,
+      "AP8B"
+    ],
+    [
+      "orderAsc",
+      [
+        "a_null",
+        "b_false",
+        "c_true",
+        "d_nan",
+        "e_neg",
+        "f_int",
+        "g_float",
+        "h_ts",
+        "i_str",
+        "j_str2",
+        "k_blob",
+        "l_ref",
+        "m_geo",
+        "n_arr",
+        "o_map"
+      ]
+    ],
+    [
+      "orderDesc",
+      [
+        "o_map",
+        "n_arr",
+        "m_geo",
+        "l_ref",
+        "k_blob",
+        "j_str2",
+        "i_str",
+        "h_ts",
+        "g_float",
+        "f_int",
+        "e_neg",
+        "d_nan",
+        "c_true",
+        "b_false",
+        "a_null"
+      ]
+    ],
+    [
+      "numbersOnly",
+      [
+        "e_neg",
+        "f_int",
+        "g_float"
+      ]
+    ],
+    [
+      "stringsOnly",
+      [
+        "i_str",
+        "j_str2"
+      ]
+    ],
+    [
+      "eqNaN",
+      [
+        "d_nan"
+      ]
+    ],
+    [
+      "eqNull",
+      [
+        "a_null"
+      ]
+    ],
+    [
+      "notEqNull",
+      [
+        "b_false",
+        "c_true",
+        "d_nan",
+        "e_neg",
+        "f_int",
+        "g_float",
+        "h_ts",
+        "i_str",
+        "j_str2",
+        "k_blob",
+        "l_ref",
+        "m_geo",
+        "n_arr",
+        "o_map"
+      ]
+    ],
+    [
+      "intEqualsFloat",
+      [
+        "f_int"
+      ]
+    ]
+  ]
+}

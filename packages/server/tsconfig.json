@@ -1,0 +1,24 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": [
+      "es2022",
+      "dom",
+      "dom.iterable"
+    ],
+    "customConditions": [
+      "bun"
+    ],
+    "allowImportingTsExtensions": true,
+    "paths": {
+      "firebase-functions/v2/*": [
+        "../functions/src/v2/*"
+      ]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "examples/**/*.ts"
+  ]
+}

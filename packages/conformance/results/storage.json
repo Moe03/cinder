@@ -1,0 +1,178 @@
+{
+  "suite": "storage",
+  "cinderCommit": "d70f89a",
+  "generatedAt": "2026-12-27T18:57:20.761Z",
+  "total": 267,
+  "passed": 21,
+  "failed": 13,
+  "skipped": 0,
+  "notRun": 233,
+  "storageRules": [
+    {
+      "case": "signed out, public/",
+      "status": 403,
+      "expected": 403,
+      "ok": true
+    },
+    {
+      "case": "signed in, public/",
+      "status": 200,
+      "expected": 200,
+      "ok": true
+    },
+    {
+      "case": "signed in, outside public/",
+      "status": 403,
+      "expected": 403,
+      "ok": true
+    }
+  ],
+  "suites": [
+    {
+      "name": "js-sdk",
+      "repo": "https://github.com/firebase/firebase-js-sdk",
+      "tag": "firebase@13.5.1",
+      "commit": "cdc6aa672da4",
+      "command": "/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/.bin/vitest run --project=node test/integration test/node/stream.test.ts --reporter=json --outputFile=/var/folders/rf/w3zjny2j1ygflsvkt0dclqn00000gn/T/cinder-conf-storage-7YyIwk/js-sdk.json --reporter=default",
+      "total": 16,
+      "passed": 15,
+      "failed": 1,
+      "skipped": 0,
+      "notRun": 0,
+      "hookFailures": [],
+      "failures": [
+        {
+          "name": "FirebaseStorage Exp can get download URL",
+          "error": "AssertionError: expected 'http://127.0.0.1:24098/v0/b/demo-cind…' to match /https:\\/\\/firebasestorage\\.googleapi…/\\\n    at /Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage/test/integration/integration.test.ts:151:17\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nAssertionError: expected 'http://127.0.0.1:24098/v0/b/demo-cind…' to match /https:\\/\\/firebasestorage\\.googleapi…/\\\n    at /Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage/test/integration/integration.test.ts:151:17\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nAssertionError: expected 'http://127.0.0.1:24098/v0/b/demo-cind…' to match /https:\\/\\/firebasestorage\\.googleapi…/\\\n    at /Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage/test/integration/integration.test.ts:151:17\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20",
+          "reason": "the test expects the production host (https://firebasestorage.googleapis.com/...); in emulator mode getDownloadURL builds the URL from the emulator host, so the URL is http://127.0.0.1:24098/v0/b/.../o/public%2Fnode%2Fexp-downloadurl?alt=media&token=... (correct, and it downloads); the test fails the same way against the Firebase Storage emulator"
+        }
+      ],
+      "durationMs": 5105
+    },
+    {
+      "name": "js-sdk-compat",
+      "repo": "https://github.com/firebase/firebase-js-sdk",
+      "tag": "firebase@13.5.1",
+      "commit": "cdc6aa672da4",
+      "command": "/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/.bin/vitest run --project=node test/integration --reporter=json --outputFile=/var/folders/rf/w3zjny2j1ygflsvkt0dclqn00000gn/T/cinder-conf-storage-7YyIwk/js-sdk-compat.json --reporter=default",
+      "total": 8,
+      "passed": 0,
+      "failed": 8,
+      "skipped": 0,
+      "notRun": 0,
+      "hookFailures": [],
+      "failures": [
+        {
+          "name": "FirebaseStorage Compat can upload bytes",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        },
+        {
+          "name": "FirebaseStorage Compat can upload string",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        },
+        {
+          "name": "FirebaseStorage Compat validates operations on root",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        },
+        {
+          "name": "FirebaseStorage Compat can delete object",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        },
+        {
+          "name": "FirebaseStorage Compat can get download URL",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        },
+        {
+          "name": "FirebaseStorage Compat can get metadata",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        },
+        {
+          "name": "FirebaseStorage Compat can update metadata",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        },
+        {
+          "name": "FirebaseStorage Compat can list files",
+          "error": "FirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAnonymously (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/strategies/anonymous.ts:57:20)\n    at withTestInstance (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/storage-compat/test/integration/integration.test.ts:42:3)\n    at file:///Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20\nFirebaseError: Firebase: A network AuthError (such as timeout, interrupted connection or unreachable host) has occurred. (auth/network-request-failed).\n    at createErrorInternal (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:146:55)\n    at _fail (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/core/util/assert.ts:65:9)\n    at _performFetchWithErrorHandling (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:271:5)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at _performSignInRequest (/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/auth/src/api/index.ts:282:26)\n    at Module.signInAno",
+          "reason": "every test signs in with firebase.auth(app).signInAnonymously() from @firebase/auth-compat, which in Node does not read the emulator host from __FIREBASE_DEFAULTS__ (only the modular getAuth() does) and the suite has no other emulator switch, so sign-in goes to identitytoolkit.googleapis.com (refused by the harness) before any storage call; the same happens against the Firebase emulators"
+        }
+      ],
+      "durationMs": 688
+    },
+    {
+      "name": "admin-node",
+      "repo": "https://github.com/firebase/firebase-admin-node",
+      "tag": "v14.7.0",
+      "commit": "e8a497025b04",
+      "command": "/Users/Apple/Documents/GitHub/cinder-conformance/firebase-admin-node/node_modules/.bin/mocha test/integration/setup.ts test/integration/storage.spec.ts --slow 5000 --timeout 20000 --require ts-node/register --require /Users/Apple/Documents/GitHub/cinder-wt/integrate-final/packages/conformance/storage/shims/loopback-only.cjs --reporter /Users/Apple/Documents/GitHub/cinder-wt/integrate-final/packages/conformance/storage/shims/mocha-json-reporter.cjs",
+      "total": 4,
+      "passed": 3,
+      "failed": 1,
+      "skipped": 0,
+      "notRun": 0,
+      "hookFailures": [],
+      "failures": [
+        {
+          "name": "admin.storage getDownloadUrl returns a download URL",
+          "error": "request to https://firebasestorage.googleapis.com/v0/b/demo-cinder-conf.appspot.com/o/data_1798396607829.txt failed, reason: conformance sandbox: connection to firebasestorage.googleapis.com refused (only loopback hosts are reachable)",
+          "reason": "the test reads the object's Firebase metadata from the hard-coded production endpoint https://firebasestorage.googleapis.com/v0 (getFirebaseMetadata is called with that literal, not STORAGE_EMULATOR_HOST), so it cannot pass against any emulator; the harness refuses non-loopback connections. getDownloadURL itself works against Cinder (it uses STORAGE_EMULATOR_HOST)."
+        }
+      ],
+      "durationMs": 15941
+    },
+    {
+      "name": "gcs-system",
+      "repo": "https://github.com/googleapis/nodejs-storage",
+      "tag": "v7.19.0",
+      "commit": "95a2af4cc822",
+      "command": "/Users/Apple/Documents/GitHub/cinder-conformance/nodejs-storage/node_modules/.bin/mocha build/cjs/system-test --timeout 600000 --exit --require /Users/Apple/Documents/GitHub/cinder-wt/integrate-final/packages/conformance/storage/shims/loopback-only.cjs --reporter /Users/Apple/Documents/GitHub/cinder-wt/integrate-final/packages/conformance/storage/shims/mocha-json-reporter.cjs",
+      "total": 239,
+      "passed": 3,
+      "failed": 3,
+      "skipped": 0,
+      "notRun": 233,
+      "hookFailures": [
+        {
+          "name": "resumable-upload \"after each\" hook for \"should resume an interrupted upload\"",
+          "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.'\n- 'Interrupted'\n"
+        },
+        {
+          "name": "resumable-upload \"after each\" hook for \"should resume an interrupted upload\"",
+          "error": "done() called multiple times in hook <resumable-upload \"after each\" hook for \"should resume an interrupted upload\"> of file /Users/Apple/Documents/GitHub/cinder-conformance/nodejs-storage/build/cjs/system-test/kitchen.js"
+        },
+        {
+          "name": "storage \"before all\" hook in \"storage\"",
+          "error": "Not Found"
+        },
+        {
+          "name": "storage \"after all\" hook in \"storage\"",
+          "error": "Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information."
+        }
+      ],
+      "failures": [
+        {
+          "name": "pack-n-play tests ESM module",
+          "error": "Timeout of 600000ms exceeded. For async tests and hooks, ensure \"done()\" is called; if returning a Promise, ensure it resolves. (/Users/Apple/Documents/GitHub/cinder-conformance/nodejs-storage/build/cjs/system-test/install.js)",
+          "reason": "client-only packaging test (Cinder is not involved): it installs the packed library from the npm registry, which a run without network cannot reach"
+        },
+        {
+          "name": "pack-n-play tests CJS module",
+          "error": "Timeout of 600000ms exceeded. For async tests and hooks, ensure \"done()\" is called; if returning a Promise, ensure it resolves. (/Users/Apple/Documents/GitHub/cinder-conformance/nodejs-storage/build/cjs/system-test/install.js)",
+          "reason": "client-only packaging test (Cinder is not involved): it installs the packed library from the npm registry, which a run without network cannot reach"
+        },
+        {
+          "name": "resumable-upload should work",
+          "error": "Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.",
+          "reason": "kitchen.ts drives src/resumable-upload.ts, which always fetches an OAuth token from oauth2.googleapis.com (it ignores STORAGE_EMULATOR_HOST's no-auth mode); needs real Google credentials"
+        }
+      ],
+      "durationMs": 1217356
+    }
+  ]
+}

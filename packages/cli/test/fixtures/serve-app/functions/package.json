@@ -1,0 +1,8 @@
+{
+  "name": "cinder-serve-test-functions",
+  "private": true,
+  "main": "index.ts",
+  "dependencies": {
+    "firebase-functions": "^6.0.0"
+  }
+}

@@ -1,0 +1,32 @@
+Cinder
+Copyright 2026 The Cinder Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Cinder is an independent project. It is not affiliated with, endorsed by,
+or sponsored by Google LLC. Firebase and Cloud Firestore are trademarks of
+Google LLC; they are used here only to describe compatibility.
+
+Cinder implements public APIs shaped like the Firebase JavaScript SDK
+(firebase/firestore), firebase-admin and react-firebase-hooks, working from
+their public documentation, published type definitions and observed
+behaviour of the official Firestore emulator. No Google source files are
+included in this distribution.
+
+Third-party components referenced by this product:
+
+- firebase, firebase-admin, @google-cloud/firestore (Apache License 2.0,
+  Copyright Google LLC): used as optional peer or development dependencies
+  and as a reference for public API shape. Some error messages are kept word
+  for word identical to these SDKs so that existing code that checks them
+  keeps working. Not redistributed.
+- firebase-tools (MIT, Copyright Google LLC): development dependency of the
+  parity test harness only. The Firestore emulator it downloads is not
+  redistributed; each user downloads it themselves.
+- The Firebase modified scrypt password hash algorithm
+  (https://github.com/firebase/scrypt, Apache License 2.0, Copyright Google
+  LLC) is reimplemented from its published description in
+  packages/auth/src/firebase-scrypt.ts so that exported password hashes can
+  be verified. No code from that repository is copied.
+- Better Auth, jose, pg, ws, zod (MIT): runtime dependencies, installed
+  from npm and not redistributed in this repository.

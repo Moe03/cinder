@@ -1,0 +1,97 @@
+{
+  "name": "@cinderdb/switch",
+  "version": "0.1.0",
+  "description": "Switch code written for firebase-admin between Cloud Firestore and Postgres without touching call sites: dual-write, shadow reads, per-collection switching and a kill switch.",
+  "license": "Apache-2.0",
+  "sideEffects": true,
+  "keywords": [
+    "firestore",
+    "firebase-admin",
+    "postgres",
+    "migration",
+    "dual-write",
+    "shadow-reads",
+    "zero-downtime"
+  ],
+  "engines": {
+    "node": ">=20.19",
+    "bun": ">=1.4"
+  },
+  "files": [
+    "dist",
+    "src",
+    "!src/__tests__",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "bun": "./src/index.ts",
+      "default": "./dist/index.js"
+    },
+    "./app": {
+      "types": "./dist/app.d.ts",
+      "bun": "./src/app.ts",
+      "default": "./dist/app.js"
+    },
+    "./firestore": {
+      "types": "./dist/firestore.d.ts",
+      "bun": "./src/firestore.ts",
+      "default": "./dist/firestore.js"
+    },
+    "./auth": {
+      "types": "./dist/auth.d.ts",
+      "bun": "./src/auth.ts",
+      "default": "./dist/auth.js"
+    },
+    "./control": {
+      "types": "./dist/control.d.ts",
+      "bun": "./src/control.ts",
+      "default": "./dist/control.js"
+    },
+    "./register": "./src/resolve/register.cjs",
+    "./next": "./src/resolve/next.cjs",
+    "./bun-preload": "./src/resolve/bun-preload.ts",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "prepack": "bun ../../scripts/copy-legal.ts",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && node scripts/postbuild.cjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "emulator": "./src/__tests__/emulator.sh",
+    "test": "bun test src"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "peerDependencies": {
+    "firebase-admin": "^12.0.0 || ^13.0.0",
+    "@cinderdb/admin": "^0.1.0",
+    "@cinderdb/auth": "^0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@cinderdb/admin": {
+      "optional": true
+    },
+    "@cinderdb/auth": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@cinderdb/admin": "workspace:*",
+    "@types/bun": "^1.3.0",
+    "@types/pg": "^8.11.0",
+    "firebase-admin": "^13.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moe03/cinder.git",
+    "directory": "packages/switch"
+  }
+}

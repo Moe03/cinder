@@ -1,0 +1,77 @@
+# PostgreSQL, cinder and the React guestbook page, for local development.
+#
+#   docker compose -f examples/docker-compose.yml up -d postgres   # just the database
+#   docker compose -f examples/docker-compose.yml up                # database, server on :7101 and guestbook on :3000
+#
+# The passwords here are for local development only. Change them before exposing anything.
+
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: cinder
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d cinder"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  # cinder: the WebSocket gateway, the REST API (off without CINDER_SERVER_TOKEN) and /healthz.
+  # Its rules and its demo sign-in come from examples/react-live/cinder.config.ts.
+  cinder:
+    image: oven/bun:1
+    working_dir: /app
+    # Installs the workspace inside the container (Linux binaries), creates the schema, then serves.
+    command:
+      - sh
+      - -c
+      - >-
+        bun install &&
+        bun packages/cli/src/bin.ts db migrate --config examples/react-live/cinder.config.ts &&
+        exec bun packages/cli/src/bin.ts serve --config examples/react-live/cinder.config.ts
+    environment:
+      CINDER_DATABASE_URL: postgres://postgres:postgres@postgres:5432/cinder
+      CINDER_ALLOWED_ORIGINS: http://localhost:3000
+      HOST: 0.0.0.0
+      PORT: "7101"
+    ports:
+      - "127.0.0.1:7101:7101"
+    volumes:
+      - ..:/app
+      # Keep the container's node_modules apart from the host's.
+      - node_modules:/app/node_modules
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "bun", "-e", "fetch('http://127.0.0.1:7101/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 3s
+      timeout: 3s
+      retries: 100
+
+  # The guestbook page; the browser connects to the server above on ws://localhost:7101/docstore/ws.
+  guestbook:
+    image: oven/bun:1
+    working_dir: /app/examples/react-live
+    command: ["bun", "server.ts"]
+    environment:
+      PORT: "3000"
+      GATEWAY_URL: ws://localhost:7101/docstore/ws
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - ..:/app
+      - node_modules:/app/node_modules
+    depends_on:
+      cinder:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  node_modules:

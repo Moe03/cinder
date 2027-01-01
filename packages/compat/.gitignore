@@ -1,0 +1,4 @@
+test/.generated/
+test/emulator/*.log
+test/emulator/emulators.pid
+test/emulator/.tmp/

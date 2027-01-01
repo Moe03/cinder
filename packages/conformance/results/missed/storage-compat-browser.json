@@ -1,0 +1,13 @@
+{
+  "suite": "storage-compat-browser",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own production mode; google-front.mjs answers for Google's API hosts and forwards to `cinder emulators:start`",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "skipped": 0,
+  "seconds": 1,
+  "failures": [],
+  "skips": {}
+}

@@ -1,0 +1,9 @@
+rules_version = '2';
+// Emulator only (parity tests): every read and write is allowed.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /{allPaths=**} {
+      allow read, write: if true;
+    }
+  }
+}

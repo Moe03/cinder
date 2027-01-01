@@ -1,0 +1,10 @@
+{{- if or .Values.config .Values.configFiles }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ include "cinder.fullname" . }}-config
+  labels:
+    {{- include "cinder.labels" . | nindent 4 }}
+data:
+  {{- include "cinder.configData" . | nindent 2 }}
+{{- end }}

@@ -1,0 +1,19 @@
+{
+  "suites": {
+    "python-firestore": {
+      "tag": "v2.23.0",
+      "total": 847,
+      "passed": 264,
+      "failed": 32,
+      "skipped": 551
+    },
+    "admin-python": {
+      "tag": "v7.8.0",
+      "total": 84,
+      "passed": 45,
+      "failed": 39,
+      "skipped": 0
+    }
+  },
+  "go": "not installed"
+}

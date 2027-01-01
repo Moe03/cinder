@@ -1,0 +1,462 @@
+{
+  "log": [
+    [
+      "app",
+      "RUN-app",
+      true,
+      true
+    ],
+    [
+      "auth.initial",
+      null,
+      null
+    ],
+    [
+      "auth.weak",
+      "auth/weak-password"
+    ],
+    [
+      "auth.badEmail",
+      "auth/invalid-email"
+    ],
+    [
+      "auth.created",
+      "RUNc@example.com",
+      false,
+      true,
+      "signIn"
+    ],
+    [
+      "auth.duplicate",
+      "auth/email-already-in-use"
+    ],
+    [
+      "auth.profile",
+      "Quick Starter",
+      true
+    ],
+    [
+      "auth.token",
+      "RUNc@example.com",
+      "password",
+      "string"
+    ],
+    [
+      "auth.signedOut",
+      null
+    ],
+    [
+      "auth.signedIn",
+      true,
+      false,
+      "signIn"
+    ],
+    [
+      "auth.persistence",
+      "ok",
+      "auth/invalid-persistence-type"
+    ],
+    [
+      "auth.states",
+      [
+        null,
+        "RUNc@example.com",
+        null,
+        "RUNc@example.com"
+      ]
+    ],
+    [
+      "fe.added",
+      6,
+      true
+    ],
+    [
+      "fe.filter",
+      [
+        "Bella Napoli",
+        "Slice Club"
+      ]
+    ],
+    [
+      "fe.filter2",
+      [
+        "Bella Napoli",
+        "Taco Loco"
+      ]
+    ],
+    [
+      "fe.arrayContains",
+      [
+        "Bella Napoli",
+        "Taco Loco"
+      ]
+    ],
+    [
+      "fe.in",
+      [
+        "Le Petit Bistro",
+        "Sushi Zen"
+      ]
+    ],
+    [
+      "fe.notIn",
+      [
+        "French",
+        "Japanese",
+        "Mexican"
+      ]
+    ],
+    [
+      "fe.arrayContainsAny",
+      [
+        "Golden Wok",
+        "Sushi Zen"
+      ]
+    ],
+    [
+      "fe.notEqual",
+      [
+        [
+          2,
+          "Golden Wok"
+        ],
+        [
+          2,
+          "Slice Club"
+        ],
+        [
+          3,
+          "Le Petit Bistro"
+        ],
+        [
+          4,
+          "Sushi Zen"
+        ]
+      ]
+    ],
+    [
+      "fe.documentId",
+      1,
+      "Le Petit Bistro"
+    ],
+    [
+      "fe.pages",
+      [
+        "Bella Napoli",
+        "Golden Wok"
+      ],
+      [
+        "Le Petit Bistro",
+        "Slice Club"
+      ],
+      [
+        "Sushi Zen",
+        "Taco Loco"
+      ],
+      [
+        "Golden Wok",
+        "Slice Club",
+        "Le Petit Bistro"
+      ]
+    ],
+    [
+      "fe.get",
+      true,
+      true,
+      true,
+      true,
+      {
+        "avgRating": 0,
+        "category": "Pizza",
+        "city": "Austin",
+        "createdAt": {
+          "ts": true
+        },
+        "name": "Bella Napoli",
+        "numRatings": 0,
+        "owner": {
+          "ref": "RUNc-users/****************************"
+        },
+        "price": 1,
+        "tags": [
+          "family",
+          "wood-fired"
+        ]
+      }
+    ],
+    [
+      "fe.missing",
+      false,
+      null
+    ],
+    [
+      "fe.rated",
+      2,
+      4.5
+    ],
+    [
+      "fe.ratings",
+      [
+        [
+          5,
+          "Even better",
+          true
+        ],
+        [
+          4,
+          "Great noodles",
+          true
+        ]
+      ]
+    ],
+    [
+      "fe.collectionGroup",
+      3,
+      true
+    ],
+    [
+      "fe.txReturn",
+      1,
+      2
+    ],
+    [
+      "fe.ranking",
+      [
+        "Golden Wok",
+        "Slice Club",
+        "Bella Napoli",
+        "Le Petit Bistro",
+        "Sushi Zen",
+        "Taco Loco"
+      ]
+    ],
+    [
+      "fe.liveFull",
+      {
+        "size": 6,
+        "changes": [
+          "added:Bella Napoli",
+          "added:Golden Wok",
+          "added:Le Petit Bistro",
+          "added:Slice Club",
+          "added:Sushi Zen",
+          "added:Taco Loco"
+        ]
+      }
+    ],
+    [
+      "fe.docListener",
+      [
+        [
+          false,
+          null
+        ],
+        [
+          true,
+          "Pick of the week"
+        ],
+        [
+          true,
+          "Pick of the month"
+        ],
+        [
+          false,
+          null
+        ]
+      ]
+    ],
+    [
+      "fe.transforms",
+      {
+        "chef": "Luigi",
+        "items": [
+          "margherita",
+          "quattro formaggi"
+        ],
+        "location": {
+          "geo": [
+            30.2672,
+            -97.7431
+          ]
+        },
+        "logo": {
+          "blob": "iVBORw0KGgo="
+        },
+        "nested": {
+          "a": 10,
+          "b": {
+            "c": 5
+          }
+        },
+        "openedAt": {
+          "ts": true
+        },
+        "updatedAt": {
+          "ts": true
+        },
+        "visits": 100
+      },
+      5,
+      10
+    ],
+    [
+      "fe.timestamp",
+      1588334400000,
+      "2020-05-01T12:00:00.000Z"
+    ],
+    [
+      "fe.blob",
+      8,
+      true
+    ],
+    [
+      "fe.batch",
+      [
+        "Batch A",
+        "Batch B",
+        "Bella Napoli",
+        "Golden Wok",
+        "Slice Club",
+        "Sushi Zen",
+        "Taco Loco"
+      ],
+      5
+    ],
+    [
+      "fe.converter",
+      true,
+      "Typed Diner ($$)",
+      [
+        "Batch B ($$)",
+        "Golden Wok ($$)",
+        "Slice Club ($$)",
+        "Taco Loco ($$)",
+        "Typed Diner ($$)"
+      ]
+    ],
+    [
+      "fe.updateMissing",
+      "not-found"
+    ],
+    [
+      "fe.badQuery",
+      "unimplemented",
+      "invalid-argument"
+    ],
+    [
+      "fe.badPath",
+      "invalid-argument",
+      "invalid-argument"
+    ],
+    [
+      "fe.undefinedField",
+      "invalid-argument"
+    ],
+    [
+      "st.refs",
+      "photo.png",
+      "RUN/images/photo.png",
+      "images",
+      "",
+      true
+    ],
+    [
+      "st.put",
+      "success",
+      12,
+      12,
+      true,
+      "image/png",
+      12
+    ],
+    [
+      "st.observer",
+      "running",
+      "complete"
+    ],
+    [
+      "st.download",
+      12,
+      [
+        137,
+        80,
+        78,
+        71
+      ]
+    ],
+    [
+      "st.metadata",
+      "photo.png",
+      "image/png",
+      12,
+      {
+        "owner": "quick-starter"
+      },
+      "RUN/images/photo.png"
+    ],
+    [
+      "st.updateMetadata",
+      "public, max-age=60",
+      {
+        "owner": "someone-else"
+      }
+    ],
+    [
+      "st.putString",
+      14,
+      5,
+      2,
+      "text/plain"
+    ],
+    [
+      "st.badBase64",
+      "storage/invalid-format"
+    ],
+    [
+      "st.text",
+      "Hello, cinder!"
+    ],
+    [
+      "st.listAll",
+      [
+        "images",
+        "notes"
+      ],
+      []
+    ],
+    [
+      "st.list",
+      [
+        "b64.txt",
+        "data.txt"
+      ],
+      true
+    ],
+    [
+      "st.list2",
+      [
+        "hello.txt"
+      ]
+    ],
+    [
+      "st.deleted",
+      "storage/object-not-found",
+      "storage/object-not-found",
+      "storage/object-not-found"
+    ],
+    [
+      "st.root",
+      "storage/invalid-root-operation",
+      "storage/invalid-root-operation",
+      "storage/invalid-root-operation"
+    ],
+    [
+      "st.fromURL",
+      true
+    ],
+    [
+      "app.deleted",
+      "app-compat/no-app"
+    ]
+  ]
+}

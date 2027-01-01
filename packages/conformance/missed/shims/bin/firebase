@@ -1,0 +1,39 @@
+#!/usr/bin/env bun
+// `firebase` on the PATH of the firebase-tools integration tests, which spawn `firebase emulators:start`: runs
+// `cinder emulators:start` in its place, with the same arguments. What differs from the Firebase CLI is bridged here:
+//   - firebase.json is looked for in the parent folders too;
+//   - "All emulators ready" is printed on stdout;
+//   - deploy targets (`firebase target:apply storage name bucket`) become the `bucket` that Cinder's config takes.
+import { spawn } from "node:child_process";
+import { existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, isAbsolute, join } from "node:path";
+
+const args = process.argv.slice(2);
+const targetsFile = join(process.env.CINDER_SHIM_STATE!, "targets.json");
+const targets: Record<string, string> = existsSync(targetsFile) ? JSON.parse(readFileSync(targetsFile, "utf8")) : {};
+if (args[0] === "target:apply") {
+  const [kind, name, resource] = args.slice(3);
+  writeFileSync(targetsFile, JSON.stringify({ ...targets, [name!]: resource }));
+  console.log(`Applied ${kind} target ${name} to ${resource}`);
+  process.exit(0);
+}
+let dir = process.cwd();
+while (!existsSync(join(dir, "firebase.json"))) {
+  if (dirname(dir) === dir) throw new Error("no firebase.json");
+  dir = dirname(dir);
+}
+let config = join(dir, "firebase.json");
+const cfg = JSON.parse(readFileSync(config, "utf8"));
+if (Array.isArray(cfg.storage)) {
+  cfg.storage = cfg.storage.map((s: any) => ({ bucket: targets[s.target] ?? s.bucket, rules: isAbsolute(s.rules) ? s.rules : join(dir, s.rules) }));
+  config = join(mkdtempSync(join(tmpdir(), "cinder-conf8-")), "firebase.json");
+  writeFileSync(config, JSON.stringify(cfg));
+}
+const child = spawn(process.execPath, [process.env.CINDER_BIN!, ...args, "--config", config], { stdio: ["ignore", "inherit", "pipe"] });
+child.stderr!.on("data", (d) => {
+  process.stderr.write(d);
+  if (String(d).includes("all emulators ready")) console.log("All emulators ready");
+});
+for (const s of ["SIGINT", "SIGTERM"] as const) process.on(s, () => child.kill(s));
+child.on("exit", (c) => process.exit(c ?? 1));

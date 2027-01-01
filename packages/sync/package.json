@@ -1,0 +1,70 @@
+{
+  "name": "@cinderdb/sync",
+  "version": "0.1.0",
+  "description": "Live copy from Cloud Firestore to Postgres during a zero-downtime migration, with completeness checks, a cutover fence and a replay back for rollback.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "keywords": [
+    "firestore",
+    "postgres",
+    "cdc",
+    "eventarc",
+    "pubsub",
+    "migration",
+    "zero-downtime"
+  ],
+  "engines": {
+    "node": ">=20.19",
+    "bun": ">=1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moe03/cinder.git",
+    "directory": "packages/sync"
+  },
+  "files": [
+    "dist",
+    "src",
+    "!src/**/__tests__",
+    "relay",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "bin": {
+    "cinder-sync": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "bun": "./src/index.ts",
+      "default": "./dist/index.js"
+    },
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "bun": "./src/*.ts",
+      "default": "./dist/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "prepack": "bun ../../scripts/copy-legal.ts",
+    "build": "bun ../../scripts/build-package.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "bun ../../scripts/with-emulators.ts firestore,pubsub --project demo-cinder-sync -- bun test src"
+  },
+  "dependencies": {
+    "@cinderdb/backfill": "workspace:*",
+    "@cinderdb/core": "workspace:*",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@cinderdb/realtime": "workspace:*",
+    "@types/bun": "^1.3.0",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.9.0"
+  }
+}

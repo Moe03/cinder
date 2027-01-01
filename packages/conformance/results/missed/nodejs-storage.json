@@ -1,0 +1,501 @@
+{
+  "suite": "nodejs-storage",
+  "repo": "googleapis/nodejs-storage",
+  "tag": "v7.19.0",
+  "mode": "the suite's own production mode; google-front.mjs answers for storage.googleapis.com and forwards to `cinder emulators:start` (which lets a suite make plain buckets); shims/pubsub-stub.cjs answers the topic its first hook makes",
+  "total": 179,
+  "passed": 65,
+  "failed": 97,
+  "skipped": 17,
+  "seconds": 221,
+  "failures": [
+    {
+      "name": "Common Service should send a request and receive a response",
+      "error": "Timeout of 20000ms exceeded. For async tests and hooks, ensure \"done()\" is called; if returning a Promise, ensure it resolves. (<suite>/nodejs-storage/build/cjs/system-test/common.js)",
+      "reason": "harness: needs the npm registry, or an idle Mac within 20 s"
+    },
+    {
+      "name": "Common Service should retry a request",
+      "error": "listen EADDRINUSE: address already in use :::8118",
+      "reason": "harness: needs the npm registry, or an idle Mac within 20 s"
+    },
+    {
+      "name": "pack-n-play tests ESM module",
+      "error": "Timeout of 20000ms exceeded. For async tests and hooks, ensure \"done()\" is called; if returning a Promise, ensure it resolves. (<suite>/nodejs-storage/build/cjs/system-test/install.js)",
+      "reason": "harness: needs the npm registry, or an idle Mac within 20 s"
+    },
+    {
+      "name": "pack-n-play tests CJS module",
+      "error": "Timeout of 20000ms exceeded. For async tests and hooks, ensure \"done()\" is called; if returning a Promise, ensure it resolves. (<suite>/nodejs-storage/build/cjs/system-test/install.js)",
+      "reason": "harness: needs the npm registry, or an idle Mac within 20 s"
+    },
+    {
+      "name": "resumable-upload should return a non-resumable failed upload",
+      "error": "Expected values to be strictly equal:\n413 !== 400",
+      "reason": "difference: refused as in Google Cloud Storage, with another status or wording"
+    },
+    {
+      "name": "resumable-upload Validation of Client Checksums Against Server Response should destroy the stream on a checksum mismatch (client-provided hash mismatch)",
+      "error": "Expected error message part \"Provided CRC32C \"rthIWA==\" doesn't match calculated CRC32C\" not found in: cinder storage: the uploaded bytes have CRC-32C g3V2Uw==, the client said rthIWA==; nothing was stored",
+      "reason": "difference: refused as in Google Cloud Storage, with another status or wording"
+    },
+    {
+      "name": "storage without authentication public data should list and download a file",
+      "error": "Cannot read properties of undefined (reading 'isPublic')",
+      "reason": "harness: reads a public bucket of Google's; and the dev stack trusts every local caller as admin, so nothing is private to one"
+    },
+    {
+      "name": "storage without authentication private data should not download a file",
+      "error": "Expected values to be strictly equal:\ntrue !== false",
+      "reason": "harness: reads a public bucket of Google's; and the dev stack trusts every local caller as admin, so nothing is private to one"
+    },
+    {
+      "name": "storage acls buckets should get access controls",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls buckets should add entity to default access controls",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls buckets should get default access controls",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls buckets should grant an account access",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls buckets should update an account",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls buckets should make files private",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls files should get access controls",
+      "error": "Object ACLs are not supported by cinder beyond makePublic / makePrivate.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls files should grant an account access",
+      "error": "Only {entity: allUsers, role: READER} (makePublic) is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls files should update an account",
+      "error": "Only {entity: allUsers, role: READER} (makePublic) is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage acls files should set custom encryption during the upload",
+      "error": "Customer-supplied and Cloud KMS encryption keys are not supported by cinder; encrypt the bytes before the upload, or the disk or bucket they are kept on.",
+      "reason": "not offered: customer-supplied and Cloud KMS keys (refused with 400)"
+    },
+    {
+      "name": "storage acls files should set custom encryption in a resumable upload",
+      "error": "Customer-supplied and Cloud KMS encryption keys are not supported by cinder; encrypt the bytes before the upload, or the disk or bucket they are kept on.",
+      "reason": "not offered: customer-supplied and Cloud KMS keys (refused with 400)"
+    },
+    {
+      "name": "storage iam buckets should get a policy",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage iam buckets should get-modify-set a conditional policy",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage iam buckets should test the iam permissions",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage public access prevention inserts a bucket with enforced public access prevention",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage public access prevention inserts a bucket with inherited public access prevention",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage public access prevention makes public a bucket with inherited public access prevention",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage public access prevention should fail to insert a bucket with unexpected public access prevention value",
+      "error": "Expected values to be strictly equal:\n501 !== 400",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage public access prevention UBLA modification on PAP bucket does not affect pap setting",
+      "error": "Cannot read properties of undefined (reading 'publicAccessPrevention')",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage public access prevention PAP modification on UBLA bucket should not affect UBLA setting",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage turbo replication sets bucket's RPO to ASYNC_TURBO",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage turbo replication sets a bucket's RPO to DEFAULT",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage dual-region creates a dual-region bucket",
+      "error": "Only plain buckets can be created here: customPlacementConfig is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage uniform bucket-level access files can be written to the bucket by project owner w/o configuration",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage uniform bucket-level access preserves bucket/file ACL over uniform bucket-level access on/off should preserve default bucket ACL",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage uniform bucket-level access preserves bucket/file ACL over uniform bucket-level access on/off should preserve file ACL",
+      "error": "Object ACLs are not supported by cinder beyond makePublic / makePrivate.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata should allow setting metadata on a bucket",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata should allow changing the storage class",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata should allow enabling & disabling autoclass",
+      "error": "Only plain buckets can be created here: autoclass is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata locationType should be available from setting retention policy",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata locationType should be available from updating a bucket",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata labels should set labels",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata labels should update labels",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket metadata labels should delete a single label",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should add a rule",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should append a new rule",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should add a prefix rule",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should add a suffix rule",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should convert a rule with createdBefore to a date in string",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should add a noncurrent time rule",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should add a custom time rule",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket object lifecycle management should remove all existing rules",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage cors configuration bucket should create a bucket with a CORS configuration when passed in",
+      "error": "Only plain buckets can be created here: cors is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage cors configuration bucket should set a CORS configuration",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage cors configuration bucket should remove a CORS configuration",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket versioning bucket should create a bucket with versioning enabled",
+      "error": "Only plain buckets can be created here: versioning is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket hierarchical namespace should create a bucket with hierarchical namespace enabled",
+      "error": "Only plain buckets can be created here: hierarchicalNamespace, iamConfiguration is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket retention policies bucket should create a bucket with a retention policy",
+      "error": "Only plain buckets can be created here: retentionPolicy is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket retention policies bucket should set a retention policy",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket retention policies bucket should lock the retention period",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket retention policies bucket should remove a retention period",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket logging should enable logging on current bucket by default",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket logging should enable logging on another bucket",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage object retention lock should create a bucket with object retention enabled",
+      "error": "Your previous request to create the named bucket succeeded and you already own it.",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage object retention lock should create a file with object retention enabled",
+      "error": "The object field retention is not supported by cinder.",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage object retention lock should disable object retention on the file",
+      "error": "No such object: storage-tests-71309e00-afcfce60/storage-tests-71309e00-71311333",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage write, read, and remove files should throw original error message on non JSON response on large metadata",
+      "error": "Missing expected rejection.",
+      "reason": "gap: custom metadata is not limited to 8 KiB"
+    },
+    {
+      "name": "storage write, read, and remove files should skip validation if file is served decompressed",
+      "error": "Timeout of 20000ms exceeded. For async tests and hooks, ensure \"done()\" is called; if returning a Promise, ensure it resolves. (<suite>/nodejs-storage/build/cjs/system-test/storage.js)",
+      "reason": "deliberate: gzip objects are served as they were stored"
+    },
+    {
+      "name": "storage write, read, and remove files should copy a large file",
+      "error": "Only plain buckets can be created here: storageClass is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage file#moveFileAtomic Should move a file to a new name within the bucket.",
+      "error": "Not found.",
+      "reason": "gap: objects.move"
+    },
+    {
+      "name": "storage list files returns file name only when fields is set as name",
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n  [",
+      "reason": "gap: the fields parameter is ignored, so the answer has more than was asked for"
+    },
+    {
+      "name": "storage offset should get files with offset",
+      "error": "startOffset is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage v4 signed urls should create a signed read url",
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n+ '{\"error\":{\"code\":403,\"message\":\"Invalid signed URL: unknown signer\",\"errors\":[{\"message\":\"Invalid signed URL: unknown signer\",\"domain\":\"global\",\"reason\":\"SignatureDoesNotMatch\"}]}}'",
+      "reason": "harness: the dev stack knows no service account; the wire server's urlSigners option does (packages/wire/src/__tests__/admin-storage.test.ts)"
+    },
+    {
+      "name": "storage v4 signed urls should create a signed read url with accessibleAt in the past",
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n+ '{\"error\":{\"code\":403,\"message\":\"Invalid signed URL: unknown signer\",\"errors\":[{\"message\":\"Invalid signed URL: unknown signer\",\"domain\":\"global\",\"reason\":\"SignatureDoesNotMatch\"}]}}'",
+      "reason": "harness: the dev stack knows no service account; the wire server's urlSigners option does (packages/wire/src/__tests__/admin-storage.test.ts)"
+    },
+    {
+      "name": "storage v4 signed urls should work with special characters in extension headers",
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n+ '{\"error\":{\"code\":403,\"message\":\"Invalid signed URL: unknown signer\",\"errors\":[{\"message\":\"Invalid signed URL: unknown signer\",\"domain\":\"global\",\"reason\":\"SignatureDoesNotMatch\"}]}}'",
+      "reason": "harness: the dev stack knows no service account; the wire server's urlSigners option does (packages/wire/src/__tests__/admin-storage.test.ts)"
+    },
+    {
+      "name": "storage v4 signed urls should create a virtual-hosted style URL",
+      "error": "request to https://storage-tests-71309e00-7130c510.storage.googleapis.com/LogoToSign.jpg?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=cinder-conformance%40demo-cinder-conf8.iam.gserviceaccount.com%2F20261227%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261227T180412Z&X-Goog-Expires=5&X-Goog-SignedHeaders=host&X-Goog-Signature=3d1644489a9b70153141bf8072b97dc908111c45299fa40f257ee84c2b127732aaf451619cd3db01ec3b4ec1dbd12f0d36c392997d607fcfd48465f81f8639bfcd2d17a10175354ea359589ad1f91810af4",
+      "reason": "harness for signed deletes (unknown signer, as above); not offered: signed bucket listings, virtual-hosted URLs, POST policies"
+    },
+    {
+      "name": "storage v4 signed urls should create a signed delete url",
+      "error": "Expected values to be strictly equal:\ntrue !== false",
+      "reason": "harness for signed deletes (unknown signer, as above); not offered: signed bucket listings, virtual-hosted URLs, POST policies"
+    },
+    {
+      "name": "storage v4 signed urls should create a signed list bucket url",
+      "error": "Expected values to be strictly equal:\n400 !== 200",
+      "reason": "harness for signed deletes (unknown signer, as above); not offered: signed bucket listings, virtual-hosted URLs, POST policies"
+    },
+    {
+      "name": "storage v4 signed url with special characters in file name should create a signed read url and fetch a file",
+      "error": "Expected values to be strictly equal:\n+ actual - expected\n+ '{\"error\":{\"code\":403,\"message\":\"Invalid signed URL: unknown signer\",\"errors\":[{\"message\":\"Invalid signed URL: unknown signer\",\"domain\":\"global\",\"reason\":\"SignatureDoesNotMatch\"}]}}'",
+      "reason": "harness: the dev stack knows no service account; the wire server's urlSigners option does (packages/wire/src/__tests__/admin-storage.test.ts)"
+    },
+    {
+      "name": "storage sign policy should create a V4 policy",
+      "error": "Expected values to be strictly equal:\n501 !== 204",
+      "reason": "harness for signed deletes (unknown signer, as above); not offered: signed bucket listings, virtual-hosted URLs, POST policies"
+    },
+    {
+      "name": "storage public access prevention enforced public access prevention behavior \"before all\" hook for \"bucket cannot be made public\"",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: retention and public access prevention (the bucket could not be set up)"
+    },
+    {
+      "name": "storage soft-delete buckets \"before all\" hook for \"should be listing soft-deleted buckets\"",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage soft-delete files \"before each\" hook for \"should set softDeletePolicy correctly\"",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage soft-delete files \"after each\" hook for \"should set softDeletePolicy correctly\"",
+      "error": "Cannot read properties of undefined (reading 'deleteFiles')",
+      "reason": "not offered: the hook before them sets up a bucket setting (retention, versioning, requester pays, soft delete, notifications, HMAC keys, KMS)"
+    },
+    {
+      "name": "storage uniform bucket-level access disables file ACL \"before all\" hook for \"should fail to get file ACL\"",
+      "error": "Only reading a bucket's metadata is supported.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket retention policies file \"before all\" hook for \"should set and release an event-based hold\"",
+      "error": "Only plain buckets can be created here: retentionPolicy is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage bucket retention policies file \"after all\" hook for \"should get an expiration date\"",
+      "error": "No such object: storage-tests-71309e00-71311330/storage-tests-71309e00-71311331",
+      "reason": "not offered: the hook before them sets up a bucket setting (retention, versioning, requester pays, soft delete, notifications, HMAC keys, KMS)"
+    },
+    {
+      "name": "storage bucket retention policies operations on held objects \"before all\" hook for \"should block an overwrite request\"",
+      "error": "Only plain buckets can be created here: retentionPolicy is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage requester pays \"before all\" hook for \"should have enabled requesterPays functionality\"",
+      "error": "Only plain buckets can be created here: billing is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage requester pays \"after all\" hook for \"should have enabled requesterPays functionality\"",
+      "error": "The specified bucket does not exist.",
+      "reason": "not offered: the hook before them sets up a bucket setting (retention, versioning, requester pays, soft delete, notifications, HMAC keys, KMS)"
+    },
+    {
+      "name": "storage write, read, and remove files customer-supplied encryption keys \"before all\" hook for \"should not get the hashes from the unencrypted file\"",
+      "error": "Customer-supplied and Cloud KMS encryption keys are not supported by cinder; encrypt the bytes before the upload, or the disk or bucket they are kept on.",
+      "reason": "not offered: customer-supplied and Cloud KMS keys (refused with 400)"
+    },
+    {
+      "name": "storage write, read, and remove files kms keys \"before all\" hook in \"kms keys\"",
+      "error": "request to https://cloudkms.googleapis.com/v1/projects/demo-cinder-conf8/locations/us/keyRings?keyRingId=storage-tests-71309e00-71313a40 failed, reason: socket hang up",
+      "reason": "not offered: customer-supplied and Cloud KMS keys (refused with 400)"
+    },
+    {
+      "name": "storage file generations \"before all\" hook for \"should overwrite file, then get older version\"",
+      "error": "Only plain buckets can be created here: versioning is not supported by cinder.",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage file generations \"after all\" hook for \"should throw an error Precondition Failed on overwrite with version 0, then save file with and without resumable\"",
+      "error": "The specified bucket does not exist.",
+      "reason": "not offered: the hook before them sets up a bucket setting (retention, versioning, requester pays, soft delete, notifications, HMAC keys, KMS)"
+    },
+    {
+      "name": "storage notifications \"before all\" hook for \"should get an existing notification\"",
+      "error": "Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "storage notifications \"after all\" hook for \"should delete a notification\"",
+      "error": "Cannot read properties of undefined (reading 'delete')",
+      "reason": "not offered: the hook before them sets up a bucket setting (retention, versioning, requester pays, soft delete, notifications, HMAC keys, KMS)"
+    },
+    {
+      "name": "storage universeDomainTests \"before all\" hook for \"should get bucket\"",
+      "error": "Please set the TEST_UNIVERSE_DOMAIN environment variable.",
+      "reason": "needs Google: TEST_UNIVERSE_DOMAIN"
+    },
+    {
+      "name": "storage universeDomainTests \"after all\" hook for \"should create a signed read url\"",
+      "error": "Cannot read properties of undefined (reading 'delete')",
+      "reason": "needs Google: TEST_UNIVERSE_DOMAIN"
+    },
+    {
+      "name": "(79 tests never ran: a hook before them failed)",
+      "error": "79 not run",
+      "reason": "not offered: the hook before them sets up a bucket setting (retention, versioning, requester pays, soft delete, notifications, HMAC keys, KMS)"
+    }
+  ],
+  "skips": {
+    "skipped by the suite itself": 17
+  }
+}

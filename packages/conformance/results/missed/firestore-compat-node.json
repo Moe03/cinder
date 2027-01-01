@@ -1,0 +1,21 @@
+{
+  "suite": "firestore-compat-node",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start`",
+  "total": 333,
+  "passed": 316,
+  "failed": 1,
+  "skipped": 16,
+  "seconds": 11,
+  "failures": [
+    {
+      "name": "test/type.test.ts > (Persistence=false) Firestore can read and write number fields",
+      "error": "AssertionError: expected { a: 1, b: NaN, c: Infinity, d: +0 } to deeply equal { a: 1, b: NaN, c: Infinity, d: -0 }\n    at expectRoundtrip (<suite>/firebase-js-sdk/packages/firestore-compat/test/type.test.ts:45:32)\n    at <suite>/firebase-js-sdk/packages/firestore-compat/test/type.test.ts:87:7",
+      "reason": "gap: -0 is stored as 0 (core number storage)"
+    }
+  ],
+  "skips": {
+    "skipped by the suite itself": 16
+  }
+}

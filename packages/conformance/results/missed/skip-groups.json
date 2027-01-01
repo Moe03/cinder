@@ -1,0 +1,151 @@
+{
+  "about": "Every group of tests the seven earlier runs skipped, why, and what was done about it. 'run' names the result file here in which the group was run with the suite's own switch; 'cinderTests' names tests in this repository that cover the behaviour where no switch exists.",
+  "groups": [
+    {
+      "suite": "js-sdk firestore (browser 901, node 454, lite 249)",
+      "skipped": 1604,
+      "what": "Enterprise edition (pipelines, BSON types, 16 MB documents), tests against production only (indexes, bloom filter, large documents), IndexedDB persistence in Node",
+      "claimed": "production-only tests",
+      "run": [
+        "firestore-web-production-node.json",
+        "firestore-web-production-browser.json"
+      ],
+      "switch": "FIRESTORE_TARGET_BACKEND=prod",
+      "left": "Enterprise edition, which Cinder does not offer; IndexedDB in Node; it.skip in the source"
+    },
+    {
+      "suite": "nodejs-firestore (each transport)",
+      "skipped": 310,
+      "what": "Enterprise pipelines; read-time, index and tracing tests",
+      "claimed": "everything but pipelines",
+      "run": [
+        "nodejs-firestore-production.json"
+      ],
+      "switch": "no FIRESTORE_EMULATOR_HOST",
+      "left": "pipelines; reading spans back from Cloud Trace; the contention test, which its source skips everywhere. Run by hand it does not finish: a server transaction in Cinder locks what it reads exclusively, Google's shares the lock, and the test keeps each transaction open until the other has read",
+      "cinderTests": [
+        "packages/wire/src/__tests__/admin-sdk-conformance.test.ts transactions that read and write one document at once queue up, and none is lost"
+      ]
+    },
+    {
+      "suite": "python-firestore: pipelines",
+      "skipped": 361,
+      "what": "'Pipeline tests are currently not supported by emulator', 'skip pipeline verification on emulator'",
+      "claimed": false,
+      "run": [
+        "python-firestore-production.json"
+      ],
+      "switch": "no FIRESTORE_EMULATOR_HOST",
+      "left": "Enterprise edition only"
+    },
+    {
+      "suite": "python-firestore: query profiles",
+      "skipped": 122,
+      "what": "'Query profile not supported in emulator.'",
+      "claimed": true,
+      "run": [
+        "python-firestore-production.json"
+      ],
+      "switch": "no FIRESTORE_EMULATOR_HOST",
+      "cinderTests": [
+        "packages/wire/src/__tests__/admin-sdk-conformance.test.ts explain()",
+        "packages/core/src/__tests__/vector-explain.test.ts"
+      ],
+      "left": "Google's index names and billing figures in the profile"
+    },
+    {
+      "suite": "python-firestore: vectors",
+      "skipped": 48,
+      "what": "'Require index and seed data'",
+      "claimed": true,
+      "run": [
+        "python-firestore-production.json"
+      ],
+      "switch": "no FIRESTORE_EMULATOR_HOST",
+      "cinderTests": [
+        "packages/core/src/__tests__/vector-explain.test.ts",
+        "packages/wire/src/__tests__/admin-sdk-conformance.test.ts findNearest()"
+      ],
+      "left": "the tests read data a Google project was given by hand, so they fail without it"
+    },
+    {
+      "suite": "python-firestore: PartitionQuery",
+      "skipped": 8,
+      "what": "'PartitionQuery not implemented in emulator'",
+      "claimed": true,
+      "run": [
+        "python-firestore-production.json"
+      ],
+      "switch": "no FIRESTORE_EMULATOR_HOST",
+      "left": null
+    },
+    {
+      "suite": "python-firestore: internal issues",
+      "skipped": 12,
+      "what": "test_update_document, test_get_all, sum and avg with start_at",
+      "claimed": true,
+      "run": [
+        "python-firestore-production.json"
+      ],
+      "switch": "no FIRESTORE_EMULATOR_HOST",
+      "left": "test_get_all expects missing documents last, which the API does not promise; sum and avg with start_at stay skipped ('backend fix required'), and the Go suite's aggregations with cursors cover them"
+    },
+    {
+      "suite": "admin-node auth",
+      "skipped": 62,
+      "what": "second factors, provider links, project config, tenants, SAML and OIDC, password hash imports, custom link domains",
+      "claimed": "second factors, provider links, action links, SCRYPT import",
+      "run": [
+        "admin-node-auth-production.json"
+      ],
+      "switch": "no FIREBASE_AUTH_EMULATOR_HOST",
+      "left": "tenants (planned), project config, SAML and OIDC management, other hash algorithms, Hosting link domains, Dynamic Links"
+    },
+    {
+      "suite": "js-sdk auth: TOTP",
+      "skipped": 4,
+      "what": "TOTP needs a real project",
+      "claimed": true,
+      "cinderTests": [
+        "packages/wire/src/__tests__/auth-methods.test.ts TOTP second factor: enrol, sign in, wrong and replayed codes",
+        "packages/wire/src/__tests__/auth-mfa-gate.test.ts TOTP: the official resolver finishes it"
+      ],
+      "left": null
+    },
+    {
+      "suite": "js-sdk auth: verifyBeforeUpdateEmail",
+      "skipped": 2,
+      "what": "skipped in the source",
+      "claimed": true,
+      "cinderTests": [
+        "packages/auth/test/web-account.test.ts verifyBeforeUpdateEmail mails the new address; applying the code changes and verifies it"
+      ],
+      "left": null
+    },
+    {
+      "suite": "js-sdk auth: hosting links, password policy, reCAPTCHA Enterprise",
+      "skipped": 15,
+      "what": "need project config of a real project",
+      "claimed": false,
+      "left": "not offered"
+    },
+    {
+      "suite": "database (js-sdk and compat)",
+      "skipped": 44,
+      "what": "it.skip or describe.skip in the source",
+      "claimed": true,
+      "left": "no switch: the source skips them everywhere"
+    },
+    {
+      "suite": "admin-node database",
+      "skipped": 3,
+      "what": "null auth override, getRules(), getRulesJSON()",
+      "claimed": true,
+      "run": [
+        "admin-python-other.json"
+      ],
+      "switch": "the Python Admin SDK's test_db.py in production mode covers the null auth override and the rules",
+      "left": null
+    }
+  ]
+}

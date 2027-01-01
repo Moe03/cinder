@@ -1,0 +1,13 @@
+{
+  "suite": "admin-python-other",
+  "repo": "firebase/firebase-admin-python",
+  "tag": "v7.8.0",
+  "mode": "test_db.py, test_storage.py: the suite's production mode through google-front.mjs",
+  "total": 44,
+  "passed": 44,
+  "failed": 0,
+  "skipped": 0,
+  "seconds": 32,
+  "failures": [],
+  "skips": {}
+}

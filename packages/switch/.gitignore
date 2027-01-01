@@ -1,0 +1,3 @@
+src/__tests__/.emulator/
+*.jsonl
+dist/

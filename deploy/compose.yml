@@ -1,0 +1,100 @@
+# Cinder with every role, PostgreSQL and the React guestbook, from the repository with nothing installed on the host
+# but Docker:
+#
+# UNTESTED: this stack has never been run with Docker. See docs/ops.md.
+#
+#   docker compose -f deploy/compose.yml up --build
+#
+#   http://localhost:3000            the guestbook (examples/react-live): open it in two windows
+#   http://localhost:7101/console    the admin console; token: CINDER_CONSOLE_TOKEN below
+#   http://localhost:7101/healthz    health; /metrics for Prometheus
+#   localhost:7102                   the wire role: the official SDKs connect here as to the Firebase emulators,
+#                                    e.g. FIRESTORE_EMULATOR_HOST=localhost:7102 (docs/wire.md); trusted servers
+#                                    send CINDER_WIRE_ADMIN_TOKEN below as their bearer token
+#
+# The secrets here are for local development only. Change every one before exposing anything.
+
+x-cinder-image: &cinder-image
+  image: cinder:local
+  build:
+    context: ..
+    dockerfile: deploy/Dockerfile
+
+x-cinder-env: &cinder-env
+  CINDER_DATABASE_URL: postgres://postgres:postgres@postgres:5432/cinder
+  CINDER_CONFIG: /app/deploy/compose.config.ts
+  CINDER_ROLES: all
+  CINDER_ALLOWED_ORIGINS: http://localhost:3000
+  CINDER_PROJECT_ID: demo-cinder
+  BETTER_AUTH_SECRET: local-dev-only-auth-secret-change-me-0000
+  BETTER_AUTH_URL: http://localhost:7101
+  CINDER_STORAGE_SECRET: local-dev-only-storage-secret-change-me-00
+  CINDER_STORAGE_PUBLIC_URL: http://localhost:7101
+  CINDER_CONSOLE_TOKEN: local-dev-only-console-token-change-me-000
+  CINDER_SERVER_TOKEN: local-dev-only-server-token-change-me-0000
+  # The wire role (Google's protocols for the official SDKs) on its own port; setting it adds wire to CINDER_ROLES=all.
+  CINDER_WIRE_PORT: "7102"
+  CINDER_WIRE_ADMIN_TOKEN: local-dev-only-wire-admin-token-change-me-0
+  # firebase-admin getAuth() / getStorage() send no token through their emulator host variables: list the addresses
+  # they connect from to let them in as admin (the Docker network's gateway, for a client on the host).
+  # CINDER_WIRE_ADMIN_FROM: 192.0.2.1   # for example; the gateway address of the compose network
+
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: cinder
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d cinder"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  # Creates or upgrades the schema of every role, then exits.
+  migrate:
+    <<: *cinder-image
+    command: ["db", "migrate"]
+    environment: *cinder-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  cinder:
+    <<: *cinder-image
+    environment: *cinder-env
+    ports:
+      - "127.0.0.1:7101:7101"
+      - "127.0.0.1:7102:7102"
+    volumes:
+      - storage:/data
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  # The guestbook page; the browser connects to the gateway above on ws://localhost:7101/docstore/ws.
+  guestbook:
+    <<: *cinder-image
+    working_dir: /app/examples/react-live
+    entrypoint: ["bun", "server.ts"]
+    command: []
+    environment:
+      PORT: "3000"
+      GATEWAY_URL: ws://localhost:7101/docstore/ws
+    healthcheck:
+      test: ["CMD", "bun", "-e", "fetch('http://127.0.0.1:3000/').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      cinder:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  storage:

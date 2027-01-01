@@ -1,0 +1,31 @@
+{
+  "suite": "auth-compat-browser",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start`",
+  "total": 52,
+  "passed": 48,
+  "failed": 3,
+  "skipped": 1,
+  "seconds": 15,
+  "failures": [
+    {
+      "name": "test/integration/flows/custom.test.ts > Integration test: custom auth allows user to update profile",
+      "error": "FirebaseError: Firebase: image must be a valid URL (auth/invalid-argument).\n    at _errorWithCustomMessage (http://localhost:63315/@fs<suite>/firebase-js-sdk/packages/auth/dist/esm/index-C5ZymWcx.js:485:20)\n    at _performFetchWithErrorHandling (http://localhost:63315/@fs<suite>/firebase-js-sdk/packages/auth/dist/esm/index-C5ZymWcx.js:982:23)",
+      "reason": "deliberate: photoURL must be https on a public host"
+    },
+    {
+      "name": "test/integration/flows/email.test.ts > Integration test: email/password auth with existing user allows the user to update profile",
+      "error": "FirebaseError: Firebase: image must be a valid URL (auth/invalid-argument).\n    at _errorWithCustomMessage (http://localhost:63315/@fs<suite>/firebase-js-sdk/packages/auth/dist/esm/index-C5ZymWcx.js:485:20)\n    at _performFetchWithErrorHandling (http://localhost:63315/@fs<suite>/firebase-js-sdk/packages/auth/dist/esm/index-C5ZymWcx.js:982:23)",
+      "reason": "deliberate: photoURL must be https on a public host"
+    },
+    {
+      "name": "test/integration/flows/idp.test.ts > Integration test: headless IdP allows the user to update profile",
+      "error": "FirebaseError: Firebase: image URL must use https (auth/invalid-argument).\n    at _errorWithCustomMessage (http://localhost:63315/@fs<suite>/firebase-js-sdk/packages/auth/dist/esm/index-C5ZymWcx.js:485:20)\n    at _performFetchWithErrorHandling (http://localhost:63315/@fs<suite>/firebase-js-sdk/packages/auth/dist/esm/index-C5ZymWcx.js:982:23)",
+      "reason": "deliberate: photoURL must be https on a public host"
+    }
+  ],
+  "skips": {
+    "skipped by the suite itself": 1
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "suite": "firebase-tools-auth",
+  "repo": "firebase/firebase-tools",
+  "tag": "v15.11.0",
+  "mode": "src/emulator/auth/*.spec.ts, the Auth emulator's own specs; shims/auth-emulator-app.cjs sends their requests to `cinder emulators:start`",
+  "total": 363,
+  "passed": 183,
+  "failed": 179,
+  "skipped": 1,
+  "seconds": 42,
+  "failures": [
+    {
+      "name": "Auth Emulator: accounts:batchGet should allow listing all accounts",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchGet should return MFA info",
+      "error": "expected { Object (mfaEnrollmentId, phoneInfo, ...) } to have property 'enrolledAt' of '1970-01-01T00:00:00.000Z', but got '2026-12-27T18:00:03.000Z'",
+      "reason": "harness: the test freezes its own clock, which the server does not share"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchGet should allow listing all accounts using legacy endpoint",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchGet should allow specifying maxResults and pagination",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchGet should always return a page token if page is full",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchGet should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should create specified accounts via legacy endpoint",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{\n  error: {\n    code: 404,\n    message: 'NOT_FOUND : relyingparty/uploadAccount is not implemented',\n    errors: [ [Object] ]",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should accept Auth Emulator fake passwordHash from request",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'INVALID_ARGUMENT : Importing users with password hashes requires that the hashing algorithm and its parameters be provided.',\n    errors: [ [Object] ]",
+      "reason": "gap: password imports take SCRYPT and STANDARD_SCRYPT hashes only"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should return error for individual invalid entries",
+      "error": "expected [ Array(11) ] to deeply equal [ Array(11) ]",
+      "reason": "difference: the emulator's own message for an import entry with only a federatedId; Cinder asks for providerId and rawId"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should overwrite users with matching localIds if allowOverwrite",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should import MFA info",
+      "error": "expected { Object (mfaEnrollmentId, phoneInfo, ...) } to have property 'enrolledAt' of '2123-04-05T06:07:28.990Z', but got '2123-04-05T06:07:28.000Z'",
+      "reason": "difference: enrolment times are answered to the second"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should error if user tenantId does not match state tenantId",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchCreate should create users with tenantId if present",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchDelete should delete specified disabled accounts",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchDelete should error for accounts not disabled",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:batchDelete should delete disabled and not disabled accounts with force: true",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: config management updateConfig updates the project level config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: config management updateConfig does not update if the field does not exist on the update config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: config management updateConfig performs a full update if the update mask is empty",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: config management updateConfig performs a full update with production defaults if the update mask is empty",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: config management updateConfig should error when updating an invalid blocking function event",
+      "error": "expected 400 \"Bad Request\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: config management updateConfig should error if functionUri is invalid",
+      "error": "expected 400 \"Bad Request\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: config management getConfig should return the project level config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: config management getConfig should return updated config fields",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:createAuthUri should not show registered field with improved email privacy enabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:createAuthUri should not return providers for a registered user with improved email privacy enabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:createAuthUri should find user by either IDP email or 'top-level' email",
+      "error": "expected false to equal true",
+      "reason": "deliberate: an email link or a password for another address than the account's is refused (EMAIL_MISMATCH); updateEmail or verifyBeforeUpdateEmail changes it"
+    },
+    {
+      "name": "Auth Emulator: accounts:createAuthUri should not list IDP sign-in methods when allowDuplicateEmails",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:createAuthUri should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with custom token should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with custom token should error if custom token tenantId does not match",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with custom token should create a new account from custom token with tenantId",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:delete should delete the user of the idToken",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in should sign an existing account in and enable email-link sign-in for them",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: { code: 400, message: 'TOKEN_EXPIRED', errors: [ [Object] ] }\n}",
+      "reason": "deliberate: an email link that proves the address of an unverified password account ends its sessions and drops the password nobody proved"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in should link existing account with idToken to new email",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: { code: 400, message: 'EMAIL_MISMATCH', errors: [ [Object] ] }\n}",
+      "reason": "deliberate: an email link or a password for another address than the account's is refused (EMAIL_MISMATCH); updateEmail or verifyBeforeUpdateEmail changes it"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in should error if user to be linked is disabled",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: { code: 400, message: 'USER_DISABLED', errors: [ [Object] ] }\n}",
+      "reason": "deliberate: no email link is made for a disabled account"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in should error if email link sign in is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in should create account on sign-in with tenantId",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in should return pending credential if user has MFA and enabled on tenant projects",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present should update modifiable fields for account creation",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present should pass user info in the request body to beforeCreate",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present should pass user info in the request body to beforeSignIn",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present should pass user info in the request body to beforeSignIn and include modifiable fields from beforeCreate",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present should update modifiable fields before sign in",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present beforeSignIn fields should overwrite beforeCreate fields",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present should update modifiable fields before sign in for existing accounts",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: email link sign-in when blocking functions are present should error after disabling user",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should copy attributes to user on IDP sign-up",
+      "error": "expected undefined to equal 'turingcomplete'",
+      "reason": "gap: the provider's screenName is not stored"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should allow duplicate emails if set in project config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should sign-up new users without copying email when allowing duplicate emails",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should allow multiple providers with same email when allowing duplicate emails",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should not unlink password if email was already verified",
+      "error": "expected [ 'emailLink', 'google.com' ] to have the same members as [ Array(3) ]",
+      "reason": "deliberate: an email link that proves the address of an unverified password account ends its sessions and drops the password nobody proved"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should error when requestUri is missing or invalid",
+      "error": "expected 'INVALID_IDP_RESPONSE : providerId is missing in postBody' to equal 'MISSING_REQUEST_URI'",
+      "reason": "difference: requestUri may be missing, and another message for a missing providerId"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should error when missing providerId is missing",
+      "error": "expected 'INVALID_IDP_RESPONSE : providerId is missing in postBody' to include 'INVALID_CREDENTIAL_OR_PROVIDER_ID : Invalid IdP response/credential:'",
+      "reason": "difference: requestUri may be missing, and another message for a missing providerId"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should allow linking IDP account with same email if allowDuplicateEmail",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should create a new account with tenantId",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should return pending credential for MFA-enabled user and enabled on tenant project",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should error if SAMLResponse is missing assertion",
+      "error": "expected 400 \"Bad Request\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#VerifyAssertionResponse',\n  federatedId: '123456789012345678901',\n  providerId: 'saml.saml',\n  localId: '<auto-id>',",
+      "reason": "not offered: SAML providers, and OIDC providers managed through the API (Cinder reads them from its config)"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should error if SAMLResponse is missing assertion.subject",
+      "error": "expected 400 \"Bad Request\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#VerifyAssertionResponse',\n  federatedId: '123456789012345678901',\n  providerId: 'saml.saml',\n  localId: '<auto-id>',",
+      "reason": "not offered: SAML providers, and OIDC providers managed through the API (Cinder reads them from its config)"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should error if SAMLResponse is missing assertion.subject.nameId",
+      "error": "expected 400 \"Bad Request\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#VerifyAssertionResponse',\n  federatedId: '123456789012345678901',\n  providerId: 'saml.saml',\n  localId: '<auto-id>',",
+      "reason": "not offered: SAML providers, and OIDC providers managed through the API (Cinder reads them from its config)"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential should include fields in SAMLResponse for SAML providers",
+      "error": "expected '<email>' to equal '<email>'",
+      "reason": "not offered: SAML providers, and OIDC providers managed through the API (Cinder reads them from its config)"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential when blocking functions are present should update modifiable fields for new users for beforeCreate",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential when blocking functions are present should update modifiable fields for new users for beforeSignIn",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential when blocking functions are present beforeSignIn fields should overwrite beforeCreate fields for new users",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential when blocking functions are present should update modifiable fields for existing users",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: sign-in with credential when blocking functions are present should disable user if set",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error if account does not have email verified",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error if sign-in method of idToken is ineligible for MFA",
+      "error": "expected 'TOKEN_EXPIRED' to equal 'UNSUPPORTED_FIRST_FACTOR : MFA is not available for the given first factor.'",
+      "reason": "deliberate: an address changed by an admin ends the user's sessions, so the test's ID token is over (the refusal itself is in packages/wire/src/__tests__/auth-mfa-gate.test.ts)"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaEnrollment:start if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaEnrollment:start if MFA is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaEnrollment:start if phone SMS is not an enabled provider",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaEnrollment:finalize if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaEnrollment:finalize if MFA is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaEnrollment:finalize if phone SMS is not an enabled provider",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should allow sign-in with pending credential for MFA-enabled user",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaSignIn:start if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaSignIn:start if MFA is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaSignIn:start if phone SMS is not an enabled provider",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaSignIn:finalize if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaSignIn:finalize if MFA is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaSignIn:finalize if phone SMS is not an enabled provider",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should allow withdrawing MFA for a user",
+      "error": "Target cannot be null or undefined.",
+      "reason": "difference: mfaInfo is left out when no factor is left, as in Firebase's other answers; the emulator sends an empty list"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment should error on mfaEnrollment:withdraw if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment when blocking functions are present mfaSignIn:finalize should update modifiable fields before sign in",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "not offered: blocking functions set through the project config API (Cinder's are beforeUserCreated and beforeUserSignedIn in packages/functions)"
+    },
+    {
+      "name": "Auth Emulator: token refresh should exchange refresh token for new tokens",
+      "error": "expected 'example' to equal '12345'",
+      "reason": "difference: project_id is the project id, not a project number"
+    },
+    {
+      "name": "Auth Emulator: token refresh should exchange refresh tokens for new tokens in a tenant project",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: token refresh should error if user is disabled",
+      "error": "expected 'TOKEN_EXPIRED' to equal 'USER_DISABLED'",
+      "reason": "difference: the sessions of a disabled or deleted user are gone, so every ended session answers TOKEN_EXPIRED; the SDKs sign the user out on each of these"
+    },
+    {
+      "name": "Auth Emulator: token refresh should error if the refresh token is for a user that does not exist",
+      "error": "expected 'TOKEN_EXPIRED' to include 'INVALID_REFRESH_TOKEN'",
+      "reason": "difference: the sessions of a disabled or deleted user are gone, so every ended session answers TOKEN_EXPIRED; the SDKs sign the user out on each of these"
+    },
+    {
+      "name": "Auth Emulator: createSessionCookie should return a valid sessionCookie",
+      "error": "expected 1798394410 to equal 0",
+      "reason": "harness: the test freezes its own clock, which the server does not share"
+    },
+    {
+      "name": "Auth Emulator: createSessionCookie should use default session cookie validDuration if not specified",
+      "error": "expected 1799604010 to equal 1209600",
+      "reason": "harness: the test freezes its own clock, which the server does not share"
+    },
+    {
+      "name": "Auth Emulator: accounts:lookup should return user by tenantId in idToken",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:lookup should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:query should return count of accounts when returnUserInfo is false",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{\n  error: {\n    code: 404,\n    message: 'NOT_FOUND : query is not implemented',\n    errors: [ [Object] ]",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:query should return accounts when returnUserInfo is true",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{\n  error: {\n    code: 404,\n    message: 'NOT_FOUND : query is not implemented',\n    errors: [ [Object] ]",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:query should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: emulator utility APIs should drop all accounts on DELETE /emulator/v1/projects/{PROJECT_ID}/tenants/{TENANT_ID}/accounts",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: emulator utility APIs should return config on GET /emulator/v1/projects/{PROJECT_ID}/config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: emulator utility APIs should not throw an exception on project ID mismatch if singleProjectMode is NO_WARNING",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: emulator utility APIs should only update allowDuplicateEmails on PATCH /emulator/v1/projects/{PROJECT_ID}/config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: emulator utility APIs should only update enableImprovedEmailPrivacy on PATCH /emulator/v1/projects/{PROJECT_ID}/config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: emulator utility APIs should update both allowDuplicateEmails and enableImprovedEmailPrivacy on PATCH /emulator/v1/projects/{PROJECT_ID}/config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: emulator utility API; singleProjectMode=ERROR should throw an exception on project ID mismatch if singleProjectMode is ERROR",
+      "error": "expected 400 \"Bad Request\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:sendOobCode should error if user is disabled",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:sendOobCode should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:sendOobCode should error for email sign in if not enabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:sendOobCode should error on resetPassword if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:sendOobCode should error on resetPassword if password sign up is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:sendOobCode should return email address when sending a password reset to non-existent user with improved email privacy enabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword should update lastLoginAt on successful login",
+      "error": "expected '1798394413000' to equal '0'",
+      "reason": "harness: the test freezes or moves its own clock, which the server does not share"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword should error if email is not found with improved email privacy enabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword should error if password is wrong with improved email privacy enabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword should error if password sign up is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword should return pending credential if user has MFA and enabled on tenant projects",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword when blocking functions are present should update modifiable fields before sign in",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword when blocking functions are present should disable user if set",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signInWithPassword when blocking functions are present should not trigger blocking function if user has MFA",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in should error on sendVerificationCode if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in should error on sendVerificationCode for tenant projects",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in should error if called on tenant project",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in when blocking functions are present should update modifiable fields for new users",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in when blocking functions are present should update modifiable fields for existing users",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in when blocking functions are present beforeSignIn fields should overwrite beforeCreate fields",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: phone auth sign-in when blocking functions are present should disable user if set",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: REST API mapping should respond to status checks",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: REST API mapping should allow cross-origin requests",
+      "error": "expected 204 \"No Content\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: authentication should throw 403 if API key is not provided",
+      "error": "expected 403 \"Forbidden\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#SignupNewUserResponse',\n  localId: '<auto-id>',\n  idToken: '<auto-id>.<auto-id>.',\n  refreshToken: '<auto-id>.<auto-id>+<auto-id>=',",
+      "reason": "difference: an API key is asked for only when the server is given a list (apiKeys)"
+    },
+    {
+      "name": "Auth Emulator: authentication should ignore non-Bearer Authorization headers",
+      "error": "expected 403 \"Forbidden\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#SignupNewUserResponse',\n  localId: '<auto-id>',\n  idToken: '<auto-id>.<auto-id>.',\n  refreshToken: '<auto-id>.GFw2YN2IqT3bW0eD/<auto-id>=',",
+      "reason": "difference: an API key is asked for only when the server is given a list (apiKeys)"
+    },
+    {
+      "name": "Auth Emulator: authentication should treat production service account as authenticated to project",
+      "error": "expected 200 \"OK\", got 403 \"Forbidden\", with response body:\n{\n  error: {\n    code: 403,\n    message: 'INSUFFICIENT_PERMISSION',\n    errors: [ [Object] ]",
+      "reason": "difference: one server is one project; Google's OAuth tokens and targetProjectId mean nothing to it"
+    },
+    {
+      "name": "Auth Emulator: authentication should deny requests with targetProjectId but without OAuth 2",
+      "error": "expected 400 \"Bad Request\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#SignupNewUserResponse',\n  localId: '<auto-id>',\n  idToken: '<auto-id>.<auto-id>.',\n  refreshToken: '<auto-id>.<auto-id>/sQo9v04vX4=',",
+      "reason": "difference: one server is one project; Google's OAuth tokens and targetProjectId mean nothing to it"
+    },
+    {
+      "name": "Auth Emulator: authentication should deny requests where tenant IDs do not match in the request body and path",
+      "error": "expected 'INVALID_PROJECT_ID' to equal 'TENANT_ID_MISMATCH'",
+      "reason": "gap (planned): multi-tenancy"
+    },
+    {
+      "name": "Auth Emulator: authentication should deny requests where tenant IDs do not match in the ID token and path",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: authentication should deny requests where tenant IDs do not match in the ID token and request body",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should allow updating and deleting displayName and photoUrl",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'INVALID_ARGUMENT : image URL must use https',\n    errors: [ [Object] ]",
+      "reason": "deliberate: photoURL must be https on a public host"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should allow changing email of an existing user, and send out an oob to reset the email",
+      "error": "expected [] to have a length of 1 but got 0",
+      "reason": "gap: no RECOVER_EMAIL notice to the old address after an email change"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should set initialEmail for the user, after updating email",
+      "error": "expected undefined to equal '<email>'",
+      "reason": "gap: no RECOVER_EMAIL notice to the old address after an email change"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should reset email when OOB flow is initiated, after updating user email",
+      "error": "expected [] to have a length of 1 but got 0",
+      "reason": "gap: no RECOVER_EMAIL notice to the old address after an email change"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should disallow resetting an email if another user exists with the same email",
+      "error": "expected [] to have a length of 1 but got 0",
+      "reason": "gap: no RECOVER_EMAIL notice to the old address after an email change"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should error if mfaEnrollmentId is absent",
+      "error": "expected 400 \"Bad Request\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#SetAccountInfoResponse',\n  localId: '<auto-id>'\n}",
+      "reason": "difference: a second factor set without an id gets one, as the Admin SDK allows"
+    },
+    {
+      "name": "Auth Emulator: accounts:update does not require MFA Enrollment ID uniqueness across users",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'DUPLICATE_MFA_ENROLLMENT_ID',\n    errors: [ [Object] ]",
+      "reason": "difference: a second factor's id belongs to one user"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should error if enrollments is not an array or undefined",
+      "error": "expected 'USER_NOT_FOUND' to equal 'Invalid JSON payload received. /mfa/enrollments must be array'",
+      "reason": "difference: another message for the same refusal"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should invalidate old tokens after updating validSince or password",
+      "error": "expected 400 \"Bad Request\", got 200 \"OK\", with response body:\n{\n  kind: 'identitytoolkit#GetAccountInfoResponse',\n  users: [\n    {\n      localId: '<auto-id>',",
+      "reason": "harness: the test freezes or moves its own clock, which the server does not share"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should update user by localId when authenticated",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should update customAttributes and add them to ID Tokens",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should error if customAttributes are invalid",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'WEAK_PASSWORD : Password should be at least 8 characters',\n    errors: [ [Object] ]",
+      "reason": "deliberate: passwords have at least 8 characters"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should set tenantId in oobLink",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should link provider account with existing user account",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: {\n    code: 400,\n    message: 'OPERATION_NOT_ALLOWED : link a provider with accounts:signInWithIdp',\n    errors: [ [Object] ]",
+      "reason": "deliberate: an identity is linked with the provider's own proof, not on the client's word"
+    },
+    {
+      "name": "Auth Emulator: accounts:update should error if linkProviderUserInfo is missing required fields",
+      "error": "expected 'OPERATION_NOT_ALLOWED : link a provider with accounts:signInWithIdp' to include 'MISSING_RAW_ID'",
+      "reason": "deliberate: an identity is linked with the provider's own proof, not on the client's word"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp should replace existing email / password in linked account",
+      "error": "expected 200 \"OK\", got 400 \"Bad Request\", with response body:\n{\n  error: { code: 400, message: 'EMAIL_MISMATCH', errors: [ [Object] ] }\n}",
+      "reason": "deliberate: an email link or a password for another address than the account's is refused (EMAIL_MISMATCH); updateEmail or verifyBeforeUpdateEmail changes it"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp should error if auth is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp should error if password sign up is not allowed",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp should error if anonymous user is disabled",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp should create new account with tenant info",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp when blocking functions are present should update modifiable fields with beforeCreate response for a new email/password user",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp when blocking functions are present should update modifiable fields with beforeSignIn response for a new email/password user",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp when blocking functions are present beforeSignIn fields should overwrite beforeCreate fields",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp when blocking functions are present should disable new user if set",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: accounts:signUp when blocking functions are present should not trigger blocking functions for privileged requests",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management createTenant should create tenants",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management createTenant should create a tenant with default disabled settings",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management getTenants should get tenants",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management getTenants should create tenants with default enabled settings if they do not exist",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management deleteTenants should delete tenants",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management deleteTenants should delete tenants if request body is passed",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management listTenants should list tenants",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management listTenants should allow specifying pageSize and pageToken",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management listTenants should always return a page token even if page is full",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management updateTenants updates tenant config",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management updateTenants does not update if the field does not exist on the update tenant",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management updateTenants does not update if indexing a primitive field or array on the update tenant",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management updateTenants performs a full update if the update mask is empty",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: tenant management updateTenants performs a full update with production defaults if the update mask is empty",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "Auth Emulator: mfa enrollment when blocking functions are present \"after each\" hook for \"mfaSignIn:finalize should update modifiable fields before sign in\"",
+      "error": "expected 200 \"OK\", got 404 \"Not Found\", with response body:\n{ error: { code: 404, message: 'Not Found' } }",
+      "reason": "not offered: the test first changes the project config or a tenant over the Identity Platform API"
+    },
+    {
+      "name": "(1 tests never ran: a hook before them failed)",
+      "error": "1 not run",
+      "reason": "not offered: blocking functions are set up through the project config API there (Cinder runs them from the functions folder)"
+    }
+  ],
+  "skips": {
+    "skipped by the suite itself": 1
+  }
+}

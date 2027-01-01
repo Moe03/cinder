@@ -1,0 +1,74 @@
+{
+  "suite": "admin-node-other",
+  "repo": "firebase/firebase-admin-node",
+  "tag": "v14.7.0",
+  "mode": "the suite's own production mode; google-front.mjs answers for Google's API hosts and forwards to `cinder emulators:start`",
+  "total": 25,
+  "passed": 13,
+  "failed": 12,
+  "skipped": 0,
+  "seconds": 2,
+  "failures": [
+    {
+      "name": "admin.securityRules createRuleset() creates a new Ruleset from a given RulesFile",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules createRuleset() rejects with invalid-argument when the source is invalid",
+      "error": "expected Error: Cinder does not serve firebaserule… { …(3) } to have property 'code' of 'security-rules/invalid-argument', but got 'security-rules/not-found'",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules getRuleset() rejects with invalid-argument when the Ruleset name is invalid",
+      "error": "expected Error: Cinder does not serve firebaserule… { …(3) } to have property 'code' of 'security-rules/invalid-argument', but got 'security-rules/not-found'",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules getRuleset() resolves with existing Ruleset",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules Cloud Firestore getFirestoreRuleset() returns the Ruleset currently in effect",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules Cloud Firestore releaseFirestoreRulesetFromSource() applies the specified Ruleset to Firestore",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules Cloud Storage getStorageRuleset() returns the currently applied Storage rules",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules Cloud Storage releaseStorageRulesetFromSource() applies the specified Ruleset to Storage",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules listRulesetMetadata() lists all available Rulesets in pages",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules listRulesetMetadata() lists the specified number of Rulesets",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules deleteRuleset() rejects with invalid-argument when the Ruleset name is invalid",
+      "error": "expected Error: Cinder does not serve firebaserule… { …(3) } to have property 'code' of 'security-rules/invalid-argument', but got 'security-rules/not-found'",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    },
+    {
+      "name": "admin.securityRules deleteRuleset() deletes existing Ruleset",
+      "error": "Cinder does not serve firebaserules.googleapis.com",
+      "reason": "not offered: the Security Rules management API (Cinder deploys rules from files)"
+    }
+  ],
+  "skips": {}
+}

@@ -1,0 +1,33 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "strict": false,
+    "noEmit": true,
+    "paths": {
+      "firebase-admin-real": [
+        "./node_modules/firebase-admin/lib/default-namespace",
+        "../../node_modules/firebase-admin/lib/default-namespace"
+      ],
+      "firebase-admin-real/app": [
+        "./node_modules/firebase-admin/lib/app/index",
+        "../../node_modules/firebase-admin/lib/app/index"
+      ],
+      "firebase-admin-real/auth": [
+        "./node_modules/firebase-admin/lib/auth/index",
+        "../../node_modules/firebase-admin/lib/auth/index"
+      ],
+      "firebase-admin-real/firestore": [
+        "./node_modules/firebase-admin/lib/firestore/index",
+        "../../node_modules/firebase-admin/lib/firestore/index"
+      ]
+    }
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "exclude": [
+    "src/__tests__/fixtures/**"
+  ]
+}

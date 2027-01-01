@@ -1,0 +1,15 @@
+{
+  "suite": "firestore-lite-browser",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start`",
+  "total": 448,
+  "passed": 199,
+  "failed": 0,
+  "skipped": 249,
+  "seconds": 5,
+  "failures": [],
+  "skips": {
+    "skipped by the suite itself": 249
+  }
+}

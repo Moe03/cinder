@@ -1,0 +1,169 @@
+{
+  "suite": "admin-python",
+  "repo": "https://github.com/firebase/firebase-admin-python",
+  "tag": "v7.8.0",
+  "total": 84,
+  "passed": 45,
+  "failed": 39,
+  "skipped": 0,
+  "seconds": 9,
+  "failures": [
+    {
+      "name": "integration.test_auth::test_custom_token_without_service_account",
+      "reason": "google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)"
+    },
+    {
+      "name": "integration.test_auth::test_create_oidc_provider_config",
+      "reason": "failed on setup with \"firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found).\""
+    },
+    {
+      "name": "integration.test_auth::test_get_oidc_provider_config",
+      "reason": "failed on setup with \"firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found).\""
+    },
+    {
+      "name": "integration.test_auth::test_list_oidc_provider_configs",
+      "reason": "failed on setup with \"firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found).\""
+    },
+    {
+      "name": "integration.test_auth::test_update_oidc_provider_config",
+      "reason": "firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found)."
+    },
+    {
+      "name": "integration.test_auth::test_delete_oidc_provider_config",
+      "reason": "firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found)."
+    },
+    {
+      "name": "integration.test_auth::test_create_saml_provider_config",
+      "reason": "failed on setup with \"firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found).\""
+    },
+    {
+      "name": "integration.test_auth::test_get_saml_provider_config",
+      "reason": "failed on setup with \"firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found).\""
+    },
+    {
+      "name": "integration.test_auth::test_list_saml_provider_configs",
+      "reason": "failed on setup with \"firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found).\""
+    },
+    {
+      "name": "integration.test_auth::test_update_saml_provider_config",
+      "reason": "firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found)."
+    },
+    {
+      "name": "integration.test_auth::test_delete_saml_provider_config",
+      "reason": "firebase_admin.exceptions.NotFoundError: Error while calling Auth service (Not Found)."
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_get_tenant",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_list_tenants",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_update_tenant",
+      "reason": "google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)"
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_delete_tenant",
+      "reason": "google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)"
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_auth_for_client",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_custom_token",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_custom_token_with_claims",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_create_user",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_update_user",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_get_user",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_list_users",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_set_custom_user_claims",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_delete_user",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_revoke_refresh_tokens",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_password_reset_link",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_email_verification_link",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_sign_in_with_email_link",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_import_users",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_create_oidc_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_get_oidc_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_list_oidc_provider_configs",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_update_oidc_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_delete_oidc_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_create_saml_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_get_saml_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_list_saml_provider_configs",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_update_saml_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    },
+    {
+      "name": "integration.test_tenant_mgt::test_delete_saml_provider_config",
+      "reason": "failed on setup with \"google.auth.exceptions.TransportError: https://oauth2.googleapis.com blocked by the conformance harness (no emulator override in the SDK)\""
+    }
+  ],
+  "skips": []
+}

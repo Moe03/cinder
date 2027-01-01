@@ -1,0 +1,13 @@
+{
+  "suite": "nodejs-firestore-samples",
+  "repo": "googleapis/nodejs-firestore",
+  "tag": "v8.3.0",
+  "mode": "the samples' own tests (samples/test), production mode through google-front.mjs",
+  "total": 3,
+  "passed": 3,
+  "failed": 0,
+  "skipped": 0,
+  "seconds": 2,
+  "failures": [],
+  "skips": {}
+}

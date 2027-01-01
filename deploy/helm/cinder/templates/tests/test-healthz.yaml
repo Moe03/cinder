@@ -1,0 +1,41 @@
+{{- $root := . -}}
+{{- range $group, $g := .Values.roleGroups }}
+{{- if $g.enabled }}
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: {{ include "cinder.fullname" $root }}-test-{{ $group }}
+  labels:
+    {{- include "cinder.labels" $root | nindent 4 }}
+  annotations:
+    helm.sh/hook: test
+    helm.sh/hook-delete-policy: before-hook-creation,hook-succeeded
+spec:
+  restartPolicy: Never
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 100
+  containers:
+    - name: healthz
+      image: {{ $root.Values.tests.image }}
+      # /healthz must answer 200 with "ok":true; /metrics must serve the Prometheus text format (or ask for its token).
+      command:
+        - sh
+        - -c
+        - |
+          set -e
+          base=http://{{ include "cinder.fullname" $root }}-{{ $group }}:{{ $root.Values.service.port }}
+          curl -fsS "$base/healthz" | grep -q '"ok":true'
+          code=$(curl -s -o /dev/null -w '%{http_code}' "$base/metrics")
+          [ "$code" = 200 ] || [ "$code" = 401 ]
+          {{- if and $root.Values.wire.enabled (eq $group $root.Values.wire.group) }}
+          # The wire port answers "Ok" on /, as the Firebase emulators do.
+          curl -fsS "http://{{ include "cinder.fullname" $root }}-{{ $group }}:{{ $root.Values.wire.service.port }}/" | grep -q Ok
+          {{- end }}
+          echo "{{ $group }} healthy"
+      securityContext:
+        allowPrivilegeEscalation: false
+        capabilities: { drop: [ALL] }
+{{- end }}
+{{- end }}

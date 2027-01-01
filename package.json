@@ -1,0 +1,24 @@
+{
+  "name": "cinderdb",
+  "private": true,
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "test": "bun scripts/test-all.ts",
+    "build": "bun scripts/build-all.ts"
+  },
+  "devDependencies": {
+    "@cinderdb/admin": "workspace:*",
+    "@cinderdb/auth": "workspace:*",
+    "@cinderdb/cli": "workspace:*",
+    "@cinderdb/policy": "workspace:*",
+    "@cinderdb/react": "workspace:*",
+    "@cinderdb/rules": "workspace:*",
+    "@cinderdb/server": "workspace:*",
+    "@cinderdb/storage": "workspace:*",
+    "@cinderdb/web": "workspace:*"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "suite": "functions",
+  "target": "cinder",
+  "tag": "firebase@13.5.1",
+  "total": 82,
+  "passed": 82,
+  "failed": 0,
+  "skipped": 0,
+  "failures": [],
+  "groups": {
+    "firebase-js-sdk/functions": {
+      "total": 67,
+      "passed": 67,
+      "failed": 0,
+      "skipped": 0
+    },
+    "scenarios": {
+      "total": 15,
+      "passed": 15,
+      "failed": 0,
+      "skipped": 0
+    }
+  }
+}

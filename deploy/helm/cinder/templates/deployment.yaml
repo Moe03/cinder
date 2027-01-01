@@ -1,0 +1,116 @@
+{{- $root := . -}}
+{{- if .Values.wire.enabled }}
+{{- $wg := index .Values.roleGroups .Values.wire.group }}
+{{- if not (and $wg $wg.enabled) }}
+{{- fail (printf "wire.group %q must name an enabled role group" .Values.wire.group) }}
+{{- end }}
+{{- end }}
+{{- range $group, $g := .Values.roleGroups }}
+{{- if $g.enabled }}
+{{- $wire := and $root.Values.wire.enabled (eq $group $root.Values.wire.group) }}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "cinder.fullname" $root }}-{{ $group }}
+  labels:
+    {{- include "cinder.labels" $root | nindent 4 }}
+    app.kubernetes.io/component: {{ $group }}
+spec:
+  {{- if not $g.autoscaling.enabled }}
+  replicas: {{ $g.replicas }}
+  {{- end }}
+  selector:
+    matchLabels:
+      {{- include "cinder.selector" (dict "root" $root "group" $group) | nindent 6 }}
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        {{- include "cinder.selector" (dict "root" $root "group" $group) | nindent 8 }}
+      annotations:
+        checksum/config: {{ include "cinder.configData" $root | sha256sum }}
+        {{- with $root.Values.podAnnotations }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+    spec:
+      {{- with $root.Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      securityContext:
+        {{- toYaml $root.Values.podSecurityContext | nindent 8 }}
+      terminationGracePeriodSeconds: {{ $g.terminationGracePeriodSeconds | default 30 }}
+      containers:
+        - name: cinder
+          image: {{ include "cinder.image" $root }}
+          imagePullPolicy: {{ $root.Values.image.pullPolicy }}
+          args: ["serve", "--roles", {{ include "cinder.roles" (dict "roles" $g.roles "wire" $wire) | quote }}]
+          env:
+            {{- include "cinder.env" $root | nindent 12 }}
+            {{- if $wire }}
+            - name: CINDER_WIRE_PORT
+              value: {{ $root.Values.wire.port | quote }}
+            {{- with $root.Values.wire.adminFrom }}
+            - name: CINDER_WIRE_ADMIN_FROM
+              value: {{ join "," . | quote }}
+            {{- end }}
+            {{- with $root.Values.wire.publicUrl }}
+            - name: CINDER_WIRE_PUBLIC_URL
+              value: {{ . | quote }}
+            {{- end }}
+            {{- end }}
+          envFrom:
+            {{- include "cinder.envFrom" $root | nindent 12 }}
+          ports:
+            - name: http
+              containerPort: {{ $root.Values.port }}
+            {{- if $wire }}
+            - name: wire
+              containerPort: {{ $root.Values.wire.port }}
+            {{- end }}
+          # /healthz answers 503 while draining or when Postgres or a role is down.
+          readinessProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 5
+            failureThreshold: 2
+          # Liveness only asks whether the process answers: a Postgres outage must not restart every pod.
+          livenessProbe:
+            tcpSocket: { port: http }
+            initialDelaySeconds: 20
+            periodSeconds: 15
+            failureThreshold: 4
+          startupProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 2
+            failureThreshold: 60
+          resources:
+            {{- toYaml $g.resources | nindent 12 }}
+          securityContext:
+            {{- toYaml $root.Values.securityContext | nindent 12 }}
+          volumeMounts:
+            {{- include "cinder.configMount" $root | nindent 12 }}
+            - name: data
+              mountPath: /data
+      volumes:
+        {{- include "cinder.configVolume" (dict "name" (printf "%s-config" (include "cinder.fullname" $root)) "Values" $root.Values) | nindent 8 }}
+        - name: data
+          emptyDir: {}
+      {{- with $root.Values.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with $root.Values.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with $root.Values.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+{{- end }}
+{{- end }}

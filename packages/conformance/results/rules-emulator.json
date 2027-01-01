@@ -1,0 +1,18 @@
+{
+  "suite": "rules",
+  "target": "emulator",
+  "tag": "firebase@13.5.1, v15.11.0",
+  "total": 42,
+  "passed": 42,
+  "failed": 0,
+  "skipped": 0,
+  "failures": [],
+  "groups": {
+    "scenarios": {
+      "total": 42,
+      "passed": 42,
+      "failed": 0,
+      "skipped": 0
+    }
+  }
+}

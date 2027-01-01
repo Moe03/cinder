@@ -1,0 +1,29 @@
+{
+  "suite": "auth-webdriver",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start`; the SDK in a real page driven by Playwright",
+  "total": 20,
+  "passed": 17,
+  "failed": 3,
+  "skipped": 0,
+  "seconds": 4,
+  "failures": [
+    {
+      "name": "test/integration/webdriver/persistence.test.ts > Testing in browser \"chrome\" WebDriver persistence test persistence compatibility with legacy SDK stays logged in when switching to legacy SDK and then back",
+      "error": "from WebDriver call startLegacySDK(...)\nError: \n    at AuthDriver.call (<suite>/firebase-js-sdk/packages/auth/test/integration/webdriver/util/auth_driver.ts:117:17)",
+      "reason": "harness: the page loads an older SDK from www.gstatic.com"
+    },
+    {
+      "name": "test/integration/webdriver/persistence.test.ts > Testing in browser \"chrome\" WebDriver persistence test persistence compatibility with legacy SDK stays logged in when switching from legacy SDK and then back",
+      "error": "from WebDriver call startLegacySDK(...)\nError: \n    at AuthDriver.call (<suite>/firebase-js-sdk/packages/auth/test/integration/webdriver/util/auth_driver.ts:117:17)",
+      "reason": "harness: the page loads an older SDK from www.gstatic.com"
+    },
+    {
+      "name": "test/integration/webdriver/persistence.test.ts > Testing in browser \"chrome\" WebDriver persistence test persistence compatibility with legacy SDK stays logged in when switching from legacy SDK and then back (no indexedDB support)",
+      "error": "from WebDriver call startLegacySDK(...)\nError: \n    at AuthDriver.call (<suite>/firebase-js-sdk/packages/auth/test/integration/webdriver/util/auth_driver.ts:117:17)",
+      "reason": "harness: the page loads an older SDK from www.gstatic.com"
+    }
+  ],
+  "skips": {}
+}

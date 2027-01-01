@@ -1,0 +1,61 @@
+{
+  "name": "@cinderdb/web",
+  "description": "A browser API shaped like the firebase/firestore modular SDK, talking to the cinder gateway, with offline cache and pending-write queue.",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19",
+    "bun": ">=1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moe03/cinder.git"
+  },
+  "files": [
+    "dist",
+    "src",
+    "!src/**/__tests__",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "keywords": [
+    "cinder",
+    "browser",
+    "offline",
+    "firestore",
+    "compatible"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "bun": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./*": {
+      "bun": "./src/*.ts",
+      "types": "./dist/*.d.ts",
+      "default": "./dist/*.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "prepack": "bun ../../scripts/copy-legal.ts",
+    "build": "bun ../../scripts/build-package.ts",
+    "test": "bun ../../scripts/with-emulators.ts firestore --project demo-webshim -- bun test src",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.0",
+    "@cinderdb/core": "workspace:*",
+    "@cinderdb/realtime": "workspace:*",
+    "@cinderdb/policy": "workspace:*",
+    "pg": "^8.13.0",
+    "@types/pg": "^8.11.0",
+    "firebase": "^10.14.0"
+  }
+}

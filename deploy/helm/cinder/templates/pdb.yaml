@@ -1,0 +1,18 @@
+{{- $root := . -}}
+{{- range $group, $g := .Values.roleGroups }}
+{{- if and $g.enabled $g.pdb.enabled }}
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: {{ include "cinder.fullname" $root }}-{{ $group }}
+  labels:
+    {{- include "cinder.labels" $root | nindent 4 }}
+    app.kubernetes.io/component: {{ $group }}
+spec:
+  minAvailable: {{ $g.pdb.minAvailable }}
+  selector:
+    matchLabels:
+      {{- include "cinder.selector" (dict "root" $root "group" $group) | nindent 6 }}
+{{- end }}
+{{- end }}

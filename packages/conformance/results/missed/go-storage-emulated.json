@@ -1,0 +1,126 @@
+{
+  "suite": "go-storage-emulated",
+  "repo": "googleapis/google-cloud-go",
+  "tag": "storage/v1.72.0",
+  "mode": "the suite's own emulator mode (the *Emulated tests), HTTP transport only, on `cinder emulators:start`",
+  "total": 83,
+  "passed": 37,
+  "failed": 21,
+  "skipped": 25,
+  "seconds": 531,
+  "failures": [
+    {
+      "name": "cloud.google.com/go/storage TestCreateBucketEmulated/http",
+      "error": "    client_test.go:73: googleapi: Error 501: Only plain buckets can be created here: logging is not supported by cinder., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestUpdateBucketEmulated/http",
+      "error": "    client_test.go:177: googleapi: Error 501: Only reading a bucket's metadata is supported., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestGetServiceAccountEmulated/http",
+      "error": "    client_test.go:216: client.GetServiceAccount: googleapi: got HTTP response code 501 with body: Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestGetSetTestIamPolicyEmulated/http",
+      "error": "    client_test.go:231: client.GetIamPolicy: googleapi: got HTTP response code 501 with body: Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestUpdateObjectEmulated/http",
+      "error": "    client_test.go:389: client.UpdateObject: googleapi: Error 501: The object field customTime is not supported by cinder., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestListBucketACLsEmulated/http",
+      "error": "no result within 12s (the Go client retries every 5xx until its context ends)",
+      "reason": "not offered (501): bucket and default object ACLs; the Go client retries a 501 until its context ends"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestUpdateBucketACLEmulated/http",
+      "error": "no result within 12s (the Go client retries every 5xx until its context ends)",
+      "reason": "not offered (501): bucket and default object ACLs; the Go client retries a 501 until its context ends"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestDeleteBucketACLEmulated/http",
+      "error": "no result within 12s (the Go client retries every 5xx until its context ends)",
+      "reason": "not offered (501): bucket and default object ACLs; the Go client retries a 501 until its context ends"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestDefaultObjectACLCRUDEmulated/http",
+      "error": "no result within 12s (the Go client retries every 5xx until its context ends)",
+      "reason": "not offered (501): bucket and default object ACLs; the Go client retries a 501 until its context ends"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestObjectACLCRUDEmulated/http",
+      "error": "    client_test.go:740: ListObjectACLs: googleapi: Error 501: Object ACLs are not supported by cinder beyond makePublic / makePrivate., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestListNotificationsEmulated/http",
+      "error": "    client_test.go:2421: client.CreateNotification: googleapi: got HTTP response code 501 with body: Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestCreateNotificationEmulated/http",
+      "error": "    client_test.go:2450: client.CreateNotification: googleapi: got HTTP response code 501 with body: Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestDeleteNotificationEmulated/http",
+      "error": "    client_test.go:2909: client.CreateNotification: googleapi: got HTTP response code 501 with body: Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestLockBucketRetentionPolicyEmulated/http",
+      "error": "    client_test.go:2971: client.CreateBucket: googleapi: Error 501: Only plain buckets can be created here: retentionPolicy is not supported by cinder., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestComposeEmulated/http",
+      "error": "    client_test.go:3039: attrs.StorageClass: got STANDARD, want COLDLINE",
+      "reason": "not offered: storage classes"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestHMACKeyCRUDEmulated/http",
+      "error": "    client_test.go:3049: CreateHMACKey: googleapi: got HTTP response code 501 with body: Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestBucketConditionsEmulated/http/update",
+      "error": "    client_test.go:3144: error: googleapi: Error 501: Only reading a bucket's metadata is supported., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestBucketConditionsEmulated/http/lockRetentionPolicy",
+      "error": "    client_test.go:3144: error: googleapi: got HTTP response code 501 with body: Not Implemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestObjectConditionsEmulated/http/update_generation",
+      "error": "    client_test.go:3312: error: googleapi: Error 501: The object field customTime is not supported by cinder., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestObjectConditionsEmulated/http/update_ifMetagenerationMatch",
+      "error": "    client_test.go:3312: error: googleapi: Error 501: The object field customTime is not supported by cinder., notImplemented",
+      "reason": "not offered: bucket settings, IAM, ACLs beyond public and private, notifications, HMAC keys, holds, retention, customTime (501)"
+    },
+    {
+      "name": "cloud.google.com/go/storage TestReadCodecLeaksEmulated",
+      "error": "no result within 12s (the Go client retries every 5xx until its context ends)",
+      "reason": "not offered (501): bucket and default object ACLs; the Go client retries a 501 until its context ends"
+    }
+  ],
+  "skips": {
+    "    client_test.go:5053: transport \"http\" explicitly skipped: metadata on read not supported in testbench rest server": 1,
+    "    client_test.go:5053: transport \"http\" explicitly skipped: appends only supported via gRPC": 1,
+    "    client_test.go:5053: transport \"http\" explicitly skipped: mrd is implemented for grpc client": 1,
+    "    retry_conformance_test.go:1273: This retry test case is not yet supported in the testbench.": 20,
+    "    trace_test.go:1817: appendable uploads are gRPC-only": 1,
+    "    trace_test.go:1817: parallel uploads are gRPC-only": 1
+  }
+}

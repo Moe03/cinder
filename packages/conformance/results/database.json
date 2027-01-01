@@ -1,0 +1,317 @@
+{
+  "suite": "database",
+  "tags": {
+    "firebase-js-sdk": "firebase@13.5.1",
+    "firebase-admin-node": "v14.7.0"
+  },
+  "ranAt": "2026-12-27T17:46:40.432Z",
+  "total": 1230,
+  "passed": 1183,
+  "failed": 0,
+  "skipped": 47,
+  "bySuite": {
+    "firebase-js-sdk/packages/database": {
+      "total": 548,
+      "passed": 540,
+      "failed": 0,
+      "skipped": 8
+    },
+    "firebase-js-sdk/packages/database-compat": {
+      "total": 666,
+      "passed": 630,
+      "failed": 0,
+      "skipped": 36
+    },
+    "firebase-admin-node/test/integration/database.spec.ts": {
+      "total": 16,
+      "passed": 13,
+      "failed": 0,
+      "skipped": 3
+    }
+  },
+  "failures": [],
+  "skips": [
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/connection.test.ts",
+      "name": "Connection > disconnect old session on new connection",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/sortedmap.test.ts",
+      "name": "SortedMap Tests > Perf",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/sortedmap.test.ts",
+      "name": "SortedMap Tests > Perf: Insertion and removal with various # of items.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/sortedmap.test.ts",
+      "name": "SortedMap Tests > Perf: Comparison with {}: Insertion and removal with various # of items.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/connection.test.ts",
+      "name": "Connection > disconnect old session on new connection",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/sortedmap.test.ts",
+      "name": "SortedMap Tests > Perf",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/sortedmap.test.ts",
+      "name": "SortedMap Tests > Perf: Insertion and removal with various # of items.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database",
+      "file": "packages/database/test/sortedmap.test.ts",
+      "name": "SortedMap Tests > Perf: Comparison with {}: Insertion and removal with various # of items.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/info.test.ts",
+      "name": ".info Tests > database.goOffline() / database.goOnline() connection management",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/order.test.ts",
+      "name": "Order Tests > Receive child_moved event when priority changes.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/order.test.ts",
+      "name": "Order Tests > Can reset priority to null.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Query.once",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.set",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.push when no value is passed",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.push when a value is passed",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.remove",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.update",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.setPriority",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.setWithPriority",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.transaction",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > exposes catch in the return of Firebase.push",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.remove",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.update",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.set",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.setWithPriority",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/transaction.test.ts",
+      "name": "Transaction Tests > Transaction without local events (2)",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/info.test.ts",
+      "name": ".info Tests > database.goOffline() / database.goOnline() connection management",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/order.test.ts",
+      "name": "Order Tests > Receive child_moved event when priority changes.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/order.test.ts",
+      "name": "Order Tests > Can reset priority to null.",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Query.once",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.set",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.push when no value is passed",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.push when a value is passed",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.remove",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.update",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.setPriority",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.setWithPriority",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps Firebase.transaction",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > exposes catch in the return of Firebase.push",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.remove",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.update",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.set",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/promise.test.ts",
+      "name": "Promise Tests > wraps onDisconnect.setWithPriority",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-js-sdk/packages/database-compat",
+      "file": "packages/database-compat/test/transaction.test.ts",
+      "name": "Transaction Tests > Transaction without local events (2)",
+      "reason": "skipped in the suite's source (it.skip / describe.skip)"
+    },
+    {
+      "suite": "firebase-admin-node/test/integration/database.spec.ts",
+      "file": "/Users/Apple/Documents/GitHub/cinder-conformance/firebase-admin-node/test/integration/database.spec.ts",
+      "name": "admin.database App with null auth overrides is blocked by security rules",
+      "reason": "skipped by the suite (this.skip() in emulator mode)"
+    },
+    {
+      "suite": "firebase-admin-node/test/integration/database.spec.ts",
+      "file": "/Users/Apple/Documents/GitHub/cinder-conformance/firebase-admin-node/test/integration/database.spec.ts",
+      "name": "admin.database admin.database().getRules() returns currently defined rules as a string",
+      "reason": "skipped by the suite (this.skip() in emulator mode)"
+    },
+    {
+      "suite": "firebase-admin-node/test/integration/database.spec.ts",
+      "file": "/Users/Apple/Documents/GitHub/cinder-conformance/firebase-admin-node/test/integration/database.spec.ts",
+      "name": "admin.database admin.database().getRulesJSON() returns currently defined rules as an object",
+      "reason": "skipped by the suite (this.skip() in emulator mode)"
+    }
+  ]
+}

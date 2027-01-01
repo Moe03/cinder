@@ -1,0 +1,10 @@
+{
+  "name": "fixture-functions",
+  "private": true,
+  "main": "src/index.ts",
+  "engines": { "node": "20" },
+  "dependencies": {
+    "firebase-admin": "^12.1.0",
+    "firebase-functions": "^4.9.0"
+  }
+}

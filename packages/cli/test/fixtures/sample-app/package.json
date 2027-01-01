@@ -1,0 +1,5 @@
+{
+  "name": "sample-firebase-app",
+  "private": true,
+  "type": "module"
+}

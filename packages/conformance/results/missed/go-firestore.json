@@ -1,0 +1,40 @@
+{
+  "suite": "go-firestore",
+  "repo": "googleapis/google-cloud-go",
+  "tag": "firestore/v1.30.0",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start`",
+  "total": 116,
+  "passed": 107,
+  "failed": 4,
+  "skipped": 5,
+  "seconds": 20,
+  "failures": [
+    {
+      "name": "cloud.google.com/go/firestore TestIntegration_DefaultDB/QueryDocuments",
+      "error": "    integration_test.go:2376: Where and OrderBy on different fields without an index:\n        got <<nil>>\n        want code FailedPrecondition",
+      "reason": "deliberate: Cinder answers a query without a composite index, so there is no missing-index error"
+    },
+    {
+      "name": "cloud.google.com/go/firestore TestIntegration_DefaultDB/NewClientWithDatabase",
+      "error": "    integration_test.go:2667: NewClientWithDatabase: Error from NewClient bubbled to NewClientWithDatabase got <nil> wanted error",
+      "reason": "harness: with an emulator host the Go client sends no routing header the test looks for"
+    },
+    {
+      "name": "cloud.google.com/go/firestore TestIntegration_DefaultDB/ClientReadTime",
+      "error": "    integration_test.go:3454: rpc error: code = FailedPrecondition desc = cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "cloud.google.com/go/firestore TestIntegration_DefaultDB/TransactionReadTime",
+      "error": "    integration_test.go:3711: Transaction T1 failed: rpc error: code = FailedPrecondition desc = cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    }
+  ],
+  "skips": {
+    "    integration_test.go:570: Skipping. Query profiling not supported in emulator.": 1,
+    "    integration_test.go:624: Skipping. Query profiling not supported in emulator.": 1,
+    "    integration_test.go:1628: Skipping. Query profiling not supported in emulator.": 1,
+    "    integration_test.go:3200: Skipping. Query profiling not supported in emulator.": 1,
+    "    integration_test.go:4111: Enterprise clients not initialized": 1
+  }
+}

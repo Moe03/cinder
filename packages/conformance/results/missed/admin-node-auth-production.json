@@ -1,0 +1,136 @@
+{
+  "suite": "admin-node-auth-production",
+  "repo": "firebase/firebase-admin-node",
+  "tag": "v14.7.0",
+  "mode": "the suite's own production mode; google-front.mjs answers for Google's API hosts and forwards to `cinder emulators:start`",
+  "total": 110,
+  "passed": 60,
+  "failed": 24,
+  "skipped": 26,
+  "seconds": 12,
+  "failures": [
+    {
+      "name": "admin.auth revokeRefreshTokens() invalidates existing sessions and ID tokens",
+      "error": "Firebase ID token has no \"kid\" claim. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token.",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth setCustomUserClaims() sets claims that are accessible via user's ID token",
+      "error": "Firebase ID token has no \"kid\" claim. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token.",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth createCustomToken() mints a JWT that can be used to sign in",
+      "error": "Firebase ID token has no \"kid\" claim. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token.",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth createCustomToken() can mint JWTs without a service account",
+      "error": "Cinder does not serve iamcredentials.googleapis.com; Please refer to https://firebase.google.com/docs/auth/admin/create-custom-tokens for more details on how to use and troubleshoot this feature.",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth Link operations generatePasswordResetLink() should return a password reset link with custom domain",
+      "error": "The provided hosting link domain is not configured in Firebase Hosting or is not owned by the current project. This cannot be a default hosting domain (web.app or firebaseapp.com).",
+      "reason": "not offered: Firebase Hosting link domains"
+    },
+    {
+      "name": "admin.auth Link operations generateEmailVerificationLink() should return a verification link with custom domain",
+      "error": "The provided hosting link domain is not configured in Firebase Hosting or is not owned by the current project. This cannot be a default hosting domain (web.app or firebaseapp.com).",
+      "reason": "not offered: Firebase Hosting link domains"
+    },
+    {
+      "name": "admin.auth Link operations generateSignInWithEmailLink() should return a sign-in link with custom domain",
+      "error": "The provided hosting link domain is not configured in Firebase Hosting or is not owned by the current project. This cannot be a default hosting domain (web.app or firebaseapp.com).",
+      "reason": "not offered: Firebase Hosting link domains"
+    },
+    {
+      "name": "admin.auth Link operations generateVerifyAndChangeEmailLink() should return a verification link with custom domain",
+      "error": "The provided hosting link domain is not configured in Firebase Hosting or is not owned by the current project. This cannot be a default hosting domain (web.app or firebaseapp.com).",
+      "reason": "not offered: Firebase Hosting link domains"
+    },
+    {
+      "name": "admin.auth Link operations generateSignInWithEmailLink() should return a FDL sign-inlink with mobileLinksConfig set to FIREBASE_DYNAMIC_LINK_DOMAIN",
+      "error": "An internal error has occurred.",
+      "reason": "not offered: Firebase Dynamic Links"
+    },
+    {
+      "name": "admin.auth Link operations generateSignInWithEmailLink() should return a FDL sign-in link with empty mobileLinksConfig",
+      "error": "An internal error has occurred.",
+      "reason": "not offered: Firebase Dynamic Links"
+    },
+    {
+      "name": "admin.auth Project config management operations updateProjectConfig() should resolve with the updated project config",
+      "error": "An internal error has occurred.",
+      "reason": "not offered: Firebase Dynamic Links"
+    },
+    {
+      "name": "admin.auth Project config management operations getProjectConfig() should resolve with expected project config",
+      "error": "An internal error has occurred.",
+      "reason": "not offered: Firebase Dynamic Links"
+    },
+    {
+      "name": "admin.auth createSessionCookie() creates a valid Firebase session cookie",
+      "error": "Firebase ID token has no \"kid\" claim. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token.",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth createSessionCookie() creates a revocable session cookie",
+      "error": "expected promise to be fulfilled but it was rejected with 'Error: Firebase session cookie has no…'",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth createSessionCookie() fails when called with user disabled",
+      "error": "Firebase ID token has no \"kid\" claim. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token.",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth verifySessionCookie() fails with checkRevoked set to true and corresponding user disabled",
+      "error": "Firebase ID token has no \"kid\" claim. See https://firebase.google.com/docs/auth/admin/verify-id-tokens for details on how to retrieve an ID token.",
+      "reason": "harness: the dev stack's ID tokens are unsigned, and nothing serves iamcredentials.googleapis.com"
+    },
+    {
+      "name": "admin.auth importUsers() successfully imports users with HMAC_SHA256 to Firebase Auth.",
+      "error": "expected promise to be fulfilled but it was rejected with 'Error: The hash algorithm HMAC_SHA256…'",
+      "reason": "gap: password imports take SCRYPT and STANDARD_SCRYPT hashes only"
+    },
+    {
+      "name": "admin.auth importUsers() successfully imports users with SHA256 to Firebase Auth.",
+      "error": "expected promise to be fulfilled but it was rejected with 'Error: The hash algorithm SHA256 is n…'",
+      "reason": "gap: password imports take SCRYPT and STANDARD_SCRYPT hashes only"
+    },
+    {
+      "name": "admin.auth importUsers() successfully imports users with MD5 to Firebase Auth.",
+      "error": "expected promise to be fulfilled but it was rejected with 'Error: The hash algorithm MD5 is not …'",
+      "reason": "gap: password imports take SCRYPT and STANDARD_SCRYPT hashes only"
+    },
+    {
+      "name": "admin.auth importUsers() successfully imports users with BCRYPT to Firebase Auth.",
+      "error": "expected promise to be fulfilled but it was rejected with 'Error: The hash algorithm BCRYPT is n…'",
+      "reason": "gap: password imports take SCRYPT and STANDARD_SCRYPT hashes only"
+    },
+    {
+      "name": "admin.auth importUsers() successfully imports users with PBKDF2_SHA256 to Firebase Auth.",
+      "error": "expected promise to be fulfilled but it was rejected with 'Error: The hash algorithm PBKDF2_SHA2…'",
+      "reason": "gap: password imports take SCRYPT and STANDARD_SCRYPT hashes only"
+    },
+    {
+      "name": "admin.auth SAML configuration operations \"before all\" hook for \"createProviderConfig() successfully creates a SAML config\"",
+      "error": "An internal error has occurred.",
+      "reason": "not offered: Firebase Dynamic Links"
+    },
+    {
+      "name": "admin.auth OIDC configuration operations \"before all\" hook for \"createProviderConfig() successfully creates an OIDC config\"",
+      "error": "An internal error has occurred.",
+      "reason": "not offered: Firebase Dynamic Links"
+    },
+    {
+      "name": "(13 tests never ran: a hook before them failed)",
+      "error": "13 not run",
+      "reason": "gap (planned): multi-tenancy (the hook makes a tenant)"
+    }
+  ],
+  "skips": {
+    "skipped by the suite itself": 26
+  }
+}

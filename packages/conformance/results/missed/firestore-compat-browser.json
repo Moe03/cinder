@@ -1,0 +1,31 @@
+{
+  "suite": "firestore-compat-browser",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start`",
+  "total": 736,
+  "passed": 706,
+  "failed": 3,
+  "skipped": 27,
+  "seconds": 124,
+  "failures": [
+    {
+      "name": "test/type.test.ts > (Persistence=false) Firestore can read and write number fields",
+      "error": "AssertionError: expected { a: 1, b: NaN, c: Infinity, d: +0 } to deeply equal { a: 1, b: NaN, c: Infinity, d: -0 }\n    at expectRoundtrip (http://localhost:63315<suite>/firebase-js-sdk/packages/firestore-compat/test/type.test.ts?import&browserv=1798397857363:32:30)\n    at async http://localhost:63315<suite>/firebase-js-sdk/packages/firestore-compat/test/type.test.ts?import&browserv=1798397857363:68:4",
+      "reason": "gap: -0 is stored as 0 (core number storage)"
+    },
+    {
+      "name": "test/validation.test.ts > (Persistence=false) Validation: Field paths must not have empty segments",
+      "error": "Error: STACK_TRACE_ERROR\n    at task (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=2eb30c09:1784:27)\n    at Object.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=2eb30c09:1817:16)",
+      "reason": "harness: a 20 s timeout that hits other tests on each run. Chromium allows six HTTP/1.1 connections to a host, and clients the tests leave open hold them for a minute. Google's emulator times out the same way, and with some file orders the whole run stalls on both"
+    },
+    {
+      "name": "test/validation.test.ts > (Persistence=false) Validation: Field paths must not have invalid segments",
+      "error": "Error: STACK_TRACE_ERROR\n    at task (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=2eb30c09:1784:27)\n    at Object.<anonymous> (http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=2eb30c09:1817:16)",
+      "reason": "harness: a 20 s timeout that hits other tests on each run. Chromium allows six HTTP/1.1 connections to a host, and clients the tests leave open hold them for a minute. Google's emulator times out the same way, and with some file orders the whole run stalls on both"
+    }
+  ],
+  "skips": {
+    "skipped by the suite itself": 27
+  }
+}

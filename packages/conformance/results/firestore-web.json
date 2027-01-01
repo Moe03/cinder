@@ -1,0 +1,121 @@
+{
+  "suite": "firestore-web",
+  "tag": "firebase@13.5.1",
+  "generatedAt": "2026-12-27T18:47:54.827Z",
+  "filter": {
+    "files": null,
+    "grep": null
+  },
+  "total": 3540,
+  "passed": 1922,
+  "failed": 14,
+  "skipped": 1604,
+  "runs": [
+    {
+      "target": "browser",
+      "transport": "webchannel",
+      "tag": "firebase@13.5.1",
+      "total": 2086,
+      "passed": 1175,
+      "failed": 10,
+      "skipped": 901,
+      "failures": [
+        {
+          "title": "(Persistence=indexeddb) Database can keep docs separate with multi-db when online",
+          "file": "test/integration/api/database.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "(Persistence=indexeddb) Database sort documents by DocumentId offline SDK orders query the same way online and offline",
+          "file": "test/integration/api/database.test.ts",
+          "error": "Error: STACK_TRACE_ERROR\n    at task (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1784:27)\n    at Object.<anonymous> (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1817:16)\n    at Object.<anonymous> (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1563:28)\n    at chain (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:599:14)\n    at http://localhost:63315/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/firestore/test/integration/api/database.test.ts?import&browserv=1798397167127:2227:7\n    at http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1889:40\n    at runWithSuite (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:2258:8)"
+        },
+        {
+          "title": "(Persistence=indexeddb) Database Sort unicode strings snapshot listener sorts unicode strings the same as server",
+          "file": "test/integration/api/database.test.ts",
+          "error": "Error: STACK_TRACE_ERROR\n    at task (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1784:27)\n    at Object.<anonymous> (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1817:16)\n    at Object.<anonymous> (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1563:28)\n    at chain (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:599:14)\n    at http://localhost:63315/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/packages/firestore/test/integration/api/database.test.ts?import&browserv=1798397167127:2296:3\n    at http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:1889:40\n    at runWithSuite (http://localhost:63315/@fs/Users/Apple/Documents/GitHub/cinder-conformance/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=8412cbe6:2258:8)"
+        },
+        {
+          "title": "Initialization getAuth() before getFirestore()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization getFirestore() before getAuth()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization lazy-loaded getAuth()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization getDoc() before getAuth()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization with IndexedDB getAuth() before explicitly initializing Firestore",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization with IndexedDB explicitly initialize Firestore before getAuth()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization with IndexedDB getFirestore() followed by getAuth() followed by explicitly initialization",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        }
+      ],
+      "durationMs": 83774
+    },
+    {
+      "target": "node",
+      "transport": "grpc",
+      "tag": "firebase@13.5.1",
+      "total": 1007,
+      "passed": 549,
+      "failed": 4,
+      "skipped": 454,
+      "failures": [
+        {
+          "title": "Initialization getAuth() before getFirestore()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization getFirestore() before getAuth()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization lazy-loaded getAuth()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        },
+        {
+          "title": "Initialization getDoc() before getAuth()",
+          "file": "test/integration/api_internal/auth.test.ts",
+          "error": "FirebaseError: Failed to get document because the client is offline."
+        }
+      ],
+      "durationMs": 24090
+    },
+    {
+      "target": "lite",
+      "transport": "rest",
+      "tag": "firebase@13.5.1",
+      "total": 447,
+      "passed": 198,
+      "failed": 0,
+      "skipped": 249,
+      "failures": [],
+      "durationMs": 2638
+    }
+  ],
+  "serverErrors": []
+}

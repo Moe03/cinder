@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "firebase-admin": [
+        "../../../index.ts"
+      ],
+      "firebase-admin/app": [
+        "../../../app.ts"
+      ],
+      "firebase-admin/firestore": [
+        "../../../firestore.ts"
+      ],
+      "firebase-admin/auth": [
+        "../../../auth.ts"
+      ]
+    }
+  }
+}

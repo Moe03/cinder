@@ -1,0 +1,21 @@
+// Harness shim, added to a Go suite's test package with `go test -overlay` (no file of the suite changes): requests of
+// http.DefaultClient to Google's API hosts go through the local front door (google-front.mjs), whose throwaway
+// certificate is trusted by this process only. On macOS Go ignores SSL_CERT_FILE, so it has to be set in code.
+package PACKAGE
+
+import (
+	"crypto/tls"
+	"crypto/x509"
+	"net/http"
+	"os"
+)
+
+func init() {
+	pem, err := os.ReadFile(os.Getenv("CINDER_FRONT_CA"))
+	if err != nil {
+		return
+	}
+	pool := x509.NewCertPool()
+	pool.AppendCertsFromPEM(pem)
+	http.DefaultTransport.(*http.Transport).TLSClientConfig = &tls.Config{RootCAs: pool}
+}

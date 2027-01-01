@@ -1,0 +1,9 @@
+; macOS sandbox profile for every conformance process of this folder (sandbox-exec -f guard.sb ...): it and all its
+; children (node, chromium, go, python, java) can open connections to this machine only, and cannot look up DNS names.
+; Official suites have reached real Google services before; this makes that impossible whatever a test hard-codes.
+(version 1)
+(allow default)
+(deny network-outbound)
+(allow network-outbound (remote ip "localhost:*"))
+(allow network-outbound (remote unix-socket))
+(deny network-outbound (literal "/private/var/run/mDNSResponder"))

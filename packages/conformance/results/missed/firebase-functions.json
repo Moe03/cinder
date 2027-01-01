@@ -1,0 +1,1404 @@
+{
+  "suite": "firebase-functions",
+  "repo": "firebase/firebase-functions",
+  "tag": "v7.4.1",
+  "mode": "the SDK's specs for the modules Cinder replaces, imports sent to packages/functions by shims/functions-sdk.ts, on Bun",
+  "total": 313,
+  "passed": 35,
+  "failed": 278,
+  "skipped": 0,
+  "seconds": 3,
+  "failures": [
+    {
+      "name": "logger.spec.ts: logger compat should patch console.log with INFO severity",
+      "error": "JSON Parse error: Unexpected EOF",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "logger.spec.ts: logger compat should patch console.log with no arguments",
+      "error": "JSON Parse error: Unexpected EOF",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "logger.spec.ts: logger compat should patch console.debug with DEBUG severity",
+      "error": "JSON Parse error: Unexpected EOF",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "logger.spec.ts: logger compat should patch console.warn with WARNING severity",
+      "error": "JSON Parse error: Unexpected EOF",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "logger.spec.ts: logger compat should patch console.error with ERROR severity without creating synthetic stack trace for string messages",
+      "error": "JSON Parse error: Unexpected EOF",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "logger.spec.ts: logger compat should patch console.error for Error objects preserving the original stack",
+      "error": "JSON Parse error: Unexpected EOF",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "logger.spec.ts: logger compat should format multiple arguments in console.error",
+      "error": "JSON Parse error: Unexpected EOF",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: Params spec extraction converts Expressions in the param default to strings",
+      "error": "params.defineString(\"FOO\", { default: bar.notEquals(22).thenElse(\"asdf\", \"jkl;\") }).toSpec is not a function. (In 'params.defineString(\"FOO\", { default: bar.notEquals(22).thenElse(\"asdf\", \"jkl;\") }).toSpec()', 'params.defineString(\"FOO\", { default: bar.notEquals(22).thenElse(\"asdf\", \"jkl;\") }).toSpec' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: Params spec extraction converts RegExps in string validation parameters to strings",
+      "error": "foo.toSpec is not a function. (In 'foo.toSpec()', 'foo.toSpec' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: Params spec extraction includes label and description for secret params",
+      "error": "params.defineSecret(\"TEST_SECRET\", {\n      label: \"My Secret\",\n      description: \"A very secret value\"",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: expr template tag handles no interpolation",
+      "error": "e.runtimeValue is not a function. (In 'e.runtimeValue()', 'e.runtimeValue' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: Params value extraction \"after each\" hook for \"extracts identity params from the environment\"",
+      "error": "params.clearParams is not a function. (In 'params.clearParams()', 'params.clearParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: defineJsonSecret \"after each\" hook for \"parses valid JSON secrets correctly\"",
+      "error": "params.clearParams is not a function. (In 'params.clearParams()', 'params.clearParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: expr template tag \"after each\" hook for \"handles no interpolation\"",
+      "error": "params.clearParams is not a function. (In 'params.clearParams()', 'params.clearParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: transform \"after each\" hook for \"transforms a string literal\"",
+      "error": "params.clearParams is not a function. (In 'params.clearParams()', 'params.clearParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "params/params.spec.ts: (22 tests never ran: a hook before them failed)",
+      "error": "22 not run",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/cloud-functions.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v1-cloud-functions-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/function-builder.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v1-function-builder-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/options.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v2-options-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder should allow both region and runtime options to be set",
+      "error": "undefined is not an object (evaluating 'fn.__trigger.regions')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder #onCreate should return a trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder #onDelete should return a trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeCreate should create the function without options",
+      "error": "expected undefined to deeply equal { labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeCreate should create the function with options",
+      "error": "expected undefined to deeply equal { labels: {}, …(4) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeSignIn should create the function without options",
+      "error": "expected undefined to deeply equal { labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeSignIn should create the function with options",
+      "error": "expected undefined to deeply equal { labels: {}, …(4) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeEmail should create function without options",
+      "error": "auth.user().beforeEmail is not a function. (In 'auth.user().beforeEmail(() => Promise.resolve())', 'auth.user().beforeEmail' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeEmail should create the function with options",
+      "error": "functions.region(\"us-east1\").runWith({\n          timeoutSeconds: 90,\n          memory: \"256MB\"",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeSms should create function without options",
+      "error": "auth.user().beforeSms is not a function. (In 'auth.user().beforeSms(() => Promise.resolve())', 'auth.user().beforeSms' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder beforeSms should create the function with options",
+      "error": "functions.region(\"us-east1\").runWith({\n          timeoutSeconds: 90,\n          memory: \"256MB\"",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions AuthBuilder #_dataConstructor should handle wire format as of v5.0.0 of firebase-admin",
+      "error": "cloudFunctionDelete is not a function. (In 'cloudFunctionDelete(event.data, event.context)', 'cloudFunctionDelete' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions process.env.GCLOUD_PROJECT not set should throw when trigger is accessed",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions process.env.GCLOUD_PROJECT not set should throw when endpoint is accessed",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/auth.spec.ts: Auth Functions process.env.GCLOUD_PROJECT not set should not throw when #run is called",
+      "error": "expected [Function] to not throw 'Error' but 'TypeError: undefined is not an object…' was thrown",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions should throw when trigger is accessed",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions should throw when endpoint is accessed",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions should not throw when #run is called",
+      "error": "expected undefined to be a function",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder should allow both region and runtime options to be set",
+      "error": "undefined is not an object (evaluating 'fn.__trigger.regions')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onWrite() should return a trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onWrite() should let developers choose a database instance",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onWrite() should return a handler that emits events with a proper DataSnapshot",
+      "error": "database.ref(\"/users/{id}\").onWrite((change) => {\n          expect(change.after.val()).to.deep.equal({ foo: \"bar\" });\n        }) is not a function. (In 'database.ref(\"/users/{id}\").onWrite((change) => {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onCreate() should return a trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onCreate() should let developers choose a database instance",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onCreate() should return a handler that emits events with a proper DataSnapshot",
+      "error": "database.ref(\"/users/{id}\").onCreate((data) => {\n          expect(data.val()).to.deep.equal({ foo: \"bar\" });\n        }) is not a function. (In 'database.ref(\"/users/{id}\").onCreate((data) => {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onUpdate() should return a trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onUpdate() should let developers choose a database instance",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onUpdate() should return a handler that emits events with a proper DataSnapshot",
+      "error": "database.ref(\"/users/{id}\").onUpdate((change) => {\n          expect(change.after.val()).to.deep.equal({ foo: \"bar\" });\n        }) is not a function. (In 'database.ref(\"/users/{id}\").onUpdate((change) => {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onDelete() should return a trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onDelete() should let developers choose a database instance",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions DatabaseBuilder #onDelete() should return a handler that emits events with a proper DataSnapshot",
+      "error": "database.ref(\"/users/{id}\").onDelete((data) => {\n          expect(data.val()).to.deep.equal({ foo: \"bar\" });\n        }) is not a function. (In 'database.ref(\"/users/{id}\").onDelete((data) => {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions extractInstanceAndPath should return correct us-central prod instance and path strings if domain is missing",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/foo/refs/bar\", void 0)', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions extractInstanceAndPath should return the correct staging instance and path strings if domain is present",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/foo/refs/bar\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions extractInstanceAndPath should return the correct instance and path strings if root path is /refs",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/foo/refs/refs\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions extractInstanceAndPath should return the correct instance and path strings if a child path contain /refs",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/foo/refs/root/refs\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions extractInstanceAndPath should return the correct multi-region instance and path strings if domain is present",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/foo/refs/bar\", \"euw1.firebasedatabase.app\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: Database Functions extractInstanceAndPath should use the emulator host when present",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/foo/refs/bar\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #ref: firebase.database.Reference should return a ref for correct instance, not the default instance",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should return child values based on the child path",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should return null for children past a leaf",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should return a leaf value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should coerce object into array if all keys are integers",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should deal with zero-values appropriately",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should return correct values when data has \"length\" property",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should deal with null-values appropriately",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should deal with empty object values appropriately",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #val(): any should deal with empty array values appropriately",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #child(): DataSnapshot should work with multiple calls",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #exists(): boolean should be true for an object value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #exists(): boolean should be true for a leaf value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #exists(): boolean should be false for a non-existent value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #exists(): boolean should be false for a value pathed beyond a leaf",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #exists(): boolean should be false for an empty object value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #exists(): boolean should be false for an empty array value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #exists(): boolean should be true for a falsy value (other than null)",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #forEach(action: (a: DataSnapshot) => boolean): boolean should iterate through child snapshots",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #forEach(action: (a: DataSnapshot) => boolean): boolean should have correct key values for child snapshots",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #forEach(action: (a: DataSnapshot) => boolean): boolean should not execute for leaf or null nodes",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #forEach(action: (a: DataSnapshot) => boolean): boolean should cancel further enumeration if callback returns true",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #forEach(action: (a: DataSnapshot) => boolean): boolean should not cancel further enumeration if callback returns a truthy value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #forEach(action: (a: DataSnapshot) => boolean): boolean should not cancel further enumeration if callback does not return",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #numChildren() should be key count for objects",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #numChildren() should be 0 for non-objects",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #hasChildren() should true for objects",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #hasChildren() should be false for non-objects",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #hasChild(childPath): boolean should return true for a child or deep child",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #hasChild(childPath): boolean should return false if a child is missing",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #key: string should return the key name",
+      "error": "undefined is not an object (evaluating 'subject.key')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #key: string should return null for the root",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/foo/refs/\", void 0)', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #key: string should work for child paths",
+      "error": "undefined is not an object (evaluating 'subject.child')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #toJSON(): Object should return the current value",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/database.spec.ts: DataSnapshot #toJSON(): Object should be stringifyable",
+      "error": "database.extractInstanceAndPath is not a function. (In 'database.extractInstanceAndPath(\"projects/_/instances/other-subdomain/refs/foo\", \"firebaseio-staging.com\")', 'database.extractInstanceAndPath' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions document builders and event types should allow terse constructors",
+      "error": "expected undefined to deeply equal { …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions document builders and event types should normalize the document path",
+      "error": "expected undefined to deeply equal { …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions document builders and event types should allow custom namespaces",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions document builders and event types should allow custom namespaces",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions document builders and event types should allow custom databases",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions document builders and event types should allow both custom database and namespace",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions document builders and event types should allow both region and runtime options to be set",
+      "error": "undefined is not an object (evaluating 'fn.__trigger.regions')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions process.env.GCLOUD_PROJECT not set should throw when trigger is accessed",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions process.env.GCLOUD_PROJECT not set should throw when endpoint is accessed",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions process.env.GCLOUD_PROJECT not set should not throw when #run is called",
+      "error": "expected [Function] to not throw 'Error' but 'TypeError: undefined is not an object…' was thrown",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions dataConstructor constructs appropriate fields and getters for event.data on \"document.write\" events",
+      "error": "testFunction is not a function. (In 'testFunction(event.data, event.context)', 'testFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions dataConstructor constructs appropriate fields and getters for event.data on \"document.create\" events",
+      "error": "testFunction is not a function. (In 'testFunction(event.data, event.context)', 'testFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions dataConstructor constructs appropriate fields and getters for event.data on \"document.update\" events",
+      "error": "testFunction is not a function. (In 'testFunction(event.data, event.context)', 'testFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions dataConstructor constructs appropriate fields and getters for event.data on \"document.delete\" events",
+      "error": "testFunction is not a function. (In 'testFunction(event.data, event.context)', 'testFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse int values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: constructValue({ key: { integerValue: \"123\" } })\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse double values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: constructValue({ key: { doubleValue: 12.34 } })\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse null values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: constructValue({ key: { nullValue: null } })\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse boolean values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: constructValue({ key: { booleanValue: !0 } })\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse string values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: constructValue({ key: { stringValue: \"foo\" } })\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse array values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: raw\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse object values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: raw\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse GeoPoint values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: raw\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse reference values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: raw\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse timestamp values with precision to the millisecond",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: raw\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse timestamp values with precision to the second",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: raw\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor #data() should parse binary values",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: raw\n        }))', 'firestore.snapshotConstructor' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor Handle empty and non-existent documents constructs non-existent DocumentSnapshot when whole document deleted",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: {}\n        }, {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor Handle empty and non-existent documents constructs existent DocumentSnapshot with empty data when all fields of document deleted",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: {\n            createTime: \"2017-06-02T18:48:58.920638Z\",",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: Firestore Functions SnapshotConstructor Other DocumentSnapshot methods \"before all\" hook for \"should support #exists\"",
+      "error": "firestore.snapshotConstructor is not a function. (In 'firestore.snapshotConstructor(makeEvent({\n          value: {\n            fields: { key: { integerValue: \"1\" } },",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/firestore.spec.ts: (6 tests never ran: a hook before them failed)",
+      "error": "6 not run",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/https.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v1-providers-https-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/httpsAsync.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v1-providers-httpsAsync-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/pubsub.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v1-providers-pubsub-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder should allow both region and runtime options to be set",
+      "error": "undefined is not an object (evaluating 'fn.__trigger.regions')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onArchive should return a TriggerDefinition with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onArchive should use the default bucket when none is provided",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onArchive should allow fully qualified bucket names",
+      "error": "undefined is not a constructor (evaluating 'new storage.ObjectBuilder(() => \"projects/_/buckets/bucky\", {})')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onArchive should throw with improperly formatted buckets",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onArchive should not mess with media links using non-literal slashes",
+      "error": "cloudFunction is not a function. (In 'cloudFunction(goodMediaLinkEvent.data, goodMediaLinkEvent.context)', 'cloudFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onDelete should return a TriggerDefinition with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onDelete should use the default bucket when none is provided",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onDelete should allow fully qualified bucket names",
+      "error": "undefined is not a constructor (evaluating 'new storage.ObjectBuilder(() => \"projects/_/buckets/bucky\", {})')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onDelete should throw with improperly formatted buckets",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onDelete should not mess with media links using non-literal slashes",
+      "error": "cloudFunction is not a function. (In 'cloudFunction(goodMediaLinkEvent.data, goodMediaLinkEvent.context)', 'cloudFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onFinalize should return a TriggerDefinition with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onFinalize should use the default bucket when none is provided",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onFinalize should allow fully qualified bucket names",
+      "error": "undefined is not a constructor (evaluating 'new storage.ObjectBuilder(() => \"projects/_/buckets/bucky\", {})')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onFinalize should throw with improperly formatted buckets",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onFinalize should not mess with media links using non-literal slashes",
+      "error": "cloudFunction is not a function. (In 'cloudFunction(goodMediaLinkEvent.data, goodMediaLinkEvent.context)', 'cloudFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onMetadataUpdate should return a TriggerDefinition with appropriate values",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onMetadataUpdate should use the default bucket when none is provided",
+      "error": "expected undefined to deeply equal { eventTrigger: { …(3) } }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onMetadataUpdate should allow fully qualified bucket names",
+      "error": "undefined is not a constructor (evaluating 'new storage.ObjectBuilder(() => \"projects/_/buckets/bucky\", {})')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onMetadataUpdate should throw with improperly formatted buckets",
+      "error": "expected [Function] to throw Error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions ObjectBuilder #onMetadataUpdate should not mess with media links using non-literal slashes",
+      "error": "cloudFunction is not a function. (In 'cloudFunction(goodMediaLinkEvent.data, goodMediaLinkEvent.context)', 'cloudFunction' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: Storage Functions process.env.FIREBASE_CONFIG not set \"before each\" hook for \"should not throw if __trigger is not accessed\"",
+      "error": "Attempted to assign to readonly property.",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/storage.spec.ts: (4 tests never ran: a hook before them failed)",
+      "error": "4 not run",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v1/providers/tasks.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v1-providers-tasks-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/database.spec.ts: database makeParams should make params with basic path",
+      "error": "undefined is not a function (near '...database.makeParams(event, new PathPattern(\"{a}/something/else/*/end/{b}\"), new PathPattern(\"*\"))...')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/database.spec.ts: database \"after each\" hook for \"should make params with basic path\"",
+      "error": "params.clearParams is not a function. (In 'params.clearParams()', 'params.clearParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/database.spec.ts: (35 tests never ran: a hook before them failed)",
+      "error": "35 not run",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore should include auth fields if provided in raw event",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentWritten should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentWritten should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentWritten should create a func with param opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentWritten calls init function",
+      "error": "firestore.onDocumentWritten(\"path\", () => null) is not a function. (In 'firestore.onDocumentWritten(\"path\", () => null)(event)', 'firestore.onDocumentWritten(\"path\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentCreated should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentCreated should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentCreated should create a func with param opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentCreated calls init function",
+      "error": "firestore.onDocumentCreated(\"type\", () => null) is not a function. (In 'firestore.onDocumentCreated(\"type\", () => null)(event)', 'firestore.onDocumentCreated(\"type\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentUpdated should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentUpdated should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentUpdated should create a func with param opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentUpdated calls init function",
+      "error": "firestore.onDocumentUpdated(\"path\", () => null) is not a function. (In 'firestore.onDocumentUpdated(\"path\", () => null)(event)', 'firestore.onDocumentUpdated(\"path\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentDeleted should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentDeleted should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentDeleted should create a func with param opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentDeleted calls init function",
+      "error": "firestore.onDocumentDeleted(\"path\", () => null) is not a function. (In 'firestore.onDocumentDeleted(\"path\", () => null)(event)', 'firestore.onDocumentDeleted(\"path\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentWrittenWithAuthContext should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentWrittenWithAuthContext should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentWrittenWithAuthContext calls init function",
+      "error": "firestore.onDocumentWrittenWithAuthContext(\"path\", () => null) is not a function. (In 'firestore.onDocumentWrittenWithAuthContext(\"path\", () => null)(event)', 'firestore.onDocumentWrittenWithAuthContext(\"path\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentCreatedWithAuthContext should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentCreatedWithAuthContext should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentCreatedWithAuthContext calls init function",
+      "error": "firestore.onDocumentCreatedWithAuthContext(\"path\", () => null) is not a function. (In 'firestore.onDocumentCreatedWithAuthContext(\"path\", () => null)(event)', 'firestore.onDocumentCreatedWithAuthContext(\"path\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentUpdatedWithAuthContext should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentUpdatedWithAuthContext should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentUpdatedWithAuthContext calls init function",
+      "error": "firestore.onDocumentUpdatedWithAuthContext(\"path\", () => null) is not a function. (In 'firestore.onDocumentUpdatedWithAuthContext(\"path\", () => null)(event)', 'firestore.onDocumentUpdatedWithAuthContext(\"path\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentDeletedWithAuthContext should create a func",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(11) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentDeletedWithAuthContext should create a func with opts",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onDocumentDeletedWithAuthContext calls init function",
+      "error": "firestore.onDocumentDeletedWithAuthContext(\"path\", () => null) is not a function. (In 'firestore.onDocumentDeletedWithAuthContext(\"path\", () => null)(event)', 'firestore.onDocumentDeletedWithAuthContext(\"path\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore getOpts should handle document string",
+      "error": "firestore.getOpts is not a function. (In 'firestore.getOpts(\"foo/{bar}\")', 'firestore.getOpts' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore getOpts should parse and opts",
+      "error": "firestore.getOpts is not a function. (In 'firestore.getOpts(documentOpts)', 'firestore.getOpts' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should throw an error on invalid content type",
+      "error": "expected [Function] to throw error including 'Error: Cannot parse event payload.' but got 'firestore.createSnapshot is not a fun…'",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot of a protobuf encoded event if datacontexttype is missing",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot of a protobuf encoded created event",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot of a protobuf encoded updated event",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot of a protobuf encoded written event",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot of a json encoded created event",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot of a json encoded updated event",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot of a json encoded written event",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createSnapshot should create snapshot with correct path even if value is missing and source is database URL",
+      "error": "firestore.createSnapshot is not a function. (In 'firestore.createSnapshot(rawEvent)', 'firestore.createSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should throw an error on invalid content type",
+      "error": "expected [Function] to throw error including 'Error: Cannot parse event payload.' but got 'firestore.createBeforeSnapshot is not…'",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should create before snapshot of a protobuf encoded deleted event",
+      "error": "firestore.createBeforeSnapshot is not a function. (In 'firestore.createBeforeSnapshot(rawEvent)', 'firestore.createBeforeSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should create before snapshot of a protobuf encoded updated event",
+      "error": "firestore.createBeforeSnapshot is not a function. (In 'firestore.createBeforeSnapshot(rawEvent)', 'firestore.createBeforeSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should create before snapshot of a protobuf encoded written event",
+      "error": "firestore.createBeforeSnapshot is not a function. (In 'firestore.createBeforeSnapshot(rawEvent)', 'firestore.createBeforeSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should create before snapshot of a json encoded deleted event",
+      "error": "firestore.createBeforeSnapshot is not a function. (In 'firestore.createBeforeSnapshot(rawEvent)', 'firestore.createBeforeSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should create before snapshot of a json encoded updated event",
+      "error": "firestore.createBeforeSnapshot is not a function. (In 'firestore.createBeforeSnapshot(rawEvent)', 'firestore.createBeforeSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should create before snapshot of a json encoded written event",
+      "error": "firestore.createBeforeSnapshot is not a function. (In 'firestore.createBeforeSnapshot(rawEvent)', 'firestore.createBeforeSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore createBeforeSnapshot should create before snapshot with correct path even if oldValue is missing and source is database URL",
+      "error": "firestore.createBeforeSnapshot is not a function. (In 'firestore.createBeforeSnapshot(rawEvent)', 'firestore.createBeforeSnapshot' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeParams should not extract matches with out a path pattern",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/<auto-id>\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeParams should extract matches with a path pattern",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeFirestoreEvent should make event from an event without data",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeFirestoreEvent should make event from a created event",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeFirestoreEvent should make event from a deleted event",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeFirestoreEvent should make event from a created event with auth context",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeFirestoreEvent should include auth fields if provided in raw event",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeChangedFirestoreEvent should make event from an event without data",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeChangedFirestoreEvent should make event from an updated event",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeChangedFirestoreEvent should make event from a written event",
+      "error": "firestore.makeParams is not a function. (In 'firestore.makeParams(\"foo/<auto-id>\", new PathPattern(\"foo/{bar}\"))', 'firestore.makeParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeEndpoint should make an endpoint with a document path pattern",
+      "error": "firestore.makeEndpoint is not a function. (In 'firestore.makeEndpoint(firestore.createdEventType, { region: \"us-central1\" }, \"foo/{bar}\", \"my-db\", \"my-ns\")', 'firestore.makeEndpoint' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore makeEndpoint should make an endpoint with a document filter",
+      "error": "firestore.makeEndpoint is not a function. (In 'firestore.makeEndpoint(firestore.createdEventType, { region: \"us-central1\" }, \"foo/<auto-id>\", \"my-db\", \"my-ns\")', 'firestore.makeEndpoint' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onOperation should create a func on a created operation",
+      "error": "firestore.onOperation is not a function. (In 'firestore.onOperation(firestore.createdEventType, \"foo/{bar}\", () => 2)', 'firestore.onOperation' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onOperation should create a func on a created operation with opts",
+      "error": "firestore.onOperation is not a function. (In 'firestore.onOperation(firestore.createdEventType, {\n        region: \"us-central1\",\n        document: \"foo/{bar}\",",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onOperation should create a func on a deleted operation",
+      "error": "firestore.onOperation is not a function. (In 'firestore.onOperation(firestore.deletedEventType, \"foo/{bar}\", () => 2)', 'firestore.onOperation' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onOperation should create a func on a deleted operation with opts",
+      "error": "firestore.onOperation is not a function. (In 'firestore.onOperation(firestore.deletedEventType, {\n        region: \"us-central1\",\n        document: \"foo/{bar}\",",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onOperation should provide v1 compat properties",
+      "error": "firestore.onOperation is not a function. (In 'firestore.onOperation(firestore.deletedEventType, \"foo/{bar}\", (event) => {\n        expect(event.snapshot.data()).to.deep.eq({ hello: \"delete world\" });\n        expect(event.context).to.deep.eq({",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onChangedOperation should create a func on a updated operation",
+      "error": "firestore.onChangedOperation is not a function. (In 'firestore.onChangedOperation(firestore.updatedEventType, \"foo/{bar}\", () => 2)', 'firestore.onChangedOperation' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onChangedOperation should create a func on a updated operation with opts",
+      "error": "firestore.onChangedOperation is not a function. (In 'firestore.onChangedOperation(firestore.updatedEventType, {\n        region: \"us-central1\",\n        document: \"foo/{bar}\",",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onChangedOperation should create a func on a written operation",
+      "error": "firestore.onChangedOperation is not a function. (In 'firestore.onChangedOperation(firestore.writtenEventType, \"foo/{bar}\", () => 2)', 'firestore.onChangedOperation' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onChangedOperation should create a func on a written operation with opts",
+      "error": "firestore.onChangedOperation is not a function. (In 'firestore.onChangedOperation(firestore.writtenEventType, {\n        region: \"us-central1\",\n        document: \"foo/{bar}\",",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore onChangedOperation should provide v1 compat properties",
+      "error": "firestore.onChangedOperation is not a function. (In 'firestore.onChangedOperation(firestore.updatedEventType, \"foo/{bar}\", (event) => {\n        expect(event.change.after.data()).to.deep.eq({ hello: \"new world\" });\n        expect(event.change.before.data()).to.deep.eq({ hello: \"old world\" });",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/firestore.spec.ts: firestore \"after all\" hook for \"should include auth fields if provided in raw event\"",
+      "error": "params.clearParams is not a function. (In 'params.clearParams()', 'params.clearParams' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/https.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v2-providers-https-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/httpsAsync.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v2-providers-httpsAsync-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/identity.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v2-providers-identity-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should return a minimal trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should create a complex trigger/endpoint with appropriate values",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(13) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should merge options and globalOptions",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(5) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should convert retry option if appropriate",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', …(5) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should have a .run method",
+      "error": "pubsub.onMessagePublished(\"topic\", (event) => event).run is not a function. (In 'pubsub.onMessagePublished(\"topic\", (event) => event).run(\"input\")', 'pubsub.onMessagePublished(\"topic\", (event) => event).run' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished rejects timeoutSeconds above the 540s event-handler limit",
+      "error": "expected [Function] to throw an error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished rejects a global timeoutSeconds above the 540s event-handler limit",
+      "error": "expected [Function] to throw an error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should parse pubsub messages",
+      "error": "undefined is not a constructor (evaluating 'new pubsub.Message(messageJSON)')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should accept StringParam for topic",
+      "error": "expected undefined to deeply equal { …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should accept StringParam as direct topic argument",
+      "error": "expected undefined to deeply equal { …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished should preserve __trigger.resource for string topic",
+      "error": "expected undefined to deeply equal { …(12) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: onMessagePublished preserves backward compatibility for user tests passing POJOs without v1 getters",
+      "error": "undefined is not a constructor (evaluating 'new pubsub.Message({\n          data: Buffer.from(JSON.stringify({ test: \"data\" })).toString(\"base64\")\n        })')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: event.data.message wrapping (POJO -> Message instance) should convert a raw POJO message into a Message instance on event.data.message",
+      "error": "pubsub.onMessagePublished(\"topic\", (event) => {\n      capturedMessage = event.data.message;\n    }) is not a function. (In 'pubsub.onMessagePublished(\"topic\", (event) => {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: event.data.message wrapping (POJO -> Message instance) should provide a working .json getter on event.data.message when input is a raw POJO",
+      "error": "pubsub.onMessagePublished(\"topic\", (event) => {\n      json = event.data.message.json;\n    }) is not a function. (In 'pubsub.onMessagePublished(\"topic\", (event) => {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: event.data.message wrapping (POJO -> Message instance) should preserve all Message fields when wrapping a raw POJO",
+      "error": "pubsub.onMessagePublished(\"topic\", (event) => {\n      msg = event.data.message;\n    }) is not a function. (In 'pubsub.onMessagePublished(\"topic\", (event) => {",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: event.data.message wrapping (POJO -> Message instance) should not re-wrap if event.data.message is already a Message instance",
+      "error": "undefined is not a constructor (evaluating 'new pubsub.Message(rawMessagePOJO)')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: event.data.message wrapping (POJO -> Message instance) should throw on a malformed event without a message property",
+      "error": "expected 'func is not a function. (In \\'func(ba…' to match /missing 'message' property/i",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: event.data.message wrapping (POJO -> Message instance) should make event.data.message.json and event.message.json return the same value",
+      "error": "pubsub.onMessagePublished(\"topic\", (event) => {\n      v2Json = event.data.message.json;\n      v1Json = event.message.json;",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: v1-compatible getters \"before each\" hook for \"should provide v1-compatible getters on the event object\"",
+      "error": "undefined is not a constructor (evaluating 'new pubsub.Message(messageData)')",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/pubsub.spec.ts: (3 tests never ran: a hook before them failed)",
+      "error": "3 not run",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/scheduler.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v2-providers-scheduler-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage getOptsAndBucket should return the default bucket with empty opts",
+      "error": "storage.getOptsAndBucket is not a function. (In 'storage.getOptsAndBucket({})', 'storage.getOptsAndBucket' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage getOptsAndBucket should return the default bucket with opts param",
+      "error": "storage.getOptsAndBucket is not a function. (In 'storage.getOptsAndBucket({ region: \"us-west1\" })', 'storage.getOptsAndBucket' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage getOptsAndBucket should return the given bucket",
+      "error": "storage.getOptsAndBucket is not a function. (In 'storage.getOptsAndBucket(\"my-bucket\")', 'storage.getOptsAndBucket' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage getOptsAndBucket should return the given bucket and opts",
+      "error": "storage.getOptsAndBucket is not a function. (In 'storage.getOptsAndBucket({\n        bucket: \"my-bucket\",\n        region: \"us-west1\"",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onOperation should create a minimal trigger/endpoint with bucket",
+      "error": "storage.onOperation is not a function. (In 'storage.onOperation(\"event-type\", \"some-bucket\", () => 42)', 'storage.onOperation' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onOperation should create a minimal trigger/endpoint with opts",
+      "error": "storage.onOperation is not a function. (In 'storage.onOperation(\"event-type\", { region: \"us-west1\" }, () => 42)', 'storage.onOperation' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onOperation should create a minimal trigger with bucket with opts and bucket",
+      "error": "storage.onOperation is not a function. (In 'storage.onOperation(\"event-type\", { bucket: \"some-bucket\" }, () => 42)', 'storage.onOperation' is undefined)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onOperation should create a complex trigger/endpoint with appropriate values",
+      "error": "storage.onOperation is not a function. (In 'storage.onOperation(\"event-type\", {\n        ...FULL_OPTIONS,\n        bucket: \"some-bucket\"",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onOperation should merge options and globalOptions",
+      "error": "storage.onOperation is not a function. (In 'storage.onOperation(\"event-type\", {\n        bucket: \"some-bucket\",\n        region: \"us-west1\",",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectArchived should accept only handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectArchived should accept bucket and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectArchived should accept opts and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectArchived should accept opts and handler, default bucket",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectArchived calls init function",
+      "error": "storage.onObjectArchived(\"bucket\", () => null) is not a function. (In 'storage.onObjectArchived(\"bucket\", () => null)(event)', 'storage.onObjectArchived(\"bucket\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectArchived v1-compatible getters should provide v1-compatible getters on the event object",
+      "error": "func is not a function. (In 'func(raw)', 'func' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectFinalized should accept only handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectFinalized should accept bucket and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectFinalized should accept opts and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectFinalized should accept opts and handler, default bucket",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectFinalized calls init function",
+      "error": "storage.onObjectFinalized(\"bucket\", () => null) is not a function. (In 'storage.onObjectFinalized(\"bucket\", () => null)(event)', 'storage.onObjectFinalized(\"bucket\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectFinalized rejects timeoutSeconds above the 540s event-handler limit on __endpoint access",
+      "error": "expected [Function] to throw an error",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectDeleted should accept only handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectDeleted should accept bucket and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectDeleted should accept opts and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectDeleted should accept opts and handler, default bucket",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectDeleted calls init function",
+      "error": "storage.onObjectDeleted(\"bucket\", () => null) is not a function. (In 'storage.onObjectDeleted(\"bucket\", () => null)(event)', 'storage.onObjectDeleted(\"bucket\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectMetadataUpdated should accept only handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectMetadataUpdated should accept bucket and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(1) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectMetadataUpdated should accept opts and handler",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectMetadataUpdated should accept opts and handler, default bucket",
+      "error": "expected undefined to deeply equal { platform: 'gcfv2', labels: {}, …(2) }",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/storage.spec.ts: v2/storage onObjectMetadataUpdated calls init function",
+      "error": "storage.onObjectMetadataUpdated(\"bucket\", () => null) is not a function. (In 'storage.onObjectMetadataUpdated(\"bucket\", () => null)(event)', 'storage.onObjectMetadataUpdated(\"bucket\", () => null)' is an instance of Object)",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    },
+    {
+      "name": "v2/providers/tasks.spec.ts: (run)",
+      "error": "no report (exit 1), see firebase-functions-v2-providers-tasks-spec-ts.log",
+      "reason": "not offered: the SDK's own internals and Google's deploy manifest (__endpoint, __trigger, helper functions); packages/functions has the same public API with its own manifest, and its behaviour is tested in packages/conformance/functions"
+    }
+  ],
+  "skips": {}
+}

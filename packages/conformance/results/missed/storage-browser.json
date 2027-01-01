@@ -1,0 +1,19 @@
+{
+  "suite": "storage-browser",
+  "repo": "firebase/firebase-js-sdk",
+  "tag": "firebase@13.5.1",
+  "mode": "the suite's own emulator mode, on `cinder emulators:start` (__FIREBASE_DEFAULTS__ set in the page, shims/vitest.wrap.mjs)",
+  "total": 22,
+  "passed": 21,
+  "failed": 1,
+  "skipped": 0,
+  "seconds": 6,
+  "failures": [
+    {
+      "name": "test/integration/integration.test.ts > FirebaseStorage Exp can get download URL",
+      "error": "AssertionError: expected 'http://127.0.0.1:28098/v0/b/demo-cind…' to match /https:\\/\\/firebasestorage\\.googleapi…/\\\n    at http://localhost:63315<suite>/firebase-js-sdk/packages/storage/test/integration/integration.test.ts?import&browserv=1798393949936:126:15\n    at async http://localhost:63315/@fs<suite>/firebase-js-sdk/node_modules/@vitest/runner/dist/chunk-artifact.js?v=ddd32ab3:1903:20",
+      "reason": "harness: the test wants Google's host in the URL; the emulator's is right in emulator mode"
+    }
+  ],
+  "skips": {}
+}

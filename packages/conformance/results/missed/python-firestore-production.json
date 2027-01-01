@@ -1,0 +1,846 @@
+{
+  "suite": "python-firestore-production",
+  "repo": "googleapis/python-firestore",
+  "tag": "v2.23.0",
+  "mode": "the suite's own production mode; google-front.mjs answers for firestore.googleapis.com and forwards to a Cinder wire server",
+  "total": 594,
+  "passed": 424,
+  "failed": 166,
+  "skipped": 4,
+  "seconds": 45,
+  "failures": [
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "error": "AssertionError: assert 'billing_details' in {'documents_scanned': '25', 'execution_time_ms': 0.026, 'planning_time_ms': 0.047, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.007, 'Actual Total Time': 0.019, ...}}\n +  where {'documents_scanned': '25', 'execution_time_ms': 0.026, 'planning_time_ms': 0.047, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.007, 'Actual Total Time': 0.019, ...}} = ExecutionStats(results_returne",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "error": "AssertionError: assert 'billing_details' in {'documents_scanned': '25', 'execution_time_ms': 0.04, 'planning_time_ms': 0.063, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.01, 'Actual Total Time': 0.031, ...}}\n +  where {'documents_scanned': '25', 'execution_time_ms': 0.04, 'planning_time_ms': 0.063, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.01, 'Actual Total Time': 0.031, ...}} = ExecutionStats(results_returned=25",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_collections_w_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.COSINE-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_euclid[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_cosine[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.COSINE-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[None-DistanceMeasure.EUCLIDEAN]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[None-DistanceMeasure.COSINE]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_euclid[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_cosine[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_document_collections_w_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_list_collections_with_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_explain_mode[enterprise-db-native-execute]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_explain_mode[enterprise-db-native-stream]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_analyze_mode[enterprise-db-native-execute]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_analyze_mode[enterprise-db-native-stream]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_using_additional_options[enterprise-db-native-execute]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_explain_options_using_additional_options[enterprise-db-native-stream]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_pipeline_w_read_time[enterprise-db-native]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_get_all[None]",
+      "error": "assert False\n +  where False = <google.cloud.firestore_v1.base_document.DocumentSnapshot object at 0x1087df0d0>.exists",
+      "reason": "difference: the test expects missing documents last; the API promises no order, and the suite skips it on the emulator (b/137865992)"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[count-5-None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[sum-100-None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[avg-4.0-None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_query_in_transaction_with_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collections_w_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_document_collections_w_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.COSINE-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_euclid[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_cosine[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.COSINE-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.EUCLIDEAN-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.COSINE-None]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_euclid[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_cosine[None]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_list_collections_with_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_explain_mode[enterprise-db-native-execute]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_explain_mode[enterprise-db-native-stream]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_analyze_mode[enterprise-db-native-execute]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_analyze_mode[enterprise-db-native-stream]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_using_additional_options[enterprise-db-native-execute]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_explain_options_using_additional_options[enterprise-db-native-stream]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "not offered: Enterprise edition pipelines"
+    },
+    {
+      "name": "tests.system.test_system_async::test_pipeline_w_read_time[enterprise-db-native]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 Pipeline queries are only allowed on ENTERPRISE mode databases. Cinder serves the Standard edition's queries.",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[None-stream]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[None-get]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[None-stream]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[None-get]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_get_all[None]",
+      "error": "assert False\n +  where False = <google.cloud.firestore_v1.base_document.DocumentSnapshot object at 0x108c700d0>.exists",
+      "reason": "difference: the test expects missing documents last; the API promises no order, and the suite skips it on the emulator (b/137865992)"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_true[None]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_false[None]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_true[None]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_false[None]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[count-5-None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[sum-100-None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[avg-4.0-None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_true[None]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_false[None]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_true[None]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_false[None]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_with_read_time[None]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "error": "AssertionError: assert 'billing_details' in {'documents_scanned': '25', 'execution_time_ms': 0.018, 'planning_time_ms': 0.026, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.004, 'Actual Total Time': 0.014, ...}}\n +  where {'documents_scanned': '25', 'execution_time_ms': 0.018, 'planning_time_ms': 0.026, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.004, 'Actual Total Time': 0.014, ...}} = ExecutionStats(results_returne",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "error": "AssertionError: assert 'billing_details' in {'documents_scanned': '25', 'execution_time_ms': 0.019, 'planning_time_ms': 0.027, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.004, 'Actual Total Time': 0.014, ...}}\n +  where {'documents_scanned': '25', 'execution_time_ms': 0.019, 'planning_time_ms': 0.027, 'postgres_plan': {'Actual Loops': 1.0, 'Actual Rows': 25.0, 'Actual Startup Time': 0.004, 'Actual Total Time': 0.014, ...}} = ExecutionStats(results_returne",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_collections_w_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection[DistanceMeasure.COSINE-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_euclid[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_with_distance_parameters_cosine[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group[DistanceMeasure.COSINE-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[system-tests-named-db-DistanceMeasure.EUCLIDEAN]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_filter[system-tests-named-db-DistanceMeasure.COSINE]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_euclid[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_search_collection_group_with_distance_parameters_cosine[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_document_collections_w_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_list_collections_with_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_query_stream_w_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_get_all[system-tests-named-db]",
+      "error": "assert False\n +  where False = <google.cloud.firestore_v1.base_document.DocumentSnapshot object at 0x103f1cf50>.exists",
+      "reason": "difference: the test expects missing documents last; the API promises no order, and the suite skips it on the emulator (b/137865992)"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '(__name__ ASC)' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  ?  -------",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "error": "AssertionError: assert '(__name__ ASC)' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  ?  -------",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '(__name__ ASC)' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  ?  -------",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "error": "AssertionError: assert '(__name__ ASC)' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  ?  -------",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[count-5-system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[sum-100-system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_aggregation_queries_with_read_time[avg-4.0-system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system::test_query_in_transaction_with_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collections_w_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_document_collections_w_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection[DistanceMeasure.COSINE-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_filter[DistanceMeasure.COSINE-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_euclid[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_with_distance_parameters_cosine[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group[DistanceMeasure.COSINE-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.EUCLIDEAN-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_filter[DistanceMeasure.COSINE-system-tests-named-db]",
+      "error": "assert 0 == 1\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_euclid[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_search_collection_group_with_distance_parameters_cosine[system-tests-named-db]",
+      "error": "assert 0 == 2\n +  where 0 = len([])",
+      "reason": "harness: the test reads vectors and an index a Google project was given beforehand"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_vector_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(color ASC, ...ng VECTOR<3>)'\n  - (color ASC, __name__ ASC, embedding VECTOR<3>)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_list_collections_with_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_stream_w_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_true[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-stream]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_collection_stream_or_get_w_explain_options_analyze_false[system-tests-named-db-get]",
+      "error": "AssertionError: assert '()' == '(__name__ ASC)'\n  - (__name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_get_all[system-tests-named-db]",
+      "error": "assert False\n +  where False = <google.cloud.firestore_v1.base_document.DocumentSnapshot object at 0x109a9a0d0>.exists",
+      "reason": "difference: the test expects missing documents last; the API promises no order, and the suite skips it on the emulator (b/137865992)"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_true[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_get_w_explain_options_analyze_false[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_true[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_async_avg_query_stream_w_explain_options_analyze_false[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(stats.produ...__name__ ASC)'\n  - (stats.product ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[count-5-system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[sum-100-system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_aggregation_queries_with_read_time[avg-4.0-system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_true[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_transaction_w_query_w_explain_options_analyze_false[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_true[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_w_explain_options_analyze_false[system-tests-named-db]",
+      "error": "AssertionError: assert '()' == '(a ASC, __name__ ASC)'\n  - (a ASC, __name__ ASC)\n  + ()",
+      "reason": "gap: query profiles carry Postgres figures, without Firestore's index names and billing details"
+    },
+    {
+      "name": "tests.system.test_system_async::test_query_in_transaction_with_read_time[system-tests-named-db]",
+      "error": "google.api_core.exceptions.FailedPrecondition: 400 cinder does not keep old document versions: readTime is not supported",
+      "reason": "gap (planned): reads at a past time"
+    }
+  ],
+  "skips": {
+    "backend fix required": 4
+  }
+}

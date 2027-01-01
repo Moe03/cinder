@@ -1,0 +1,147 @@
+# Cinder Helm chart. Every role group below is one Deployment running `cinder --roles <roles>` from the same image.
+
+image:
+  repository: cinder
+  tag: ""            # default: the chart's appVersion
+  pullPolicy: IfNotPresent
+imagePullSecrets: []
+
+# Secret (created by you) with the server's secrets as environment variables, for example:
+#   CINDER_DATABASE_URL, CINDER_LISTEN_URL (direct connection, when CINDER_DATABASE_URL goes through PgBouncer),
+#   BETTER_AUTH_SECRET, CINDER_STORAGE_SECRET, CINDER_CONSOLE_TOKEN, CINDER_SERVER_TOKEN, CINDER_METRICS_TOKEN,
+#   CINDER_STORAGE_S3_ACCESS_KEY_ID, CINDER_STORAGE_S3_SECRET_ACCESS_KEY.
+# The chart never creates secrets: keep them out of values files.
+existingSecret: cinder
+
+# Plain environment for every pod (non-secret settings).
+env:
+  BETTER_AUTH_URL: https://cinder.example.com
+  CINDER_STORAGE_PUBLIC_URL: https://cinder.example.com
+  CINDER_ALLOWED_ORIGINS: https://app.example.com
+  # Storage on S3 (pods share nothing on disk): set the bucket here and the keys in the secret.
+  # CINDER_STORAGE_S3_BUCKET: my-bucket
+  # CINDER_STORAGE_S3_ENDPOINT: https://s3.eu-central-1.amazonaws.com
+  # CINDER_STORAGE_S3_REGION: eu-central-1
+
+# The cinder.config.ts the pods run, mounted at /etc/cinder/cinder.config.ts. Empty: the image's default config
+# (rules from CINDER_RULES_MODULE, see deploy/cinder.config.ts). Extra files (rules, firestore.indexes.json) go in
+# configFiles and are mounted next to it.
+config: ""
+configFiles: {}
+
+port: 7101
+
+# The wire role: Google's own protocols (Firestore gRPC and REST v1, the Identity Toolkit, Firebase Storage REST) on
+# a port of its own, so the unmodified official SDKs connect by endpoint (docs/wire.md). Off by default. When on, the
+# role group named in `group` also runs `wire` (CINDER_WIRE_PORT is set in its pods), its pods expose the port and its
+# Service gets a second port named `wire`. Trusted servers (firebase-admin) need CINDER_WIRE_ADMIN_TOKEN in the secret.
+wire:
+  enabled: false
+  port: 7102
+  group: api
+  # Admin tokens of trusted servers go in the existingSecret as CINDER_WIRE_ADMIN_TOKEN (32+ characters, comma list):
+  # they skip the rules on Firestore and are admin on the Identity Toolkit admin API and the Cloud Storage JSON API.
+  # adminFrom: addresses or CIDRs whose credential-less calls (firebase-admin getAuth() / getStorage() through their
+  # emulator host variables send none, or "Bearer owner") count as admin. Only the pod-level TCP peer counts.
+  adminFrom: []
+  # URL clients reach the wire port at, for storage session URIs and links (default: from the Host header).
+  publicUrl: ""
+  service:
+    port: 7102
+    # gRPC is HTTP/2; h2c lets a mesh or Gateway API controller speak HTTP/2 to the pod (TLS ends at the ingress).
+    appProtocol: kubernetes.io/h2c
+  # An Ingress of its own for gRPC clients (it needs TLS on the ingress for HTTP/2). The annotation below is for
+  # ingress-nginx; other controllers have their own. With GRPC as the backend protocol only gRPC calls pass, so point
+  # REST clients of the wire port (Identity Toolkit, Storage REST) at the main host or at a second Ingress.
+  ingress:
+    enabled: false
+    className: ""
+    annotations:
+      nginx.ingress.kubernetes.io/backend-protocol: GRPC
+    host: firestore.example.com
+    tls: []
+
+roleGroups:
+  # Browser-facing roles: WebSocket gateway, REST, auth, storage, console.
+  api:
+    enabled: true
+    roles: gateway,auth,storage,console
+    replicas: 2
+    resources:
+      requests: { cpu: 250m, memory: 256Mi }
+      limits: { memory: 1Gi }
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 10
+      targetCPUUtilizationPercentage: 70
+    pdb:
+      enabled: true
+      minAvailable: 1
+    # WebSocket clients reconnect and resume; give open sockets time to move on a rollout.
+    terminationGracePeriodSeconds: 45
+  # Background roles: triggers and functions (needs CINDER_FUNCTIONS) and the TTL sweeper (needs TTL policies).
+  worker:
+    enabled: false
+    roles: functions,ttl
+    replicas: 1
+    resources:
+      requests: { cpu: 100m, memory: 256Mi }
+      limits: { memory: 1Gi }
+    autoscaling:
+      enabled: false
+      minReplicas: 1
+      maxReplicas: 4
+      targetCPUUtilizationPercentage: 70
+    pdb:
+      enabled: false
+      minAvailable: 1
+    terminationGracePeriodSeconds: 30
+
+# Schema migration Job (pre-install and pre-upgrade hook): `cinder db migrate --roles <roles>`.
+migrate:
+  enabled: true
+  roles: all
+  backoffLimit: 2
+  activeDeadlineSeconds: 900
+  resources: {}
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  host: cinder.example.com
+  tls: []
+  # Every path goes to the api group (the worker group serves no browser traffic unless it runs functions).
+  # Set functionsGroup to "worker" to send /functions to the worker group's HTTPS and callable functions.
+  functionsGroup: ""
+
+metrics:
+  serviceMonitor:
+    enabled: false
+    interval: 30s
+    # Bearer token for /metrics when CINDER_METRICS_TOKEN is set: a key of existingSecret.
+    tokenSecretKey: ""
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 1000
+  runAsGroup: 1000
+  fsGroup: 1000
+securityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: false
+  capabilities:
+    drop: [ALL]
+
+podAnnotations: {}
+nodeSelector: {}
+tolerations: []
+affinity: {}
+
+tests:
+  image: curlimages/curl:8.11.1

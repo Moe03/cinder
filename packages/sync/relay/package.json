@@ -1,0 +1,10 @@
+{
+  "name": "@cinderdb/sync-relay",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Cloud Run relay: Eventarc Firestore events to one Pub/Sub topic, for @cinderdb/sync",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node index.mjs" }
+}
