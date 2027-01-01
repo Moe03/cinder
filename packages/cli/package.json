@@ -70,7 +70,7 @@
     "@cinderdb/triggers": "workspace:*",
     "@cinderdb/wire": "workspace:*",
     "@google-cloud/storage": "^7.0.0",
-    "firebase-admin": "^13.6.0",
+    "firebase-admin": "^14.7.0",
     "pg": "^8.13.0"
   },
   "peerDependencies": {
