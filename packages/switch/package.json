@@ -87,7 +87,7 @@
     "@types/pg": "^8.11.0",
     "firebase-admin": "^13.6.0",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.0"
+    "typescript": "^7.1.2"
   },
   "repository": {
     "type": "git",
