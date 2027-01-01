@@ -112,7 +112,7 @@
     "@cinderdb/core": "workspace:*",
     "pg": "^8.13.0",
     "@types/pg": "^8.11.0",
-    "firebase": "^10.14.0"
+    "firebase": "^13.5.1"
   },
   "keywords": [
     "storage",
