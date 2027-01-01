@@ -69,7 +69,7 @@
     "@cinderdb/sync": "workspace:*",
     "@cinderdb/triggers": "workspace:*",
     "@cinderdb/wire": "workspace:*",
-    "@google-cloud/storage": "^7.0.0",
+    "@google-cloud/storage": "^9.1.0",
     "firebase-admin": "^13.6.0",
     "pg": "^8.13.0"
   },
